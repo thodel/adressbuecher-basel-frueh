@@ -1,0 +1,70 @@
+{
+ "run": "qwen-v1",
+ "model": "qwen3.8-27b",
+ "prompt_sha": "7e3f68da3e41",
+ "volume": "1811",
+ "page": 120,
+ "section": "nummernbuch",
+ "started": "2026-11-22T04:27:34+01:00",
+ "thinking": "low",
+ "temperature": 0.0,
+ "finish_reason": "STOP",
+ "usage": {
+  "prompt": 3741,
+  "output": 118,
+  "thoughts": null
+ },
+ "seconds": 2.5,
+ "response_text": "{\n  \"printed_page\": null,\n  \"running_head\": null,\n  \"lines\": [\n    \"1.\",\n    \"2.\",\n    \"ung\",\n    \"o. 1818\",\n    \"lag.\",\n    \"em\",\n    \"r.\",\n    \"1822\",\n    \"1825\"\n  ],\n  \"entries\": [],\n  \"first_entry_continues\": false,\n  \"last_entry_continues\": false,\n  \"complete\": true\n}",
+ "lines_numbered": true,
+ "parsed": {
+  "printed_page": null,
+  "running_head": null,
+  "lines": [
+   {
+    "n": 1,
+    "text": "1."
+   },
+   {
+    "n": 2,
+    "text": "2."
+   },
+   {
+    "n": 3,
+    "text": "ung"
+   },
+   {
+    "n": 4,
+    "text": "o. 1818"
+   },
+   {
+    "n": 5,
+    "text": "lag."
+   },
+   {
+    "n": 6,
+    "text": "em"
+   },
+   {
+    "n": 7,
+    "text": "r."
+   },
+   {
+    "n": 8,
+    "text": "1822"
+   },
+   {
+    "n": 9,
+    "text": "1825"
+   }
+  ],
+  "entries": [],
+  "first_entry_continues": false,
+  "last_entry_continues": false,
+  "complete": true
+ },
+ "problems": [],
+ "ok": true,
+ "finished": "2026-11-22T04:27:36+01:00",
+ "last_error": null
+}

@@ -1,0 +1,1207 @@
+{
+ "run": "qwen-v1",
+ "model": "qwen3.8-27b",
+ "prompt_sha": "7e3f68da3e41",
+ "volume": "1811",
+ "page": 230,
+ "section": "register",
+ "started": "2026-11-22T06:21:10+01:00",
+ "thinking": "low",
+ "temperature": 0.0,
+ "finish_reason": "STOP",
+ "usage": {
+  "prompt": 3968,
+  "output": 10267,
+  "thoughts": null
+ },
+ "seconds": 187.4,
+ "response_text": "{\n  \"printed_page\": null,\n  \"running_head\": \"Register.\",\n  \"lines\": [\n    \"Register.\",\n    \"N°. N°.\",\n    \"Frenburger, Rud. Sohn 982 Genufusens-Respinger 950\",\n    \"— Wittib von Rud. 982 — Rudolf 1177\",\n    \"Früh, Daniel † 120 Gensd'arme, Michel 925\",\n    \"— Daniel * A. B. 12 Gengenbach, Christ. Not. 1598\",\n    \"— Hieronimus 1535 — Joh. Franz † 200\",\n    \"— Joh. Caspar 141 — Jak. Wittib 668\",\n    \"— Joh. 1752 u. 1753 Georg Achilles 687\",\n    \"— J. J. Specierer † 123 — Em zum Lämli 1602\",\n    \"— J. J. Sensal 1426 — Emanuel 515\",\n    \"— Rud. 194 Georg, J. J. jgr. zum\",\n    \"— Samuel † 185 Nebstock 1609\",\n    \"— Wittib von Casp. † 119 — J. J. Sohn † 379\",\n    \"Fuchs, Carl Friedrich 859 — Caspar 1604\",\n    \"— Conrad 806 — Wittib von J. J. 1602\",\n    \"— Joh. Jak. 773 Gerber, David 767\",\n    \"— Mathias 1501 Gernler, Caspar 1158\",\n    \"— Wittib von Cone 804 — Jakob 1337\",\n    \"Fürbringer, Mathens † 114 Gerster, Friedrich 646\",\n    \"Fürstenberger, Georg 1482 — Joh. Jak. 677\",\n    \"— Joh. jgr. 375 Geßler, Andreas † 269\",\n    \"— Joh. älter 1709 — Christof 1153\",\n    \"— Joh. Jak. 70 — Franz † 140\",\n    \"Fus, Heinrich, älter 438 — Leonhard 868\",\n    \"— Heinr. jgr. Müller † 302 — Melchior 1152\",\n    \"Gärtner, Niklaus 719 — Peter 1077\",\n    \"Gas, Hans Georg 1390 — Rudolf 455\",\n    \"— Joh. Jak. † 74 — Samuel † 265\",\n    \"— Melchior 1642 Gengy, Hieronimus 1417\",\n    \"— Niklaus 163 — Thomas 97\",\n    \"— Rud. Schiffwirth 1146 — Wittib 173\",\n    \"— Rud. Schuhmach. 180 Geymüller, Jgfr. Cath. 113\",\n    \"Gasser, Ludw. Wittib 836 — Emanuel 1630\",\n    \"— Niklaus 205 — Niklaus 1068\",\n    \"Geiger, Joh. Jak. 309 Giesen, Buchbinder 1088\",\n    \"— Christof, älter 1093 Gislin f. Gysin.\",\n    \"— Christof, jgr. 177 Glaser, Andreas 1393\",\n    \"— Wittib 11 — Rudolf 1526\",\n    \"Geign f. Gengy. — Wilhelm 1236\",\n    \"Geist, Joseph 167 Glaz, Caspar † 393\",\n    \"Genufusens-Fren 949 Glock, Joh. Jak. 666\",\n    \"— Peter, Postmstr. 173 — Unterbestäter 712\",\n    \"— Pet. Altgerichtsh. 1453 — Jak. Wittib 1018\"\n  ],\n  \"entries\": [\n    {\n      \"line_from\": 3,\n      \"line_to\": 3,\n      \"kind\": \"person\",\n      \"heading\": \"Frenburger\",\n      \"place\": \"Basel\",\n      \"surname\": \"Frenburger\",\n      \"forename\": \"Rud.\",\n      \"title\": \"Sohn\",\n      \"house_no\": \"982\",\n      \"text\": \"Frenburger, Rud. Sohn 982\"\n    },\n    {\n      \"line_from\": 4,\n      \"line_to\": 4,\n      \"kind\": \"person\",\n      \"heading\": \"Frenburger\",\n      \"place\": \"Basel\",\n      \"surname\": \"Frenburger\",\n      \"forename\": \"\",\n      \"title\": \"Wittib von Rud.\",\n      \"house_no\": \"982\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Wittib von Rud. 982\"\n    },\n    {\n      \"line_from\": 5,\n      \"line_to\": 5,\n      \"kind\": \"person\",\n      \"heading\": \"Früh\",\n      \"place\": \"Basel\",\n      \"surname\": \"Früh\",\n      \"forename\": \"Daniel\",\n      \"house_no\": \"120\",\n      \"note\": \"†\",\n      \"text\": \"Früh, Daniel † 120\"\n    },\n    {\n      \"line_from\": 6,\n      \"line_to\": 6,\n      \"kind\": \"person\",\n      \"heading\": \"Früh\",\n      \"place\": \"Basel\",\n      \"surname\": \"Früh\",\n      \"forename\": \"Daniel\",\n      \"title\": \"A. B.\",\n      \"house_no\": \"12\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Daniel * A. B. 12\"\n    },\n    {\n      \"line_from\": 7,\n      \"line_to\": 7,\n      \"kind\": \"person\",\n      \"heading\": \"Früh\",\n      \"place\": \"Basel\",\n      \"surname\": \"Früh\",\n      \"forename\": \"Hieronimus\",\n      \"house_no\": \"1535\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Hieronimus 1535\"\n    },\n    {\n      \"line_from\": 8,\n      \"line_to\": 8,\n      \"kind\": \"person\",\n      \"heading\": \"Früh\",\n      \"place\": \"Basel\",\n      \"surname\": \"Früh\",\n      \"forename\": \"Joh. Caspar\",\n      \"house_no\": \"141\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Joh. Caspar 141\"\n    },\n    {\n      \"line_from\": 9,\n      \"line_to\": 9,\n      \"kind\": \"person\",\n      \"heading\": \"Früh\",\n      \"place\": \"Basel\",\n      \"surname\": \"Früh\",\n      \"forename\": \"Joh.\",\n      \"house_no\": \"1752 u. 1753\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Joh. 1752 u. 1753\"\n    },\n    {\n      \"line_from\": 10,\n      \"line_to\": 10,\n      \"kind\": \"person\",\n      \"heading\": \"Früh\",\n      \"place\": \"Basel\",\n      \"surname\": \"Früh\",\n      \"forename\": \"J. J.\",\n      \"occupation\": \"Specierer\",\n      \"house_no\": \"123\",\n      \"note\": \"Name aus Vorzeile, †\",\n      \"text\": \"J. J. Specierer † 123\"\n    },\n    {\n      \"line_from\": 11,\n      \"line_to\": 11,\n      \"kind\": \"person\",\n      \"heading\": \"Früh\",\n      \"place\": \"Basel\",\n      \"surname\": \"Früh\",\n      \"forename\": \"J. J.\",\n      \"occupation\": \"Sensal\",\n      \"house_no\": \"1426\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"J. J. Sensal 1426\"\n    },\n    {\n      \"line_from\": 12,\n      \"line_to\": 12,\n      \"kind\": \"person\",\n      \"heading\": \"Früh\",\n      \"place\": \"Basel\",\n      \"surname\": \"Früh\",\n      \"forename\": \"Rud.\",\n      \"house_no\": \"194\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Rud. 194\"\n    },\n    {\n      \"line_from\": 13,\n      \"line_to\": 13,\n      \"kind\": \"person\",\n      \"heading\": \"Früh\",\n      \"place\": \"Basel\",\n      \"surname\": \"Früh\",\n      \"forename\": \"Samuel\",\n      \"house_no\": \"185\",\n      \"note\": \"Name aus Vorzeile, †\",\n      \"text\": \"Samuel † 185\"\n    },\n    {\n      \"line_from\": 14,\n      \"line_to\": 14,\n      \"kind\": \"person\",\n      \"heading\": \"Früh\",\n      \"place\": \"Basel\",\n      \"surname\": \"Früh\",\n      \"forename\": \"\",\n      \"title\": \"Wittib von Casp.\",\n      \"house_no\": \"119\",\n      \"note\": \"Name aus Vorzeile, †\",\n      \"text\": \"Wittib von Casp. † 119\"\n    },\n    {\n      \"line_from\": 15,\n      \"line_to\": 15,\n      \"kind\": \"person\",\n      \"heading\": \"Fuchs\",\n      \"place\": \"Basel\",\n      \"surname\": \"Fuchs\",\n      \"forename\": \"Carl Friedrich\",\n      \"house_no\": \"859\",\n      \"text\": \"Fuchs, Carl Friedrich 859\"\n    },\n    {\n      \"line_from\": 16,\n      \"line_to\": 16,\n      \"kind\": \"person\",\n      \"heading\": \"Fuchs\",\n      \"place\": \"Basel\",\n      \"surname\": \"Fuchs\",\n      \"forename\": \"Conrad\",\n      \"house_no\": \"806\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Conrad 806\"\n    },\n    {\n      \"line_from\": 17,\n      \"line_to\": 17,\n      \"kind\": \"person\",\n      \"heading\": \"Fuchs\",\n      \"place\": \"Basel\",\n      \"surname\": \"Fuchs\",\n      \"forename\": \"Joh. Jak.\",\n      \"house_no\": \"773\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Joh. Jak. 773\"\n    },\n    {\n      \"line_from\": 18,\n      \"line_to\": 18,\n      \"kind\": \"person\",\n      \"heading\": \"Fuchs\",\n      \"place\": \"Basel\",\n      \"surname\": \"Fuchs\",\n      \"forename\": \"Mathias\",\n      \"house_no\": \"1501\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Mathias 1501\"\n    },\n    {\n      \"line_from\": 19,\n      \"line_to\": 19,\n      \"kind\": \"person\",\n      \"heading\": \"Fuchs\",\n      \"place\": \"Basel\",\n      \"surname\": \"Fuchs\",\n      \"forename\": \"\",\n      \"title\": \"Wittib von Cone\",\n      \"house_no\": \"804\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Wittib von Cone 804\"\n    },\n    {\n      \"line_from\": 20,\n      \"line_to\": 20,\n      \"kind\": \"person\",\n      \"heading\": \"Fürbringer\",\n      \"place\": \"Basel\",\n      \"surname\": \"Fürbringer\",\n      \"forename\": \"Mathens\",\n      \"house_no\": \"114\",\n      \"note\": \"†\",\n      \"text\": \"Fürbringer, Mathens † 114\"\n    },\n    {\n      \"line_from\": 21,\n      \"line_to\": 21,\n      \"kind\": \"person\",\n      \"heading\": \"Fürstenberger\",\n      \"place\": \"Basel\",\n      \"surname\": \"Fürstenberger\",\n      \"forename\": \"Georg\",\n      \"house_no\": \"1482\",\n      \"text\": \"Fürstenberger, Georg 1482\"\n    },\n    {\n      \"line_from\": 22,\n      \"line_to\": 22,\n      \"kind\": \"person\",\n      \"heading\": \"Fürstenberger\",\n      \"place\": \"Basel\",\n      \"surname\": \"Fürstenberger\",\n      \"forename\": \"Joh.\",\n      \"title\": \"jgr.\",\n      \"house_no\": \"375\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Joh. jgr. 375\"\n    },\n    {\n      \"line_from\": 23,\n      \"line_to\": 23,\n      \"kind\": \"person\",\n      \"heading\": \"Fürstenberger\",\n      \"place\": \"Basel\",\n      \"surname\": \"Fürstenberger\",\n      \"forename\": \"Joh.\",\n      \"title\": \"älter\",\n      \"house_no\": \"1709\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Joh. älter 1709\"\n    },\n    {\n      \"line_from\": 24,\n      \"line_to\": 24,\n      \"kind\": \"person\",\n      \"heading\": \"Fürstenberger\",\n      \"place\": \"Basel\",\n      \"surname\": \"Fürstenberger\",\n      \"forename\": \"Joh. Jak.\",\n      \"house_no\": \"70\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Joh. Jak. 70\"\n    },\n    {\n      \"line_from\": 25,\n      \"line_to\": 25,\n      \"kind\": \"person\",\n      \"heading\": \"Fus\",\n      \"place\": \"Basel\",\n      \"surname\": \"Fus\",\n      \"forename\": \"Heinrich\",\n      \"title\": \"älter\",\n      \"house_no\": \"438\",\n      \"text\": \"Fus, Heinrich, älter 438\"\n    },\n    {\n      \"line_from\": 26,\n      \"line_to\": 26,\n      \"kind\": \"person\",\n      \"heading\": \"Fus\",\n      \"place\": \"Basel\",\n      \"surname\": \"Fus\",\n      \"forename\": \"Heinr.\",\n      \"title\": \"jgr.\",\n      \"occupation\": \"Müller\",\n      \"house_no\": \"302\",\n      \"note\": \"Name aus Vorzeile, †\",\n      \"text\": \"Heinr. jgr. Müller † 302\"\n    },\n    {\n      \"line_from\": 27,\n      \"line_to\": 27,\n      \"kind\": \"person\",\n      \"heading\": \"Gärtner\",\n      \"place\": \"Basel\",\n      \"surname\": \"Gärtner\",\n      \"forename\": \"Niklaus\",\n      \"house_no\": \"719\",\n      \"text\": \"Gärtner, Niklaus 719\"\n    },\n    {\n      \"line_from\": 28,\n      \"line_to\": 28,\n      \"kind\": \"person\",\n      \"heading\": \"Gas\",\n      \"place\": \"Basel\",\n      \"surname\": \"Gas\",\n      \"forename\": \"Hans Georg\",\n      \"house_no\": \"1390\",\n      \"text\": \"Gas, Hans Georg 1390\"\n    },\n    {\n      \"line_from\": 29,\n      \"line_to\": 29,\n      \"kind\": \"person\",\n      \"heading\": \"Gas\",\n      \"place\": \"Basel\",\n      \"surname\": \"Gas\",\n      \"forename\": \"Joh. Jak.\",\n      \"house_no\": \"74\",\n      \"note\": \"Name aus Vorzeile, †\",\n      \"text\": \"Joh. Jak. † 74\"\n    },\n    {\n      \"line_from\": 30,\n      \"line_to\": 30,\n      \"kind\": \"person\",\n      \"heading\": \"Gas\",\n      \"place\": \"Basel\",\n      \"surname\": \"Gas\",\n      \"forename\": \"Melchior\",\n      \"house_no\": \"1642\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Melchior 1642\"\n    },\n    {\n      \"line_from\": 31,\n      \"line_to\": 31,\n      \"kind\": \"person\",\n      \"heading\": \"Gas\",\n      \"place\": \"Basel\",\n      \"surname\": \"Gas\",\n      \"forename\": \"Niklaus\",\n      \"house_no\": \"163\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Niklaus 163\"\n    },\n    {\n      \"line_from\": 32,\n      \"line_to\": 32,\n      \"kind\": \"person\",\n      \"heading\": \"Gas\",\n      \"place\": \"Basel\",\n      \"surname\": \"Gas\",\n      \"forename\": \"Rud.\",\n      \"occupation\": \"Schiffwirth\",\n      \"house_no\": \"1146\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Rud. Schiffwirth 1146\"\n    },\n    {\n      \"line_from\": 33,\n      \"line_to\": 33,\n      \"kind\": \"person\",\n      \"heading\": \"Gas\",\n      \"place\": \"Basel\",\n      \"surname\": \"Gas\",\n      \"forename\": \"Rud.\",\n      \"occupation\": \"Schuhmach.\",\n      \"house_no\": \"180\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Rud. Schuhmach. 180\"\n    },\n    {\n      \"line_from\": 34,\n      \"line_to\": 34,\n      \"kind\": \"person\",\n      \"heading\": \"Gasser\",\n      \"place\": \"Basel\",\n      \"surname\": \"Gasser\",\n      \"forename\": \"Ludw.\",\n      \"title\": \"Wittib\",\n      \"house_no\": \"836\",\n      \"text\": \"Gasser, Ludw. Wittib 836\"\n    },\n    {\n      \"line_from\": 35,\n      \"line_to\": 35,\n      \"kind\": \"person\",\n      \"heading\": \"Gasser\",\n      \"place\": \"Basel\",\n      \"surname\": \"Gasser\",\n      \"forename\": \"Niklaus\",\n      \"house_no\": \"205\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Niklaus 205\"\n    },\n    {\n      \"line_from\": 36,\n      \"line_to\": 36,\n      \"kind\": \"person\",\n      \"heading\": \"Geiger\",\n      \"place\": \"Basel\",\n      \"surname\": \"Geiger\",\n      \"forename\": \"Joh. Jak.\",\n      \"house_no\": \"309\",\n      \"text\": \"Geiger, Joh. Jak. 309\"\n    },\n    {\n      \"line_from\": 37,\n      \"line_to\": 37,\n      \"kind\": \"person\",\n      \"heading\": \"Geiger\",\n      \"place\": \"Basel\",\n      \"surname\": \"Geiger\",\n      \"forename\": \"Christof\",\n      \"title\": \"älter\",\n      \"house_no\": \"1093\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Christof, älter 1093\"\n    },\n    {\n      \"line_from\": 38,\n      \"line_to\": 38,\n      \"kind\": \"person\",\n      \"heading\": \"Geiger\",\n      \"place\": \"Basel\",\n      \"surname\": \"Geiger\",\n      \"forename\": \"Christof\",\n      \"title\": \"jgr.\",\n      \"house_no\": \"177\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Christof, jgr. 177\"\n    },\n    {\n      \"line_from\": 39,\n      \"line_to\": 39,\n      \"kind\": \"person\",\n      \"heading\": \"Geiger\",\n      \"place\": \"Basel\",\n      \"surname\": \"Geiger\",\n      \"forename\": \"\",\n      \"title\": \"Wittib\",\n      \"house_no\": \"11\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Wittib 11\"\n    },\n    {\n      \"line_from\": 40,\n      \"line_to\": 40,\n      \"kind\": \"verweis\",\n      \"heading\": \"Geign\",\n      \"place\": \"Basel\",\n      \"surname\": \"Geign\",\n      \"text\": \"Geign f. Gengy.\"\n    },\n    {\n      \"line_from\": 41,\n      \"line_to\": 41,\n      \"kind\": \"person\",\n      \"heading\": \"Geist\",\n      \"place\": \"Basel\",\n      \"surname\": \"Geist\",\n      \"forename\": \"Joseph\",\n      \"house_no\": \"167\",\n      \"text\": \"Geist, Joseph 167\"\n    },\n    {\n      \"line_from\": 42,\n      \"line_to\": 42,\n      \"kind\": \"person\",\n      \"heading\": \"Genufusens-Fren\",\n      \"place\": \"Basel\",\n      \"surname\": \"Genufusens-Fren\",\n      \"house_no\": \"949\",\n      \"text\": \"Genufusens-Fren 949\"\n    },\n    {\n      \"line_from\": 43,\n      \"line_to\": 43,\n      \"kind\": \"person\",\n      \"heading\": \"Genufusens-Fren\",\n      \"place\": \"Basel\",\n      \"surname\": \"Genufusens-Fren\",\n      \"forename\": \"Peter\",\n      \"occupation\": \"Postmstr.\",\n      \"house_no\": \"173\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Peter, Postmstr. 173\"\n    },\n    {\n      \"line_from\": 44,\n      \"line_to\": 44,\n      \"kind\": \"person\",\n      \"heading\": \"Genufusens-Fren\",\n      \"place\": \"Basel\",\n      \"surname\": \"Genufusens-Fren\",\n      \"forename\": \"Pet.\",\n      \"occupation\": \"Altgerichtsh.\",\n      \"house_no\": \"1453\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Pet. Altgerichtsh. 1453\"\n    },\n    {\n      \"line_from\": 3,\n      \"line_to\": 3,\n      \"kind\": \"person\",\n      \"heading\": \"Genufusens-Respinger\",\n      \"place\": \"Basel\",\n      \"surname\": \"Genufusens-Respinger\",\n      \"house_no\": \"950\",\n      \"text\": \"Genufusens-Respinger 950\"\n    },\n    {\n      \"line_from\": 4,\n      \"line_to\": 4,\n      \"kind\": \"person\",\n      \"heading\": \"Genufusens-Respinger\",\n      \"place\": \"Basel\",\n      \"surname\": \"Genufusens-Respinger\",\n      \"forename\": \"Rudolf\",\n      \"house_no\": \"1177\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Rudolf 1177\"\n    },\n    {\n      \"line_from\": 5,\n      \"line_to\": 5,\n      \"kind\": \"person\",\n      \"heading\": \"Gensd'arme\",\n      \"place\": \"Basel\",\n      \"surname\": \"Gensd'arme\",\n      \"forename\": \"Michel\",\n      \"house_no\": \"925\",\n      \"text\": \"Gensd'arme, Michel 925\"\n    },\n    {\n      \"line_from\": 6,\n      \"line_to\": 6,\n      \"kind\": \"person\",\n      \"heading\": \"Gengenbach\",\n      \"place\": \"Basel\",\n      \"surname\": \"Gengenbach\",\n      \"forename\": \"Christ.\",\n      \"occupation\": \"Not.\",\n      \"house_no\": \"1598\",\n      \"text\": \"Gengenbach, Christ. Not. 1598\"\n    },\n    {\n      \"line_from\": 7,\n      \"line_to\": 7,\n      \"kind\": \"person\",\n      \"heading\": \"Gengenbach\",\n      \"place\": \"Basel\",\n      \"surname\": \"Gengenbach\",\n      \"forename\": \"Joh. Franz\",\n      \"house_no\": \"200\",\n      \"note\": \"Name aus Vorzeile, †\",\n      \"text\": \"Joh. Franz † 200\"\n    },\n    {\n      \"line_from\": 8,\n      \"line_to\": 8,\n      \"kind\": \"person\",\n      \"heading\": \"Gengenbach\",\n      \"place\": \"Basel\",\n      \"surname\": \"Gengenbach\",\n      \"forename\": \"Jak.\",\n      \"title\": \"Wittib\",\n      \"house_no\": \"668\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Jak. Wittib 668\"\n    },\n    {\n      \"line_from\": 9,\n      \"line_to\": 9,\n      \"kind\": \"person\",\n      \"heading\": \"Georg\",\n      \"place\": \"Basel\",\n      \"surname\": \"Georg\",\n      \"forename\": \"Achilles\",\n      \"house_no\": \"687\",\n      \"text\": \"Georg Achilles 687\"\n    },\n    {\n      \"line_from\": 10,\n      \"line_to\": 10,\n      \"kind\": \"person\",\n      \"heading\": \"Georg\",\n      \"place\": \"Basel\",\n      \"surname\": \"Georg\",\n      \"forename\": \"Em\",\n      \"house_name\": \"zum Lämli\",\n      \"house_no\": \"1602\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Em zum Lämli 1602\"\n    },\n    {\n      \"line_from\": 11,\n      \"line_to\": 11,\n      \"kind\": \"person\",\n      \"heading\": \"Georg\",\n      \"place\": \"Basel\",\n      \"surname\": \"Georg\",\n      \"forename\": \"Emanuel\",\n      \"house_no\": \"515\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Emanuel 515\"\n    },\n    {\n      \"line_from\": 12,\n      \"line_to\": 13,\n      \"kind\": \"person\",\n      \"heading\": \"Georg\",\n      \"place\": \"Basel\",\n      \"surname\": \"Georg\",\n      \"forename\": \"J. J.\",\n      \"title\": \"jgr.\",\n      \"house_name\": \"zum Nebstock\",\n      \"house_no\": \"1609\",\n      \"text\": \"Georg, J. J. jgr. zum Nebstock 1609\"\n    },\n    {\n      \"line_from\": 14,\n      \"line_to\": 14,\n      \"kind\": \"person\",\n      \"heading\": \"Georg\",\n      \"place\": \"Basel\",\n      \"surname\": \"Georg\",\n      \"forename\": \"J. J.\",\n      \"title\": \"Sohn\",\n      \"house_no\": \"379\",\n      \"note\": \"Name aus Vorzeile, †\",\n      \"text\": \"J. J. Sohn † 379\"\n    },\n    {\n      \"line_from\": 15,\n      \"line_to\": 15,\n      \"kind\": \"person\",\n      \"heading\": \"Georg\",\n      \"place\": \"Basel\",\n      \"surname\": \"Georg\",\n      \"forename\": \"Caspar\",\n      \"house_no\": \"1604\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Caspar 1604\"\n    },\n    {\n      \"line_from\": 16,\n      \"line_to\": 16,\n      \"kind\": \"person\",\n      \"heading\": \"Georg\",\n      \"place\": \"Basel\",\n      \"surname\": \"Georg\",\n      \"forename\": \"\",\n      \"title\": \"Wittib von J. J.\",\n      \"house_no\": \"1602\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Wittib von J. J. 1602\"\n    },\n    {\n      \"line_from\": 17,\n      \"line_to\": 17,\n      \"kind\": \"person\",\n      \"heading\": \"Gerber\",\n      \"place\": \"Basel\",\n      \"surname\": \"Gerber\",\n      \"forename\": \"David\",\n      \"house_no\": \"767\",\n      \"text\": \"Gerber, David 767\"\n    },\n    {\n      \"line_from\": 18,\n      \"line_to\": 18,\n      \"kind\": \"person\",\n      \"heading\": \"Gernler\",\n      \"place\": \"Basel\",\n      \"surname\": \"Gernler\",\n      \"forename\": \"Caspar\",\n      \"house_no\": \"1158\",\n      \"text\": \"Gernler, Caspar 1158\"\n    },\n    {\n      \"line_from\": 19,\n      \"line_to\": 19,\n      \"kind\": \"person\",\n      \"heading\": \"Gernler\",\n      \"place\": \"Basel\",\n      \"surname\": \"Gernler\",\n      \"forename\": \"Jakob\",\n      \"house_no\": \"1337\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Jakob 1337\"\n    },\n    {\n      \"line_from\": 20,\n      \"line_to\": 20,\n      \"kind\": \"person\",\n      \"heading\": \"Gerster\",\n      \"place\": \"Basel\",\n      \"surname\": \"Gerster\",\n      \"forename\": \"Friedrich\",\n      \"house_no\": \"646\",\n      \"text\": \"Gerster, Friedrich 646\"\n    },\n    {\n      \"line_from\": 21,\n      \"line_to\": 21,\n      \"kind\": \"person\",\n      \"heading\": \"Gerster\",\n      \"place\": \"Basel\",\n      \"surname\": \"Gerster\",\n      \"forename\": \"Joh. Jak.\",\n      \"house_no\": \"677\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Joh. Jak. 677\"\n    },\n    {\n      \"line_from\": 22,\n      \"line_to\": 22,\n      \"kind\": \"person\",\n      \"heading\": \"Geßler\",\n      \"place\": \"Basel\",\n      \"surname\": \"Geßler\",\n      \"forename\": \"Andreas\",\n      \"house_no\": \"269\",\n      \"note\": \"†\",\n      \"text\": \"Geßler, Andreas † 269\"\n    },\n    {\n      \"line_from\": 23,\n      \"line_to\": 23,\n      \"kind\": \"person\",\n      \"heading\": \"Geßler\",\n      \"place\": \"Basel\",\n      \"surname\": \"Geßler\",\n      \"forename\": \"Christof\",\n      \"house_no\": \"1153\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Christof 1153\"\n    },\n    {\n      \"line_from\": 24,\n      \"line_to\": 24,\n      \"kind\": \"person\",\n      \"heading\": \"Geßler\",\n      \"place\": \"Basel\",\n      \"surname\": \"Geßler\",\n      \"forename\": \"Franz\",\n      \"house_no\": \"140\",\n      \"note\": \"Name aus Vorzeile, †\",\n      \"text\": \"Franz † 140\"\n    },\n    {\n      \"line_from\": 25,\n      \"line_to\": 25,\n      \"kind\": \"person\",\n      \"heading\": \"Geßler\",\n      \"place\": \"Basel\",\n      \"surname\": \"Geßler\",\n      \"forename\": \"Leonhard\",\n      \"house_no\": \"868\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Leonhard 868\"\n    },\n    {\n      \"line_from\": 26,\n      \"line_to\": 26,\n      \"kind\": \"person\",\n      \"heading\": \"Geßler\",\n      \"place\": \"Basel\",\n      \"surname\": \"Geßler\",\n      \"forename\": \"Melchior\",\n      \"house_no\": \"1152\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Melchior 1152\"\n    },\n    {\n      \"line_from\": 27,\n      \"line_to\": 27,\n      \"kind\": \"person\",\n      \"heading\": \"Geßler\",\n      \"place\": \"Basel\",\n      \"surname\": \"Geßler\",\n      \"forename\": \"Peter\",\n      \"house_no\": \"1077\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Peter 1077\"\n    },\n    {\n      \"line_from\": 28,\n      \"line_to\": 28,\n      \"kind\": \"person\",\n      \"heading\": \"Geßler\",\n      \"place\": \"Basel\",\n      \"surname\": \"Geßler\",\n      \"forename\": \"Rudolf\",\n      \"house_no\": \"455\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Rudolf 455\"\n    },\n    {\n      \"line_from\": 29,\n      \"line_to\": 29,\n      \"kind\": \"person\",\n      \"heading\": \"Geßler\",\n      \"place\": \"Basel\",\n      \"surname\": \"Geßler\",\n      \"forename\": \"Samuel\",\n      \"house_no\": \"265\",\n      \"note\": \"Name aus Vorzeile, †\",\n      \"text\": \"Samuel † 265\"\n    },\n    {\n      \"line_from\": 30,\n      \"line_to\": 30,\n      \"kind\": \"person\",\n      \"heading\": \"Gengy\",\n      \"place\": \"Basel\",\n      \"surname\": \"Gengy\",\n      \"forename\": \"Hieronimus\",\n      \"house_no\": \"1417\",\n      \"text\": \"Gengy, Hieronimus 1417\"\n    },\n    {\n      \"line_from\": 31,\n      \"line_to\": 31,\n      \"kind\": \"person\",\n      \"heading\": \"Gengy\",\n      \"place\": \"Basel\",\n      \"surname\": \"Gengy\",\n      \"forename\": \"Thomas\",\n      \"house_no\": \"97\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Thomas 97\"\n    },\n    {\n      \"line_from\": 32,\n      \"line_to\": 32,\n      \"kind\": \"person\",\n      \"heading\": \"Gengy\",\n      \"place\": \"Basel\",\n      \"surname\": \"Gengy\",\n      \"forename\": \"\",\n      \"title\": \"Wittib\",\n      \"house_no\": \"173\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Wittib 173\"\n    },\n    {\n      \"line_from\": 33,\n      \"line_to\": 33,\n      \"kind\": \"person\",\n      \"heading\": \"Geymüller\",\n      \"place\": \"Basel\",\n      \"surname\": \"Geymüller\",\n      \"forename\": \"Cath.\",\n      \"title\": \"Jgfr.\",\n      \"house_no\": \"113\",\n      \"text\": \"Geymüller, Jgfr. Cath. 113\"\n    },\n    {\n      \"line_from\": 34,\n      \"line_to\": 34,\n      \"kind\": \"person\",\n      \"heading\": \"Geymüller\",\n      \"place\": \"Basel\",\n      \"surname\": \"Geymüller\",\n      \"forename\": \"Emanuel\",\n      \"house_no\": \"1630\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Emanuel 1630\"\n    },\n    {\n      \"line_from\": 35,\n      \"line_to\": 35,\n      \"kind\": \"person\",\n      \"heading\": \"Geymüller\",\n      \"place\": \"Basel\",\n      \"surname\": \"Geymüller\",\n      \"forename\": \"Niklaus\",\n      \"house_no\": \"1068\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Niklaus 1068\"\n    },\n    {\n      \"line_from\": 36,\n      \"line_to\": 36,\n      \"kind\": \"person\",\n      \"heading\": \"Giesen\",\n      \"place\": \"Basel\",\n      \"surname\": \"Giesen\",\n      \"occupation\": \"Buchbinder\",\n      \"house_no\": \"1088\",\n      \"text\": \"Giesen, Buchbinder 1088\"\n    },\n    {\n      \"line_from\": 37,\n      \"line_to\": 37,\n      \"kind\": \"verweis\",\n      \"heading\": \"Gislin\",\n      \"place\": \"Basel\",\n      \"surname\": \"Gislin\",\n      \"text\": \"Gislin f. Gysin.\"\n    },\n    {\n      \"line_from\": 38,\n      \"line_to\": 38,\n      \"kind\": \"person\",\n      \"heading\": \"Glaser\",\n      \"place\": \"Basel\",\n      \"surname\": \"Glaser\",\n      \"forename\": \"Andreas\",\n      \"house_no\": \"1393\",\n      \"text\": \"Glaser, Andreas 1393\"\n    },\n    {\n      \"line_from\": 39,\n      \"line_to\": 39,\n      \"kind\": \"person\",\n      \"heading\": \"Glaser\",\n      \"place\": \"Basel\",\n      \"surname\": \"Glaser\",\n      \"forename\": \"Rudolf\",\n      \"house_no\": \"1526\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Rudolf 1526\"\n    },\n    {\n      \"line_from\": 40,\n      \"line_to\": 40,\n      \"kind\": \"person\",\n      \"heading\": \"Glaser\",\n      \"place\": \"Basel\",\n      \"surname\": \"Glaser\",\n      \"forename\": \"Wilhelm\",\n      \"house_no\": \"1236\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Wilhelm 1236\"\n    },\n    {\n      \"line_from\": 41,\n      \"line_to\": 41,\n      \"kind\": \"person\",\n      \"heading\": \"Glaz\",\n      \"place\": \"Basel\",\n      \"surname\": \"Glaz\",\n      \"forename\": \"Caspar\",\n      \"house_no\": \"393\",\n      \"note\": \"†\",\n      \"text\": \"Glaz, Caspar † 393\"\n    },\n    {\n      \"line_from\": 42,\n      \"line_to\": 42,\n      \"kind\": \"person\",\n      \"heading\": \"Glock\",\n      \"place\": \"Basel\",\n      \"surname\": \"Glock\",\n      \"forename\": \"Joh. Jak.\",\n      \"house_no\": \"666\",\n      \"text\": \"Glock, Joh. Jak. 666\"\n    },\n    {\n      \"line_from\": 43,\n      \"line_to\": 43,\n      \"kind\": \"person\",\n      \"heading\": \"Glock\",\n      \"place\": \"Basel\",\n      \"surname\": \"Glock\",\n      \"forename\": \"\",\n      \"occupation\": \"Unterbestäter\",\n      \"house_no\": \"712\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Unterbestäter 712\"\n    },\n    {\n      \"line_from\": 44,\n      \"line_to\": 44,\n      \"kind\": \"person\",\n      \"heading\": \"Glock\",\n      \"place\": \"Basel\",\n      \"surname\": \"Glock\",\n      \"forename\": \"Jak.\",\n      \"title\": \"Wittib\",\n      \"house_no\": \"1018\",\n      \"note\": \"Name aus Vorzeile\",\n      \"text\": \"Jak. Wittib 1018\"\n    }\n  ],\n  \"first_entry_continues\": false,\n  \"last_entry_continues\": false,\n  \"complete\": true\n}",
+ "lines_numbered": true,
+ "parsed": {
+  "printed_page": null,
+  "running_head": "Register.",
+  "lines": [
+   {
+    "n": 1,
+    "text": "Register."
+   },
+   {
+    "n": 2,
+    "text": "N°. N°."
+   },
+   {
+    "n": 3,
+    "text": "Frenburger, Rud. Sohn 982 Genufusens-Respinger 950"
+   },
+   {
+    "n": 4,
+    "text": "— Wittib von Rud. 982 — Rudolf 1177"
+   },
+   {
+    "n": 5,
+    "text": "Früh, Daniel † 120 Gensd'arme, Michel 925"
+   },
+   {
+    "n": 6,
+    "text": "— Daniel * A. B. 12 Gengenbach, Christ. Not. 1598"
+   },
+   {
+    "n": 7,
+    "text": "— Hieronimus 1535 — Joh. Franz † 200"
+   },
+   {
+    "n": 8,
+    "text": "— Joh. Caspar 141 — Jak. Wittib 668"
+   },
+   {
+    "n": 9,
+    "text": "— Joh. 1752 u. 1753 Georg Achilles 687"
+   },
+   {
+    "n": 10,
+    "text": "— J. J. Specierer † 123 — Em zum Lämli 1602"
+   },
+   {
+    "n": 11,
+    "text": "— J. J. Sensal 1426 — Emanuel 515"
+   },
+   {
+    "n": 12,
+    "text": "— Rud. 194 Georg, J. J. jgr. zum"
+   },
+   {
+    "n": 13,
+    "text": "— Samuel † 185 Nebstock 1609"
+   },
+   {
+    "n": 14,
+    "text": "— Wittib von Casp. † 119 — J. J. Sohn † 379"
+   },
+   {
+    "n": 15,
+    "text": "Fuchs, Carl Friedrich 859 — Caspar 1604"
+   },
+   {
+    "n": 16,
+    "text": "— Conrad 806 — Wittib von J. J. 1602"
+   },
+   {
+    "n": 17,
+    "text": "— Joh. Jak. 773 Gerber, David 767"
+   },
+   {
+    "n": 18,
+    "text": "— Mathias 1501 Gernler, Caspar 1158"
+   },
+   {
+    "n": 19,
+    "text": "— Wittib von Cone 804 — Jakob 1337"
+   },
+   {
+    "n": 20,
+    "text": "Fürbringer, Mathens † 114 Gerster, Friedrich 646"
+   },
+   {
+    "n": 21,
+    "text": "Fürstenberger, Georg 1482 — Joh. Jak. 677"
+   },
+   {
+    "n": 22,
+    "text": "— Joh. jgr. 375 Geßler, Andreas † 269"
+   },
+   {
+    "n": 23,
+    "text": "— Joh. älter 1709 — Christof 1153"
+   },
+   {
+    "n": 24,
+    "text": "— Joh. Jak. 70 — Franz † 140"
+   },
+   {
+    "n": 25,
+    "text": "Fus, Heinrich, älter 438 — Leonhard 868"
+   },
+   {
+    "n": 26,
+    "text": "— Heinr. jgr. Müller † 302 — Melchior 1152"
+   },
+   {
+    "n": 27,
+    "text": "Gärtner, Niklaus 719 — Peter 1077"
+   },
+   {
+    "n": 28,
+    "text": "Gas, Hans Georg 1390 — Rudolf 455"
+   },
+   {
+    "n": 29,
+    "text": "— Joh. Jak. † 74 — Samuel † 265"
+   },
+   {
+    "n": 30,
+    "text": "— Melchior 1642 Gengy, Hieronimus 1417"
+   },
+   {
+    "n": 31,
+    "text": "— Niklaus 163 — Thomas 97"
+   },
+   {
+    "n": 32,
+    "text": "— Rud. Schiffwirth 1146 — Wittib 173"
+   },
+   {
+    "n": 33,
+    "text": "— Rud. Schuhmach. 180 Geymüller, Jgfr. Cath. 113"
+   },
+   {
+    "n": 34,
+    "text": "Gasser, Ludw. Wittib 836 — Emanuel 1630"
+   },
+   {
+    "n": 35,
+    "text": "— Niklaus 205 — Niklaus 1068"
+   },
+   {
+    "n": 36,
+    "text": "Geiger, Joh. Jak. 309 Giesen, Buchbinder 1088"
+   },
+   {
+    "n": 37,
+    "text": "— Christof, älter 1093 Gislin f. Gysin."
+   },
+   {
+    "n": 38,
+    "text": "— Christof, jgr. 177 Glaser, Andreas 1393"
+   },
+   {
+    "n": 39,
+    "text": "— Wittib 11 — Rudolf 1526"
+   },
+   {
+    "n": 40,
+    "text": "Geign f. Gengy. — Wilhelm 1236"
+   },
+   {
+    "n": 41,
+    "text": "Geist, Joseph 167 Glaz, Caspar † 393"
+   },
+   {
+    "n": 42,
+    "text": "Genufusens-Fren 949 Glock, Joh. Jak. 666"
+   },
+   {
+    "n": 43,
+    "text": "— Peter, Postmstr. 173 — Unterbestäter 712"
+   },
+   {
+    "n": 44,
+    "text": "— Pet. Altgerichtsh. 1453 — Jak. Wittib 1018"
+   }
+  ],
+  "entries": [
+   {
+    "line_from": 3,
+    "line_to": 3,
+    "kind": "person",
+    "heading": "Frenburger",
+    "place": "Basel",
+    "surname": "Frenburger",
+    "forename": "Rud.",
+    "title": "Sohn",
+    "house_no": "982",
+    "text": "Frenburger, Rud. Sohn 982"
+   },
+   {
+    "line_from": 4,
+    "line_to": 4,
+    "kind": "person",
+    "heading": "Frenburger",
+    "place": "Basel",
+    "surname": "Frenburger",
+    "forename": "",
+    "title": "Wittib von Rud.",
+    "house_no": "982",
+    "note": "Name aus Vorzeile",
+    "text": "Wittib von Rud. 982"
+   },
+   {
+    "line_from": 5,
+    "line_to": 5,
+    "kind": "person",
+    "heading": "Früh",
+    "place": "Basel",
+    "surname": "Früh",
+    "forename": "Daniel",
+    "house_no": "120",
+    "note": "†",
+    "text": "Früh, Daniel † 120"
+   },
+   {
+    "line_from": 6,
+    "line_to": 6,
+    "kind": "person",
+    "heading": "Früh",
+    "place": "Basel",
+    "surname": "Früh",
+    "forename": "Daniel",
+    "title": "A. B.",
+    "house_no": "12",
+    "note": "Name aus Vorzeile",
+    "text": "Daniel * A. B. 12"
+   },
+   {
+    "line_from": 7,
+    "line_to": 7,
+    "kind": "person",
+    "heading": "Früh",
+    "place": "Basel",
+    "surname": "Früh",
+    "forename": "Hieronimus",
+    "house_no": "1535",
+    "note": "Name aus Vorzeile",
+    "text": "Hieronimus 1535"
+   },
+   {
+    "line_from": 8,
+    "line_to": 8,
+    "kind": "person",
+    "heading": "Früh",
+    "place": "Basel",
+    "surname": "Früh",
+    "forename": "Joh. Caspar",
+    "house_no": "141",
+    "note": "Name aus Vorzeile",
+    "text": "Joh. Caspar 141"
+   },
+   {
+    "line_from": 9,
+    "line_to": 9,
+    "kind": "person",
+    "heading": "Früh",
+    "place": "Basel",
+    "surname": "Früh",
+    "forename": "Joh.",
+    "house_no": "1752 u. 1753",
+    "note": "Name aus Vorzeile",
+    "text": "Joh. 1752 u. 1753"
+   },
+   {
+    "line_from": 10,
+    "line_to": 10,
+    "kind": "person",
+    "heading": "Früh",
+    "place": "Basel",
+    "surname": "Früh",
+    "forename": "J. J.",
+    "occupation": "Specierer",
+    "house_no": "123",
+    "note": "Name aus Vorzeile, †",
+    "text": "J. J. Specierer † 123"
+   },
+   {
+    "line_from": 11,
+    "line_to": 11,
+    "kind": "person",
+    "heading": "Früh",
+    "place": "Basel",
+    "surname": "Früh",
+    "forename": "J. J.",
+    "occupation": "Sensal",
+    "house_no": "1426",
+    "note": "Name aus Vorzeile",
+    "text": "J. J. Sensal 1426"
+   },
+   {
+    "line_from": 12,
+    "line_to": 12,
+    "kind": "person",
+    "heading": "Früh",
+    "place": "Basel",
+    "surname": "Früh",
+    "forename": "Rud.",
+    "house_no": "194",
+    "note": "Name aus Vorzeile",
+    "text": "Rud. 194"
+   },
+   {
+    "line_from": 13,
+    "line_to": 13,
+    "kind": "person",
+    "heading": "Früh",
+    "place": "Basel",
+    "surname": "Früh",
+    "forename": "Samuel",
+    "house_no": "185",
+    "note": "Name aus Vorzeile, †",
+    "text": "Samuel † 185"
+   },
+   {
+    "line_from": 14,
+    "line_to": 14,
+    "kind": "person",
+    "heading": "Früh",
+    "place": "Basel",
+    "surname": "Früh",
+    "forename": "",
+    "title": "Wittib von Casp.",
+    "house_no": "119",
+    "note": "Name aus Vorzeile, †",
+    "text": "Wittib von Casp. † 119"
+   },
+   {
+    "line_from": 15,
+    "line_to": 15,
+    "kind": "person",
+    "heading": "Fuchs",
+    "place": "Basel",
+    "surname": "Fuchs",
+    "forename": "Carl Friedrich",
+    "house_no": "859",
+    "text": "Fuchs, Carl Friedrich 859"
+   },
+   {
+    "line_from": 16,
+    "line_to": 16,
+    "kind": "person",
+    "heading": "Fuchs",
+    "place": "Basel",
+    "surname": "Fuchs",
+    "forename": "Conrad",
+    "house_no": "806",
+    "note": "Name aus Vorzeile",
+    "text": "Conrad 806"
+   },
+   {
+    "line_from": 17,
+    "line_to": 17,
+    "kind": "person",
+    "heading": "Fuchs",
+    "place": "Basel",
+    "surname": "Fuchs",
+    "forename": "Joh. Jak.",
+    "house_no": "773",
+    "note": "Name aus Vorzeile",
+    "text": "Joh. Jak. 773"
+   },
+   {
+    "line_from": 18,
+    "line_to": 18,
+    "kind": "person",
+    "heading": "Fuchs",
+    "place": "Basel",
+    "surname": "Fuchs",
+    "forename": "Mathias",
+    "house_no": "1501",
+    "note": "Name aus Vorzeile",
+    "text": "Mathias 1501"
+   },
+   {
+    "line_from": 19,
+    "line_to": 19,
+    "kind": "person",
+    "heading": "Fuchs",
+    "place": "Basel",
+    "surname": "Fuchs",
+    "forename": "",
+    "title": "Wittib von Cone",
+    "house_no": "804",
+    "note": "Name aus Vorzeile",
+    "text": "Wittib von Cone 804"
+   },
+   {
+    "line_from": 20,
+    "line_to": 20,
+    "kind": "person",
+    "heading": "Fürbringer",
+    "place": "Basel",
+    "surname": "Fürbringer",
+    "forename": "Mathens",
+    "house_no": "114",
+    "note": "†",
+    "text": "Fürbringer, Mathens † 114"
+   },
+   {
+    "line_from": 21,
+    "line_to": 21,
+    "kind": "person",
+    "heading": "Fürstenberger",
+    "place": "Basel",
+    "surname": "Fürstenberger",
+    "forename": "Georg",
+    "house_no": "1482",
+    "text": "Fürstenberger, Georg 1482"
+   },
+   {
+    "line_from": 22,
+    "line_to": 22,
+    "kind": "person",
+    "heading": "Fürstenberger",
+    "place": "Basel",
+    "surname": "Fürstenberger",
+    "forename": "Joh.",
+    "title": "jgr.",
+    "house_no": "375",
+    "note": "Name aus Vorzeile",
+    "text": "Joh. jgr. 375"
+   },
+   {
+    "line_from": 23,
+    "line_to": 23,
+    "kind": "person",
+    "heading": "Fürstenberger",
+    "place": "Basel",
+    "surname": "Fürstenberger",
+    "forename": "Joh.",
+    "title": "älter",
+    "house_no": "1709",
+    "note": "Name aus Vorzeile",
+    "text": "Joh. älter 1709"
+   },
+   {
+    "line_from": 24,
+    "line_to": 24,
+    "kind": "person",
+    "heading": "Fürstenberger",
+    "place": "Basel",
+    "surname": "Fürstenberger",
+    "forename": "Joh. Jak.",
+    "house_no": "70",
+    "note": "Name aus Vorzeile",
+    "text": "Joh. Jak. 70"
+   },
+   {
+    "line_from": 25,
+    "line_to": 25,
+    "kind": "person",
+    "heading": "Fus",
+    "place": "Basel",
+    "surname": "Fus",
+    "forename": "Heinrich",
+    "title": "älter",
+    "house_no": "438",
+    "text": "Fus, Heinrich, älter 438"
+   },
+   {
+    "line_from": 26,
+    "line_to": 26,
+    "kind": "person",
+    "heading": "Fus",
+    "place": "Basel",
+    "surname": "Fus",
+    "forename": "Heinr.",
+    "title": "jgr.",
+    "occupation": "Müller",
+    "house_no": "302",
+    "note": "Name aus Vorzeile, †",
+    "text": "Heinr. jgr. Müller † 302"
+   },
+   {
+    "line_from": 27,
+    "line_to": 27,
+    "kind": "person",
+    "heading": "Gärtner",
+    "place": "Basel",
+    "surname": "Gärtner",
+    "forename": "Niklaus",
+    "house_no": "719",
+    "text": "Gärtner, Niklaus 719"
+   },
+   {
+    "line_from": 28,
+    "line_to": 28,
+    "kind": "person",
+    "heading": "Gas",
+    "place": "Basel",
+    "surname": "Gas",
+    "forename": "Hans Georg",
+    "house_no": "1390",
+    "text": "Gas, Hans Georg 1390"
+   },
+   {
+    "line_from": 29,
+    "line_to": 29,
+    "kind": "person",
+    "heading": "Gas",
+    "place": "Basel",
+    "surname": "Gas",
+    "forename": "Joh. Jak.",
+    "house_no": "74",
+    "note": "Name aus Vorzeile, †",
+    "text": "Joh. Jak. † 74"
+   },
+   {
+    "line_from": 30,
+    "line_to": 30,
+    "kind": "person",
+    "heading": "Gas",
+    "place": "Basel",
+    "surname": "Gas",
+    "forename": "Melchior",
+    "house_no": "1642",
+    "note": "Name aus Vorzeile",
+    "text": "Melchior 1642"
+   },
+   {
+    "line_from": 31,
+    "line_to": 31,
+    "kind": "person",
+    "heading": "Gas",
+    "place": "Basel",
+    "surname": "Gas",
+    "forename": "Niklaus",
+    "house_no": "163",
+    "note": "Name aus Vorzeile",
+    "text": "Niklaus 163"
+   },
+   {
+    "line_from": 32,
+    "line_to": 32,
+    "kind": "person",
+    "heading": "Gas",
+    "place": "Basel",
+    "surname": "Gas",
+    "forename": "Rud.",
+    "occupation": "Schiffwirth",
+    "house_no": "1146",
+    "note": "Name aus Vorzeile",
+    "text": "Rud. Schiffwirth 1146"
+   },
+   {
+    "line_from": 33,
+    "line_to": 33,
+    "kind": "person",
+    "heading": "Gas",
+    "place": "Basel",
+    "surname": "Gas",
+    "forename": "Rud.",
+    "occupation": "Schuhmach.",
+    "house_no": "180",
+    "note": "Name aus Vorzeile",
+    "text": "Rud. Schuhmach. 180"
+   },
+   {
+    "line_from": 34,
+    "line_to": 34,
+    "kind": "person",
+    "heading": "Gasser",
+    "place": "Basel",
+    "surname": "Gasser",
+    "forename": "Ludw.",
+    "title": "Wittib",
+    "house_no": "836",
+    "text": "Gasser, Ludw. Wittib 836"
+   },
+   {
+    "line_from": 35,
+    "line_to": 35,
+    "kind": "person",
+    "heading": "Gasser",
+    "place": "Basel",
+    "surname": "Gasser",
+    "forename": "Niklaus",
+    "house_no": "205",
+    "note": "Name aus Vorzeile",
+    "text": "Niklaus 205"
+   },
+   {
+    "line_from": 36,
+    "line_to": 36,
+    "kind": "person",
+    "heading": "Geiger",
+    "place": "Basel",
+    "surname": "Geiger",
+    "forename": "Joh. Jak.",
+    "house_no": "309",
+    "text": "Geiger, Joh. Jak. 309"
+   },
+   {
+    "line_from": 37,
+    "line_to": 37,
+    "kind": "person",
+    "heading": "Geiger",
+    "place": "Basel",
+    "surname": "Geiger",
+    "forename": "Christof",
+    "title": "älter",
+    "house_no": "1093",
+    "note": "Name aus Vorzeile",
+    "text": "Christof, älter 1093"
+   },
+   {
+    "line_from": 38,
+    "line_to": 38,
+    "kind": "person",
+    "heading": "Geiger",
+    "place": "Basel",
+    "surname": "Geiger",
+    "forename": "Christof",
+    "title": "jgr.",
+    "house_no": "177",
+    "note": "Name aus Vorzeile",
+    "text": "Christof, jgr. 177"
+   },
+   {
+    "line_from": 39,
+    "line_to": 39,
+    "kind": "person",
+    "heading": "Geiger",
+    "place": "Basel",
+    "surname": "Geiger",
+    "forename": "",
+    "title": "Wittib",
+    "house_no": "11",
+    "note": "Name aus Vorzeile",
+    "text": "Wittib 11"
+   },
+   {
+    "line_from": 40,
+    "line_to": 40,
+    "kind": "verweis",
+    "heading": "Geign",
+    "place": "Basel",
+    "surname": "Geign",
+    "text": "Geign f. Gengy."
+   },
+   {
+    "line_from": 41,
+    "line_to": 41,
+    "kind": "person",
+    "heading": "Geist",
+    "place": "Basel",
+    "surname": "Geist",
+    "forename": "Joseph",
+    "house_no": "167",
+    "text": "Geist, Joseph 167"
+   },
+   {
+    "line_from": 42,
+    "line_to": 42,
+    "kind": "person",
+    "heading": "Genufusens-Fren",
+    "place": "Basel",
+    "surname": "Genufusens-Fren",
+    "house_no": "949",
+    "text": "Genufusens-Fren 949"
+   },
+   {
+    "line_from": 43,
+    "line_to": 43,
+    "kind": "person",
+    "heading": "Genufusens-Fren",
+    "place": "Basel",
+    "surname": "Genufusens-Fren",
+    "forename": "Peter",
+    "occupation": "Postmstr.",
+    "house_no": "173",
+    "note": "Name aus Vorzeile",
+    "text": "Peter, Postmstr. 173"
+   },
+   {
+    "line_from": 44,
+    "line_to": 44,
+    "kind": "person",
+    "heading": "Genufusens-Fren",
+    "place": "Basel",
+    "surname": "Genufusens-Fren",
+    "forename": "Pet.",
+    "occupation": "Altgerichtsh.",
+    "house_no": "1453",
+    "note": "Name aus Vorzeile",
+    "text": "Pet. Altgerichtsh. 1453"
+   },
+   {
+    "line_from": 3,
+    "line_to": 3,
+    "kind": "person",
+    "heading": "Genufusens-Respinger",
+    "place": "Basel",
+    "surname": "Genufusens-Respinger",
+    "house_no": "950",
+    "text": "Genufusens-Respinger 950"
+   },
+   {
+    "line_from": 4,
+    "line_to": 4,
+    "kind": "person",
+    "heading": "Genufusens-Respinger",
+    "place": "Basel",
+    "surname": "Genufusens-Respinger",
+    "forename": "Rudolf",
+    "house_no": "1177",
+    "note": "Name aus Vorzeile",
+    "text": "Rudolf 1177"
+   },
+   {
+    "line_from": 5,
+    "line_to": 5,
+    "kind": "person",
+    "heading": "Gensd'arme",
+    "place": "Basel",
+    "surname": "Gensd'arme",
+    "forename": "Michel",
+    "house_no": "925",
+    "text": "Gensd'arme, Michel 925"
+   },
+   {
+    "line_from": 6,
+    "line_to": 6,
+    "kind": "person",
+    "heading": "Gengenbach",
+    "place": "Basel",
+    "surname": "Gengenbach",
+    "forename": "Christ.",
+    "occupation": "Not.",
+    "house_no": "1598",
+    "text": "Gengenbach, Christ. Not. 1598"
+   },
+   {
+    "line_from": 7,
+    "line_to": 7,
+    "kind": "person",
+    "heading": "Gengenbach",
+    "place": "Basel",
+    "surname": "Gengenbach",
+    "forename": "Joh. Franz",
+    "house_no": "200",
+    "note": "Name aus Vorzeile, †",
+    "text": "Joh. Franz † 200"
+   },
+   {
+    "line_from": 8,
+    "line_to": 8,
+    "kind": "person",
+    "heading": "Gengenbach",
+    "place": "Basel",
+    "surname": "Gengenbach",
+    "forename": "Jak.",
+    "title": "Wittib",
+    "house_no": "668",
+    "note": "Name aus Vorzeile",
+    "text": "Jak. Wittib 668"
+   },
+   {
+    "line_from": 9,
+    "line_to": 9,
+    "kind": "person",
+    "heading": "Georg",
+    "place": "Basel",
+    "surname": "Georg",
+    "forename": "Achilles",
+    "house_no": "687",
+    "text": "Georg Achilles 687"
+   },
+   {
+    "line_from": 10,
+    "line_to": 10,
+    "kind": "person",
+    "heading": "Georg",
+    "place": "Basel",
+    "surname": "Georg",
+    "forename": "Em",
+    "house_name": "zum Lämli",
+    "house_no": "1602",
+    "note": "Name aus Vorzeile",
+    "text": "Em zum Lämli 1602"
+   },
+   {
+    "line_from": 11,
+    "line_to": 11,
+    "kind": "person",
+    "heading": "Georg",
+    "place": "Basel",
+    "surname": "Georg",
+    "forename": "Emanuel",
+    "house_no": "515",
+    "note": "Name aus Vorzeile",
+    "text": "Emanuel 515"
+   },
+   {
+    "line_from": 12,
+    "line_to": 13,
+    "kind": "person",
+    "heading": "Georg",
+    "place": "Basel",
+    "surname": "Georg",
+    "forename": "J. J.",
+    "title": "jgr.",
+    "house_name": "zum Nebstock",
+    "house_no": "1609",
+    "text": "Georg, J. J. jgr. zum Nebstock 1609"
+   },
+   {
+    "line_from": 14,
+    "line_to": 14,
+    "kind": "person",
+    "heading": "Georg",
+    "place": "Basel",
+    "surname": "Georg",
+    "forename": "J. J.",
+    "title": "Sohn",
+    "house_no": "379",
+    "note": "Name aus Vorzeile, †",
+    "text": "J. J. Sohn † 379"
+   },
+   {
+    "line_from": 15,
+    "line_to": 15,
+    "kind": "person",
+    "heading": "Georg",
+    "place": "Basel",
+    "surname": "Georg",
+    "forename": "Caspar",
+    "house_no": "1604",
+    "note": "Name aus Vorzeile",
+    "text": "Caspar 1604"
+   },
+   {
+    "line_from": 16,
+    "line_to": 16,
+    "kind": "person",
+    "heading": "Georg",
+    "place": "Basel",
+    "surname": "Georg",
+    "forename": "",
+    "title": "Wittib von J. J.",
+    "house_no": "1602",
+    "note": "Name aus Vorzeile",
+    "text": "Wittib von J. J. 1602"
+   },
+   {
+    "line_from": 17,
+    "line_to": 17,
+    "kind": "person",
+    "heading": "Gerber",
+    "place": "Basel",
+    "surname": "Gerber",
+    "forename": "David",
+    "house_no": "767",
+    "text": "Gerber, David 767"
+   },
+   {
+    "line_from": 18,
+    "line_to": 18,
+    "kind": "person",
+    "heading": "Gernler",
+    "place": "Basel",
+    "surname": "Gernler",
+    "forename": "Caspar",
+    "house_no": "1158",
+    "text": "Gernler, Caspar 1158"
+   },
+   {
+    "line_from": 19,
+    "line_to": 19,
+    "kind": "person",
+    "heading": "Gernler",
+    "place": "Basel",
+    "surname": "Gernler",
+    "forename": "Jakob",
+    "house_no": "1337",
+    "note": "Name aus Vorzeile",
+    "text": "Jakob 1337"
+   },
+   {
+    "line_from": 20,
+    "line_to": 20,
+    "kind": "person",
+    "heading": "Gerster",
+    "place": "Basel",
+    "surname": "Gerster",
+    "forename": "Friedrich",
+    "house_no": "646",
+    "text": "Gerster, Friedrich 646"
+   },
+   {
+    "line_from": 21,
+    "line_to": 21,
+    "kind": "person",
+    "heading": "Gerster",
+    "place": "Basel",
+    "surname": "Gerster",
+    "forename": "Joh. Jak.",
+    "house_no": "677",
+    "note": "Name aus Vorzeile",
+    "text": "Joh. Jak. 677"
+   },
+   {
+    "line_from": 22,
+    "line_to": 22,
+    "kind": "person",
+    "heading": "Geßler",
+    "place": "Basel",
+    "surname": "Geßler",
+    "forename": "Andreas",
+    "house_no": "269",
+    "note": "†",
+    "text": "Geßler, Andreas † 269"
+   },
+   {
+    "line_from": 23,
+    "line_to": 23,
+    "kind": "person",
+    "heading": "Geßler",
+    "place": "Basel",
+    "surname": "Geßler",
+    "forename": "Christof",
+    "house_no": "1153",
+    "note": "Name aus Vorzeile",
+    "text": "Christof 1153"
+   },
+   {
+    "line_from": 24,
+    "line_to": 24,
+    "kind": "person",
+    "heading": "Geßler",
+    "place": "Basel",
+    "surname": "Geßler",
+    "forename": "Franz",
+    "house_no": "140",
+    "note": "Name aus Vorzeile, †",
+    "text": "Franz † 140"
+   },
+   {
+    "line_from": 25,
+    "line_to": 25,
+    "kind": "person",
+    "heading": "Geßler",
+    "place": "Basel",
+    "surname": "Geßler",
+    "forename": "Leonhard",
+    "house_no": "868",
+    "note": "Name aus Vorzeile",
+    "text": "Leonhard 868"
+   },
+   {
+    "line_from": 26,
+    "line_to": 26,
+    "kind": "person",
+    "heading": "Geßler",
+    "place": "Basel",
+    "surname": "Geßler",
+    "forename": "Melchior",
+    "house_no": "1152",
+    "note": "Name aus Vorzeile",
+    "text": "Melchior 1152"
+   },
+   {
+    "line_from": 27,
+    "line_to": 27,
+    "kind": "person",
+    "heading": "Geßler",
+    "place": "Basel",
+    "surname": "Geßler",
+    "forename": "Peter",
+    "house_no": "1077",
+    "note": "Name aus Vorzeile",
+    "text": "Peter 1077"
+   },
+   {
+    "line_from": 28,
+    "line_to": 28,
+    "kind": "person",
+    "heading": "Geßler",
+    "place": "Basel",
+    "surname": "Geßler",
+    "forename": "Rudolf",
+    "house_no": "455",
+    "note": "Name aus Vorzeile",
+    "text": "Rudolf 455"
+   },
+   {
+    "line_from": 29,
+    "line_to": 29,
+    "kind": "person",
+    "heading": "Geßler",
+    "place": "Basel",
+    "surname": "Geßler",
+    "forename": "Samuel",
+    "house_no": "265",
+    "note": "Name aus Vorzeile, †",
+    "text": "Samuel † 265"
+   },
+   {
+    "line_from": 30,
+    "line_to": 30,
+    "kind": "person",
+    "heading": "Gengy",
+    "place": "Basel",
+    "surname": "Gengy",
+    "forename": "Hieronimus",
+    "house_no": "1417",
+    "text": "Gengy, Hieronimus 1417"
+   },
+   {
+    "line_from": 31,
+    "line_to": 31,
+    "kind": "person",
+    "heading": "Gengy",
+    "place": "Basel",
+    "surname": "Gengy",
+    "forename": "Thomas",
+    "house_no": "97",
+    "note": "Name aus Vorzeile",
+    "text": "Thomas 97"
+   },
+   {
+    "line_from": 32,
+    "line_to": 32,
+    "kind": "person",
+    "heading": "Gengy",
+    "place": "Basel",
+    "surname": "Gengy",
+    "forename": "",
+    "title": "Wittib",
+    "house_no": "173",
+    "note": "Name aus Vorzeile",
+    "text": "Wittib 173"
+   },
+   {
+    "line_from": 33,
+    "line_to": 33,
+    "kind": "person",
+    "heading": "Geymüller",
+    "place": "Basel",
+    "surname": "Geymüller",
+    "forename": "Cath.",
+    "title": "Jgfr.",
+    "house_no": "113",
+    "text": "Geymüller, Jgfr. Cath. 113"
+   },
+   {
+    "line_from": 34,
+    "line_to": 34,
+    "kind": "person",
+    "heading": "Geymüller",
+    "place": "Basel",
+    "surname": "Geymüller",
+    "forename": "Emanuel",
+    "house_no": "1630",
+    "note": "Name aus Vorzeile",
+    "text": "Emanuel 1630"
+   },
+   {
+    "line_from": 35,
+    "line_to": 35,
+    "kind": "person",
+    "heading": "Geymüller",
+    "place": "Basel",
+    "surname": "Geymüller",
+    "forename": "Niklaus",
+    "house_no": "1068",
+    "note": "Name aus Vorzeile",
+    "text": "Niklaus 1068"
+   },
+   {
+    "line_from": 36,
+    "line_to": 36,
+    "kind": "person",
+    "heading": "Giesen",
+    "place": "Basel",
+    "surname": "Giesen",
+    "occupation": "Buchbinder",
+    "house_no": "1088",
+    "text": "Giesen, Buchbinder 1088"
+   },
+   {
+    "line_from": 37,
+    "line_to": 37,
+    "kind": "verweis",
+    "heading": "Gislin",
+    "place": "Basel",
+    "surname": "Gislin",
+    "text": "Gislin f. Gysin."
+   },
+   {
+    "line_from": 38,
+    "line_to": 38,
+    "kind": "person",
+    "heading": "Glaser",
+    "place": "Basel",
+    "surname": "Glaser",
+    "forename": "Andreas",
+    "house_no": "1393",
+    "text": "Glaser, Andreas 1393"
+   },
+   {
+    "line_from": 39,
+    "line_to": 39,
+    "kind": "person",
+    "heading": "Glaser",
+    "place": "Basel",
+    "surname": "Glaser",
+    "forename": "Rudolf",
+    "house_no": "1526",
+    "note": "Name aus Vorzeile",
+    "text": "Rudolf 1526"
+   },
+   {
+    "line_from": 40,
+    "line_to": 40,
+    "kind": "person",
+    "heading": "Glaser",
+    "place": "Basel",
+    "surname": "Glaser",
+    "forename": "Wilhelm",
+    "house_no": "1236",
+    "note": "Name aus Vorzeile",
+    "text": "Wilhelm 1236"
+   },
+   {
+    "line_from": 41,
+    "line_to": 41,
+    "kind": "person",
+    "heading": "Glaz",
+    "place": "Basel",
+    "surname": "Glaz",
+    "forename": "Caspar",
+    "house_no": "393",
+    "note": "†",
+    "text": "Glaz, Caspar † 393"
+   },
+   {
+    "line_from": 42,
+    "line_to": 42,
+    "kind": "person",
+    "heading": "Glock",
+    "place": "Basel",
+    "surname": "Glock",
+    "forename": "Joh. Jak.",
+    "house_no": "666",
+    "text": "Glock, Joh. Jak. 666"
+   },
+   {
+    "line_from": 43,
+    "line_to": 43,
+    "kind": "person",
+    "heading": "Glock",
+    "place": "Basel",
+    "surname": "Glock",
+    "forename": "",
+    "occupation": "Unterbestäter",
+    "house_no": "712",
+    "note": "Name aus Vorzeile",
+    "text": "Unterbestäter 712"
+   },
+   {
+    "line_from": 44,
+    "line_to": 44,
+    "kind": "person",
+    "heading": "Glock",
+    "place": "Basel",
+    "surname": "Glock",
+    "forename": "Jak.",
+    "title": "Wittib",
+    "house_no": "1018",
+    "note": "Name aus Vorzeile",
+    "text": "Jak. Wittib 1018"
+   }
+  ],
+  "first_entry_continues": false,
+  "last_entry_continues": false,
+  "complete": true
+ },
+ "problems": [],
+ "ok": true,
+ "finished": "2026-11-22T06:24:17+01:00",
+ "last_error": null
+}

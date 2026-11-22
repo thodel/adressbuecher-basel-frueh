@@ -10,3 +10,10 @@ site/data: 12743 Einträge, 14938 Zeilen, 891 Seiten; Arten {'firma': 153, 'pers
 04_entries.csv: 13135 Zeilen
 site/data: 13135 Einträge, 15413 Zeilen, 891 Seiten; Arten {'firma': 246, 'person': 12871, 'sonst': 18}
 15.11.2026 03:11 done 1800: 18 von 18 Seiten gültig (qwen)
+22.11.2026 03:00 1811: Gemini nicht verfügbar (kein Schlüssel oder Ausgabenlimit), lese mit qwen3.8; zur Neulesung vormerken
+22.11.2026 03:00 start 1811 mit qwen (qwen-v1)
+02_lines.csv: 21712 Zeilen
+03_page_status.csv: 891 Zeilen
+04_entries.csv: 18407 Zeilen
+site/data: 18407 Einträge, 21712 Zeilen, 891 Seiten; Arten {'firma': 273, 'person': 17755, 'sonst': 140, 'institution': 232, 'verweis': 7}
+22.11.2026 12:49 done 1811: 234 von 253 Seiten gültig (qwen)

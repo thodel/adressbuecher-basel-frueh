@@ -1,0 +1,330 @@
+{
+ "run": "qwen-v1",
+ "model": "qwen3.8-27b",
+ "prompt_sha": "7e3f68da3e41",
+ "volume": "1811",
+ "page": 99,
+ "section": "nummernbuch",
+ "started": "2026-11-22T04:03:27+01:00",
+ "thinking": "low",
+ "temperature": 0.0,
+ "finish_reason": "STOP",
+ "usage": {
+  "prompt": 3779,
+  "output": 2457,
+  "thoughts": null
+ },
+ "seconds": 41.4,
+ "response_text": "{\n  \"printed_page\": null,\n  \"running_head\": \"Aeschen Quartier.\",\n  \"lines\": [\n    \"Aeschen Quartier.\",\n    \"N°. | Namen der Hauseigenthümer | Strassen.\",\n    \"oder Bewohner.\",\n    \"1160 | Heinrich Hindenlang, Leinentuch- und | Gerbergass.\",\n    \"Specereyhandlung.\",\n    \"1161 | Joh. Jakob Meyer, Verordneter zur\",\n    \"Fuhrwaage.\",\n    \"1162 | Rudolf Brändlin, Handelsmann.\",\n    \"— | Frau Wittib Brändlin.\",\n    \"— | Jgfr. Brandmüller.\",\n    \"1163 | Johannes Kefinger, Commissionair.\",\n    \"1164 | Wittib von Em. Beck.\",\n    \"1165 | Rudolf Löw, Handelsmann.\",\n    \"— | Gottfried Wägelin, Fabrikarbeiter.\",\n    \"1166 | Schwestern Bischof.\",\n    \"1167 | J. J. Weiss, Rädler.\"\n  ],\n  \"entries\": [\n    {\n      \"line_from\": 4,\n      \"line_to\": 5,\n      \"kind\": \"person\",\n      \"heading\": \"Aeschen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Hindenlang\",\n      \"forename\": \"Heinrich\",\n      \"title\": \"\",\n      \"occupation\": \"Leinentuch- und Specereyhandlung\",\n      \"address\": \"Gerbergass. 1160\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Gerbergass.\",\n      \"house_no\": \"1160\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Heinrich Hindenlang, Leinentuch- und Specereyhandlung.\"\n    },\n    {\n      \"line_from\": 6,\n      \"line_to\": 7,\n      \"kind\": \"person\",\n      \"heading\": \"Aeschen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Meyer\",\n      \"forename\": \"Joh. Jakob\",\n      \"title\": \"\",\n      \"occupation\": \"Verordneter zur Fuhrwaage\",\n      \"address\": \"Gerbergass. 1161\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Gerbergass.\",\n      \"house_no\": \"1161\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Joh. Jakob Meyer, Verordneter zur Fuhrwaage.\"\n    },\n    {\n      \"line_from\": 8,\n      \"line_to\": 8,\n      \"kind\": \"person\",\n      \"heading\": \"Aeschen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Brändlin\",\n      \"forename\": \"Rudolf\",\n      \"title\": \"\",\n      \"occupation\": \"Handelsmann\",\n      \"address\": \"Gerbergass. 1162\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Gerbergass.\",\n      \"house_no\": \"1162\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Rudolf Brändlin, Handelsmann.\"\n    },\n    {\n      \"line_from\": 9,\n      \"line_to\": 9,\n      \"kind\": \"person\",\n      \"heading\": \"Aeschen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Brändlin\",\n      \"forename\": \"\",\n      \"title\": \"Frau Wittib\",\n      \"occupation\": \"\",\n      \"address\": \"Gerbergass. 1162\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Gerbergass.\",\n      \"house_no\": \"1162\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Frau Wittib Brändlin.\"\n    },\n    {\n      \"line_from\": 10,\n      \"line_to\": 10,\n      \"kind\": \"person\",\n      \"heading\": \"Aeschen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Brandmüller\",\n      \"forename\": \"\",\n      \"title\": \"Jgfr.\",\n      \"occupation\": \"\",\n      \"address\": \"Gerbergass. 1162\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Gerbergass.\",\n      \"house_no\": \"1162\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Jgfr. Brandmüller.\"\n    },\n    {\n      \"line_from\": 11,\n      \"line_to\": 11,\n      \"kind\": \"person\",\n      \"heading\": \"Aeschen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Kefinger\",\n      \"forename\": \"Johannes\",\n      \"title\": \"\",\n      \"occupation\": \"Commissionair\",\n      \"address\": \"Gerbergass. 1163\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Gerbergass.\",\n      \"house_no\": \"1163\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Johannes Kefinger, Commissionair.\"\n    },\n    {\n      \"line_from\": 12,\n      \"line_to\": 12,\n      \"kind\": \"person\",\n      \"heading\": \"Aeschen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Beck\",\n      \"forename\": \"Em.\",\n      \"title\": \"Wittib von\",\n      \"occupation\": \"\",\n      \"address\": \"Gerbergass. 1164\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Gerbergass.\",\n      \"house_no\": \"1164\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Wittib von Em. Beck.\"\n    },\n    {\n      \"line_from\": 13,\n      \"line_to\": 13,\n      \"kind\": \"person\",\n      \"heading\": \"Aeschen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Löw\",\n      \"forename\": \"Rudolf\",\n      \"title\": \"\",\n      \"occupation\": \"Handelsmann\",\n      \"address\": \"Gerbergass. 1165\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Gerbergass.\",\n      \"house_no\": \"1165\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Rudolf Löw, Handelsmann.\"\n    },\n    {\n      \"line_from\": 14,\n      \"line_to\": 14,\n      \"kind\": \"person\",\n      \"heading\": \"Aeschen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Wägelin\",\n      \"forename\": \"Gottfried\",\n      \"title\": \"\",\n      \"occupation\": \"Fabrikarbeiter\",\n      \"address\": \"Gerbergass. 1165\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Gerbergass.\",\n      \"house_no\": \"1165\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Gottfried Wägelin, Fabrikarbeiter.\"\n    },\n    {\n      \"line_from\": 15,\n      \"line_to\": 15,\n      \"kind\": \"person\",\n      \"heading\": \"Aeschen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bischof\",\n      \"forename\": \"\",\n      \"title\": \"Schwestern\",\n      \"occupation\": \"\",\n      \"address\": \"Gerbergass. 1166\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Gerbergass.\",\n      \"house_no\": \"1166\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Schwestern Bischof.\"\n    },\n    {\n      \"line_from\": 16,\n      \"line_to\": 16,\n      \"kind\": \"person\",\n      \"heading\": \"Aeschen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Weiss\",\n      \"forename\": \"J. J.\",\n      \"title\": \"\",\n      \"occupation\": \"Rädler\",\n      \"address\": \"Gerbergass. 1167\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Gerbergass.\",\n      \"house_no\": \"1167\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"J. J. Weiss, Rädler.\"\n    }\n  ],\n  \"first_entry_continues\": false,\n  \"last_entry_continues\": false,\n  \"complete\": true\n}",
+ "lines_numbered": true,
+ "parsed": {
+  "printed_page": null,
+  "running_head": "Aeschen Quartier.",
+  "lines": [
+   {
+    "n": 1,
+    "text": "Aeschen Quartier."
+   },
+   {
+    "n": 2,
+    "text": "N°. | Namen der Hauseigenthümer | Strassen."
+   },
+   {
+    "n": 3,
+    "text": "oder Bewohner."
+   },
+   {
+    "n": 4,
+    "text": "1160 | Heinrich Hindenlang, Leinentuch- und | Gerbergass."
+   },
+   {
+    "n": 5,
+    "text": "Specereyhandlung."
+   },
+   {
+    "n": 6,
+    "text": "1161 | Joh. Jakob Meyer, Verordneter zur"
+   },
+   {
+    "n": 7,
+    "text": "Fuhrwaage."
+   },
+   {
+    "n": 8,
+    "text": "1162 | Rudolf Brändlin, Handelsmann."
+   },
+   {
+    "n": 9,
+    "text": "— | Frau Wittib Brändlin."
+   },
+   {
+    "n": 10,
+    "text": "— | Jgfr. Brandmüller."
+   },
+   {
+    "n": 11,
+    "text": "1163 | Johannes Kefinger, Commissionair."
+   },
+   {
+    "n": 12,
+    "text": "1164 | Wittib von Em. Beck."
+   },
+   {
+    "n": 13,
+    "text": "1165 | Rudolf Löw, Handelsmann."
+   },
+   {
+    "n": 14,
+    "text": "— | Gottfried Wägelin, Fabrikarbeiter."
+   },
+   {
+    "n": 15,
+    "text": "1166 | Schwestern Bischof."
+   },
+   {
+    "n": 16,
+    "text": "1167 | J. J. Weiss, Rädler."
+   }
+  ],
+  "entries": [
+   {
+    "line_from": 4,
+    "line_to": 5,
+    "kind": "person",
+    "heading": "Aeschen Quartier",
+    "place": "Basel",
+    "surname": "Hindenlang",
+    "forename": "Heinrich",
+    "title": "",
+    "occupation": "Leinentuch- und Specereyhandlung",
+    "address": "Gerbergass. 1160",
+    "quarter": "Aeschen Quartier",
+    "street": "Gerbergass.",
+    "house_no": "1160",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "",
+    "text": "Heinrich Hindenlang, Leinentuch- und Specereyhandlung."
+   },
+   {
+    "line_from": 6,
+    "line_to": 7,
+    "kind": "person",
+    "heading": "Aeschen Quartier",
+    "place": "Basel",
+    "surname": "Meyer",
+    "forename": "Joh. Jakob",
+    "title": "",
+    "occupation": "Verordneter zur Fuhrwaage",
+    "address": "Gerbergass. 1161",
+    "quarter": "Aeschen Quartier",
+    "street": "Gerbergass.",
+    "house_no": "1161",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Joh. Jakob Meyer, Verordneter zur Fuhrwaage."
+   },
+   {
+    "line_from": 8,
+    "line_to": 8,
+    "kind": "person",
+    "heading": "Aeschen Quartier",
+    "place": "Basel",
+    "surname": "Brändlin",
+    "forename": "Rudolf",
+    "title": "",
+    "occupation": "Handelsmann",
+    "address": "Gerbergass. 1162",
+    "quarter": "Aeschen Quartier",
+    "street": "Gerbergass.",
+    "house_no": "1162",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Rudolf Brändlin, Handelsmann."
+   },
+   {
+    "line_from": 9,
+    "line_to": 9,
+    "kind": "person",
+    "heading": "Aeschen Quartier",
+    "place": "Basel",
+    "surname": "Brändlin",
+    "forename": "",
+    "title": "Frau Wittib",
+    "occupation": "",
+    "address": "Gerbergass. 1162",
+    "quarter": "Aeschen Quartier",
+    "street": "Gerbergass.",
+    "house_no": "1162",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Frau Wittib Brändlin."
+   },
+   {
+    "line_from": 10,
+    "line_to": 10,
+    "kind": "person",
+    "heading": "Aeschen Quartier",
+    "place": "Basel",
+    "surname": "Brandmüller",
+    "forename": "",
+    "title": "Jgfr.",
+    "occupation": "",
+    "address": "Gerbergass. 1162",
+    "quarter": "Aeschen Quartier",
+    "street": "Gerbergass.",
+    "house_no": "1162",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Jgfr. Brandmüller."
+   },
+   {
+    "line_from": 11,
+    "line_to": 11,
+    "kind": "person",
+    "heading": "Aeschen Quartier",
+    "place": "Basel",
+    "surname": "Kefinger",
+    "forename": "Johannes",
+    "title": "",
+    "occupation": "Commissionair",
+    "address": "Gerbergass. 1163",
+    "quarter": "Aeschen Quartier",
+    "street": "Gerbergass.",
+    "house_no": "1163",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Johannes Kefinger, Commissionair."
+   },
+   {
+    "line_from": 12,
+    "line_to": 12,
+    "kind": "person",
+    "heading": "Aeschen Quartier",
+    "place": "Basel",
+    "surname": "Beck",
+    "forename": "Em.",
+    "title": "Wittib von",
+    "occupation": "",
+    "address": "Gerbergass. 1164",
+    "quarter": "Aeschen Quartier",
+    "street": "Gerbergass.",
+    "house_no": "1164",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Wittib von Em. Beck."
+   },
+   {
+    "line_from": 13,
+    "line_to": 13,
+    "kind": "person",
+    "heading": "Aeschen Quartier",
+    "place": "Basel",
+    "surname": "Löw",
+    "forename": "Rudolf",
+    "title": "",
+    "occupation": "Handelsmann",
+    "address": "Gerbergass. 1165",
+    "quarter": "Aeschen Quartier",
+    "street": "Gerbergass.",
+    "house_no": "1165",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Rudolf Löw, Handelsmann."
+   },
+   {
+    "line_from": 14,
+    "line_to": 14,
+    "kind": "person",
+    "heading": "Aeschen Quartier",
+    "place": "Basel",
+    "surname": "Wägelin",
+    "forename": "Gottfried",
+    "title": "",
+    "occupation": "Fabrikarbeiter",
+    "address": "Gerbergass. 1165",
+    "quarter": "Aeschen Quartier",
+    "street": "Gerbergass.",
+    "house_no": "1165",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Gottfried Wägelin, Fabrikarbeiter."
+   },
+   {
+    "line_from": 15,
+    "line_to": 15,
+    "kind": "person",
+    "heading": "Aeschen Quartier",
+    "place": "Basel",
+    "surname": "Bischof",
+    "forename": "",
+    "title": "Schwestern",
+    "occupation": "",
+    "address": "Gerbergass. 1166",
+    "quarter": "Aeschen Quartier",
+    "street": "Gerbergass.",
+    "house_no": "1166",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Schwestern Bischof."
+   },
+   {
+    "line_from": 16,
+    "line_to": 16,
+    "kind": "person",
+    "heading": "Aeschen Quartier",
+    "place": "Basel",
+    "surname": "Weiss",
+    "forename": "J. J.",
+    "title": "",
+    "occupation": "Rädler",
+    "address": "Gerbergass. 1167",
+    "quarter": "Aeschen Quartier",
+    "street": "Gerbergass.",
+    "house_no": "1167",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "J. J. Weiss, Rädler."
+   }
+  ],
+  "first_entry_continues": false,
+  "last_entry_continues": false,
+  "complete": true
+ },
+ "problems": [],
+ "ok": true,
+ "finished": "2026-11-22T04:04:09+01:00",
+ "last_error": null
+}

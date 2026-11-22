@@ -1,0 +1,305 @@
+{
+ "run": "qwen-v1",
+ "model": "qwen3.8-27b",
+ "prompt_sha": "7e3f68da3e41",
+ "volume": "1811",
+ "page": 58,
+ "section": "nummernbuch",
+ "started": "2026-11-22T03:30:33+01:00",
+ "thinking": "low",
+ "temperature": 0.0,
+ "finish_reason": "STOP",
+ "usage": {
+  "prompt": 3740,
+  "output": 2271,
+  "thoughts": null
+ },
+ "seconds": 37.8,
+ "response_text": "{\n  \"printed_page\": null,\n  \"running_head\": \"Spahlen Quartier.\",\n  \"lines\": [\n    \"Spahlen Quartier.\",\n    \"N°. | Namen der Hauſseigenthümer | Strassen.\",\n    \"oder Bewohner.\",\n    \"602 | Spahlenhof. Em. Schnell, Eiſenhandl. | Spahlenberg.\",\n    \"— | Rud. Schnell, Präſident des Criminal-\",\n    \"und Civilgerichts.\",\n    \"603 | Peter Biſcher gehörend, bewohnt von\",\n    \"Gebrüder Schönberger.\",\n    \"604 | Bernoulli-Lachenal.\",\n    \"605 | Carl Auguſt Bürz, Radler.\",\n    \"606 | Chriſtian Mazinger, Holzmefſer.\",\n    \"607 | Friedr. Rehlſtadt, Tapezierer.\",\n    \"608 | Adam Schulers ſel. Kindern gehörend.\",\n    \"609 | Samuel Braunſchweig, Handelsjud.\",\n    \"610 | Ein Stall, Sam. Nebelin gehörend.\"\n  ],\n  \"entries\": [\n    {\n      \"line_from\": 4,\n      \"line_to\": 4,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier.\",\n      \"place\": \"Basel\",\n      \"surname\": \"Schnell\",\n      \"forename\": \"Em.\",\n      \"title\": \"\",\n      \"occupation\": \"Eisenhandl.\",\n      \"address\": \"Spahlenberg 602\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spahlenberg\",\n      \"house_no\": \"602\",\n      \"house_name\": \"Spahlenhof\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Spahlenhof. Em. Schnell, Eisenhandl.\"\n    },\n    {\n      \"line_from\": 5,\n      \"line_to\": 6,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier.\",\n      \"place\": \"Basel\",\n      \"surname\": \"Schnell\",\n      \"forename\": \"Rud.\",\n      \"title\": \"\",\n      \"occupation\": \"Präsident des Criminal- und Civilgerichts.\",\n      \"address\": \"Spahlenberg 602\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spahlenberg\",\n      \"house_no\": \"602\",\n      \"house_name\": \"Spahlenhof\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Rud. Schnell, Präsident des Criminal- und Civilgerichts.\"\n    },\n    {\n      \"line_from\": 7,\n      \"line_to\": 8,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier.\",\n      \"place\": \"Basel\",\n      \"surname\": \"Schönberger\",\n      \"forename\": \"\",\n      \"title\": \"Gebrüder\",\n      \"occupation\": \"\",\n      \"address\": \"Spahlenberg 603\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spahlenberg\",\n      \"house_no\": \"603\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile; Peter Bischer gehörend\",\n      \"text\": \"Peter Bischer gehörend, bewohnt von Gebrüder Schönberger.\"\n    },\n    {\n      \"line_from\": 9,\n      \"line_to\": 9,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier.\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bernoulli-Lachenal\",\n      \"forename\": \"\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"Spahlenberg 604\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spahlenberg\",\n      \"house_no\": \"604\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Bernoulli-Lachenal.\"\n    },\n    {\n      \"line_from\": 10,\n      \"line_to\": 10,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier.\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bürz\",\n      \"forename\": \"Carl Auguſt\",\n      \"title\": \"\",\n      \"occupation\": \"Radler\",\n      \"address\": \"Spahlenberg 605\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spahlenberg\",\n      \"house_no\": \"605\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Carl Auguſt Bürz, Radler.\"\n    },\n    {\n      \"line_from\": 11,\n      \"line_to\": 11,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier.\",\n      \"place\": \"Basel\",\n      \"surname\": \"Mazinger\",\n      \"forename\": \"Chriſtian\",\n      \"title\": \"\",\n      \"occupation\": \"Holzmefſer\",\n      \"address\": \"Spahlenberg 606\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spahlenberg\",\n      \"house_no\": \"606\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Chriſtian Mazinger, Holzmefſer.\"\n    },\n    {\n      \"line_from\": 12,\n      \"line_to\": 12,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier.\",\n      \"place\": \"Basel\",\n      \"surname\": \"Rehlſtadt\",\n      \"forename\": \"Friedr.\",\n      \"title\": \"\",\n      \"occupation\": \"Tapezierer\",\n      \"address\": \"Spahlenberg 607\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spahlenberg\",\n      \"house_no\": \"607\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Friedr. Rehlſtadt, Tapezierer.\"\n    },\n    {\n      \"line_from\": 13,\n      \"line_to\": 13,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier.\",\n      \"place\": \"Basel\",\n      \"surname\": \"Schulers\",\n      \"forename\": \"Adam\",\n      \"title\": \"sel. Kindern\",\n      \"occupation\": \"\",\n      \"address\": \"Spahlenberg 608\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spahlenberg\",\n      \"house_no\": \"608\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Adam Schulers sel. Kindern gehörend.\"\n    },\n    {\n      \"line_from\": 14,\n      \"line_to\": 14,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier.\",\n      \"place\": \"Basel\",\n      \"surname\": \"Braunſchweig\",\n      \"forename\": \"Samuel\",\n      \"title\": \"\",\n      \"occupation\": \"Handelsjud.\",\n      \"address\": \"Schnabelgäsl 609\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Schnabelgäsl\",\n      \"house_no\": \"609\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Samuel Braunſchweig, Handelsjud.\"\n    },\n    {\n      \"line_from\": 15,\n      \"line_to\": 15,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier.\",\n      \"place\": \"Basel\",\n      \"surname\": \"Nebelin\",\n      \"forename\": \"Sam.\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"Schnabelgäsl 610\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Schnabelgäsl\",\n      \"house_no\": \"610\",\n      \"house_name\": \"Ein Stall\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Ein Stall, Sam. Nebelin gehörend.\"\n    }\n  ],\n  \"first_entry_continues\": false,\n  \"last_entry_continues\": false,\n  \"complete\": true\n}",
+ "lines_numbered": true,
+ "parsed": {
+  "printed_page": null,
+  "running_head": "Spahlen Quartier.",
+  "lines": [
+   {
+    "n": 1,
+    "text": "Spahlen Quartier."
+   },
+   {
+    "n": 2,
+    "text": "N°. | Namen der Hauſseigenthümer | Strassen."
+   },
+   {
+    "n": 3,
+    "text": "oder Bewohner."
+   },
+   {
+    "n": 4,
+    "text": "602 | Spahlenhof. Em. Schnell, Eiſenhandl. | Spahlenberg."
+   },
+   {
+    "n": 5,
+    "text": "— | Rud. Schnell, Präſident des Criminal-"
+   },
+   {
+    "n": 6,
+    "text": "und Civilgerichts."
+   },
+   {
+    "n": 7,
+    "text": "603 | Peter Biſcher gehörend, bewohnt von"
+   },
+   {
+    "n": 8,
+    "text": "Gebrüder Schönberger."
+   },
+   {
+    "n": 9,
+    "text": "604 | Bernoulli-Lachenal."
+   },
+   {
+    "n": 10,
+    "text": "605 | Carl Auguſt Bürz, Radler."
+   },
+   {
+    "n": 11,
+    "text": "606 | Chriſtian Mazinger, Holzmefſer."
+   },
+   {
+    "n": 12,
+    "text": "607 | Friedr. Rehlſtadt, Tapezierer."
+   },
+   {
+    "n": 13,
+    "text": "608 | Adam Schulers ſel. Kindern gehörend."
+   },
+   {
+    "n": 14,
+    "text": "609 | Samuel Braunſchweig, Handelsjud."
+   },
+   {
+    "n": 15,
+    "text": "610 | Ein Stall, Sam. Nebelin gehörend."
+   }
+  ],
+  "entries": [
+   {
+    "line_from": 4,
+    "line_to": 4,
+    "kind": "person",
+    "heading": "Spahlen Quartier.",
+    "place": "Basel",
+    "surname": "Schnell",
+    "forename": "Em.",
+    "title": "",
+    "occupation": "Eisenhandl.",
+    "address": "Spahlenberg 602",
+    "quarter": "Spahlen Quartier",
+    "street": "Spahlenberg",
+    "house_no": "602",
+    "house_name": "Spahlenhof",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "",
+    "text": "Spahlenhof. Em. Schnell, Eisenhandl."
+   },
+   {
+    "line_from": 5,
+    "line_to": 6,
+    "kind": "person",
+    "heading": "Spahlen Quartier.",
+    "place": "Basel",
+    "surname": "Schnell",
+    "forename": "Rud.",
+    "title": "",
+    "occupation": "Präsident des Criminal- und Civilgerichts.",
+    "address": "Spahlenberg 602",
+    "quarter": "Spahlen Quartier",
+    "street": "Spahlenberg",
+    "house_no": "602",
+    "house_name": "Spahlenhof",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Rud. Schnell, Präsident des Criminal- und Civilgerichts."
+   },
+   {
+    "line_from": 7,
+    "line_to": 8,
+    "kind": "person",
+    "heading": "Spahlen Quartier.",
+    "place": "Basel",
+    "surname": "Schönberger",
+    "forename": "",
+    "title": "Gebrüder",
+    "occupation": "",
+    "address": "Spahlenberg 603",
+    "quarter": "Spahlen Quartier",
+    "street": "Spahlenberg",
+    "house_no": "603",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile; Peter Bischer gehörend",
+    "text": "Peter Bischer gehörend, bewohnt von Gebrüder Schönberger."
+   },
+   {
+    "line_from": 9,
+    "line_to": 9,
+    "kind": "person",
+    "heading": "Spahlen Quartier.",
+    "place": "Basel",
+    "surname": "Bernoulli-Lachenal",
+    "forename": "",
+    "title": "",
+    "occupation": "",
+    "address": "Spahlenberg 604",
+    "quarter": "Spahlen Quartier",
+    "street": "Spahlenberg",
+    "house_no": "604",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Bernoulli-Lachenal."
+   },
+   {
+    "line_from": 10,
+    "line_to": 10,
+    "kind": "person",
+    "heading": "Spahlen Quartier.",
+    "place": "Basel",
+    "surname": "Bürz",
+    "forename": "Carl Auguſt",
+    "title": "",
+    "occupation": "Radler",
+    "address": "Spahlenberg 605",
+    "quarter": "Spahlen Quartier",
+    "street": "Spahlenberg",
+    "house_no": "605",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Carl Auguſt Bürz, Radler."
+   },
+   {
+    "line_from": 11,
+    "line_to": 11,
+    "kind": "person",
+    "heading": "Spahlen Quartier.",
+    "place": "Basel",
+    "surname": "Mazinger",
+    "forename": "Chriſtian",
+    "title": "",
+    "occupation": "Holzmefſer",
+    "address": "Spahlenberg 606",
+    "quarter": "Spahlen Quartier",
+    "street": "Spahlenberg",
+    "house_no": "606",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Chriſtian Mazinger, Holzmefſer."
+   },
+   {
+    "line_from": 12,
+    "line_to": 12,
+    "kind": "person",
+    "heading": "Spahlen Quartier.",
+    "place": "Basel",
+    "surname": "Rehlſtadt",
+    "forename": "Friedr.",
+    "title": "",
+    "occupation": "Tapezierer",
+    "address": "Spahlenberg 607",
+    "quarter": "Spahlen Quartier",
+    "street": "Spahlenberg",
+    "house_no": "607",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Friedr. Rehlſtadt, Tapezierer."
+   },
+   {
+    "line_from": 13,
+    "line_to": 13,
+    "kind": "person",
+    "heading": "Spahlen Quartier.",
+    "place": "Basel",
+    "surname": "Schulers",
+    "forename": "Adam",
+    "title": "sel. Kindern",
+    "occupation": "",
+    "address": "Spahlenberg 608",
+    "quarter": "Spahlen Quartier",
+    "street": "Spahlenberg",
+    "house_no": "608",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Adam Schulers sel. Kindern gehörend."
+   },
+   {
+    "line_from": 14,
+    "line_to": 14,
+    "kind": "person",
+    "heading": "Spahlen Quartier.",
+    "place": "Basel",
+    "surname": "Braunſchweig",
+    "forename": "Samuel",
+    "title": "",
+    "occupation": "Handelsjud.",
+    "address": "Schnabelgäsl 609",
+    "quarter": "Spahlen Quartier",
+    "street": "Schnabelgäsl",
+    "house_no": "609",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "",
+    "text": "Samuel Braunſchweig, Handelsjud."
+   },
+   {
+    "line_from": 15,
+    "line_to": 15,
+    "kind": "person",
+    "heading": "Spahlen Quartier.",
+    "place": "Basel",
+    "surname": "Nebelin",
+    "forename": "Sam.",
+    "title": "",
+    "occupation": "",
+    "address": "Schnabelgäsl 610",
+    "quarter": "Spahlen Quartier",
+    "street": "Schnabelgäsl",
+    "house_no": "610",
+    "house_name": "Ein Stall",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Ein Stall, Sam. Nebelin gehörend."
+   }
+  ],
+  "first_entry_continues": false,
+  "last_entry_continues": false,
+  "complete": true
+ },
+ "problems": [],
+ "ok": true,
+ "finished": "2026-11-22T03:31:11+01:00",
+ "last_error": null
+}

@@ -1,0 +1,162 @@
+{
+ "run": "qwen-v1",
+ "model": "qwen3.8-27b",
+ "prompt_sha": "7e3f68da3e41",
+ "volume": "1811",
+ "page": 21,
+ "section": "nummernbuch",
+ "started": "2026-11-22T03:04:19+01:00",
+ "thinking": "low",
+ "temperature": 0.0,
+ "finish_reason": "STOP",
+ "usage": {
+  "prompt": 3779,
+  "output": 278,
+  "thoughts": null
+ },
+ "seconds": 5.9,
+ "response_text": "{\n  \"printed_page\": null,\n  \"running_head\": \"N°.\",\n  \"lines\": [\n    \"N°.\",\n    \"113\",\n    \"114\",\n    \"115\",\n    \"116\",\n    \"—\",\n    \"117\",\n    \"118\",\n    \"119\",\n    \"120\",\n    \"121\",\n    \"122\",\n    \"123\",\n    \"124\",\n    \"—\",\n    \"125\",\n    \"126\",\n    \"127\",\n    \"128\",\n    \"129\",\n    \"130\",\n    \"—\",\n    \"131\",\n    \"132\",\n    \"133\",\n    \"134\",\n    \"135\",\n    \"136\",\n    \"137\",\n    \"—\",\n    \"138\",\n    \"139\"\n  ],\n  \"entries\": [],\n  \"first_entry_continues\": false,\n  \"last_entry_continues\": false,\n  \"complete\": true\n}",
+ "lines_numbered": true,
+ "parsed": {
+  "printed_page": null,
+  "running_head": "N°.",
+  "lines": [
+   {
+    "n": 1,
+    "text": "N°."
+   },
+   {
+    "n": 2,
+    "text": "113"
+   },
+   {
+    "n": 3,
+    "text": "114"
+   },
+   {
+    "n": 4,
+    "text": "115"
+   },
+   {
+    "n": 5,
+    "text": "116"
+   },
+   {
+    "n": 6,
+    "text": "—"
+   },
+   {
+    "n": 7,
+    "text": "117"
+   },
+   {
+    "n": 8,
+    "text": "118"
+   },
+   {
+    "n": 9,
+    "text": "119"
+   },
+   {
+    "n": 10,
+    "text": "120"
+   },
+   {
+    "n": 11,
+    "text": "121"
+   },
+   {
+    "n": 12,
+    "text": "122"
+   },
+   {
+    "n": 13,
+    "text": "123"
+   },
+   {
+    "n": 14,
+    "text": "124"
+   },
+   {
+    "n": 15,
+    "text": "—"
+   },
+   {
+    "n": 16,
+    "text": "125"
+   },
+   {
+    "n": 17,
+    "text": "126"
+   },
+   {
+    "n": 18,
+    "text": "127"
+   },
+   {
+    "n": 19,
+    "text": "128"
+   },
+   {
+    "n": 20,
+    "text": "129"
+   },
+   {
+    "n": 21,
+    "text": "130"
+   },
+   {
+    "n": 22,
+    "text": "—"
+   },
+   {
+    "n": 23,
+    "text": "131"
+   },
+   {
+    "n": 24,
+    "text": "132"
+   },
+   {
+    "n": 25,
+    "text": "133"
+   },
+   {
+    "n": 26,
+    "text": "134"
+   },
+   {
+    "n": 27,
+    "text": "135"
+   },
+   {
+    "n": 28,
+    "text": "136"
+   },
+   {
+    "n": 29,
+    "text": "137"
+   },
+   {
+    "n": 30,
+    "text": "—"
+   },
+   {
+    "n": 31,
+    "text": "138"
+   },
+   {
+    "n": 32,
+    "text": "139"
+   }
+  ],
+  "entries": [],
+  "first_entry_continues": false,
+  "last_entry_continues": false,
+  "complete": true
+ },
+ "problems": [],
+ "ok": true,
+ "finished": "2026-11-22T03:04:25+01:00",
+ "last_error": null
+}

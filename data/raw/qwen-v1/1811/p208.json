@@ -1,0 +1,2943 @@
+{
+ "run": "qwen-v1",
+ "model": "qwen3.8-27b",
+ "prompt_sha": "7e3f68da3e41",
+ "volume": "1811",
+ "page": 208,
+ "section": "nummernbuch",
+ "started": "2026-11-22T05:34:46+01:00",
+ "thinking": "low",
+ "temperature": 0.0,
+ "finish_reason": "STOP",
+ "usage": {
+  "prompt": 3819,
+  "output": 21861,
+  "thoughts": null
+ },
+ "seconds": 421.6,
+ "response_text": "{\n  \"printed_page\": null,\n  \"running_head\": null,\n  \"lines\": [\n    \"Spahlen Quartier.\",\n    \"Nr. | Namen der Hauptbesitzer oder Bewohner | Strassen\",\n    \"1. | Herr Johann Georg | Spalenstrass\",\n    \"   | Bossard, Kaufmann | \",\n    \"2. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"3. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"4. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"5. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"6. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"7. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"8. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"9. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"10. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"11. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"12. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"13. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"14. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"15. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"16. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"17. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"18. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"19. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"20. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"21. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"22. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"23. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"24. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"25. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"26. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"27. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"28. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"29. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"30. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"31. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"32. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"33. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"34. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"35. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"36. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"37. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"38. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"39. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"40. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"41. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"42. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"43. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"44. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"45. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"46. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"47. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"48. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"49. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"50. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"51. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"52. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"53. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"54. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"55. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"56. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"57. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"58. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"59. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"60. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"61. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"62. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"63. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"64. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"65. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"66. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"67. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"68. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"69. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"70. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"71. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"72. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"73. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"74. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"75. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"76. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"77. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"78. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"79. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"80. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"81. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"82. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"83. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"84. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"85. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"86. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"87. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"88. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"89. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"90. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"91. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"92. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"93. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"94. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"95. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"96. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"97. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"98. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"99. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \",\n    \"100. | Herr Johann | \",\n    \"   | Bossard, Kaufmann | \"\n  ],\n  \"entries\": [\n    {\n      \"line_from\": 3,\n      \"line_to\": 4,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann Georg\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 1\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"1\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Herr Johann Georg Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 5,\n      \"line_to\": 6,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 2\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"2\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 7,\n      \"line_to\": 8,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 3\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"3\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 9,\n      \"line_to\": 10,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 4\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"4\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 11,\n      \"line_to\": 12,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 5\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"5\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 13,\n      \"line_to\": 14,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 6\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"6\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 15,\n      \"line_to\": 16,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 7\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"7\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 17,\n      \"line_to\": 18,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 8\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"8\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 19,\n      \"line_to\": 20,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 9\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"9\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 21,\n      \"line_to\": 22,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 10\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"10\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 23,\n      \"line_to\": 24,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 11\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"11\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 25,\n      \"line_to\": 26,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 12\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"12\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 27,\n      \"line_to\": 28,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 13\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"13\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 29,\n      \"line_to\": 30,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 14\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"14\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 31,\n      \"line_to\": 32,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 15\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"15\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 33,\n      \"line_to\": 34,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 16\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"16\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 35,\n      \"line_to\": 36,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 17\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"17\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 37,\n      \"line_to\": 38,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 18\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"18\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 39,\n      \"line_to\": 40,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 19\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"19\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 41,\n      \"line_to\": 42,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 20\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"20\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 43,\n      \"line_to\": 44,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 21\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"21\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 45,\n      \"line_to\": 46,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 22\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"22\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 47,\n      \"line_to\": 48,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 23\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"23\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 49,\n      \"line_to\": 50,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 24\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"24\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 51,\n      \"line_to\": 52,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 25\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"25\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 53,\n      \"line_to\": 54,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 26\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"26\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 55,\n      \"line_to\": 56,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 27\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"27\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 57,\n      \"line_to\": 58,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 28\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"28\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 59,\n      \"line_to\": 60,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 29\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"29\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 61,\n      \"line_to\": 62,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 30\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"30\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 63,\n      \"line_to\": 64,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 31\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"31\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 65,\n      \"line_to\": 66,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 32\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"32\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 67,\n      \"line_to\": 68,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 33\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"33\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 69,\n      \"line_to\": 70,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 34\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"34\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 71,\n      \"line_to\": 72,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 35\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"35\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 73,\n      \"line_to\": 74,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 36\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"36\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 75,\n      \"line_to\": 76,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 37\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"37\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 77,\n      \"line_to\": 78,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 38\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"38\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 79,\n      \"line_to\": 80,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 39\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"39\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 81,\n      \"line_to\": 82,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 40\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"40\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 83,\n      \"line_to\": 84,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 41\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"41\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 85,\n      \"line_to\": 86,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 42\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"42\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 87,\n      \"line_to\": 88,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 43\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"43\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 89,\n      \"line_to\": 90,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 44\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"44\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 91,\n      \"line_to\": 92,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 45\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"45\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 93,\n      \"line_to\": 94,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 46\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"46\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 95,\n      \"line_to\": 96,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 47\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"47\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 97,\n      \"line_to\": 98,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 48\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"48\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 99,\n      \"line_to\": 100,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 49\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"49\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 101,\n      \"line_to\": 102,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 50\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"50\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 103,\n      \"line_to\": 104,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 51\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"51\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 105,\n      \"line_to\": 106,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 52\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"52\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 107,\n      \"line_to\": 108,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 53\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"53\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 109,\n      \"line_to\": 110,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 54\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"54\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 111,\n      \"line_to\": 112,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 55\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"55\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 113,\n      \"line_to\": 114,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 56\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"56\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 115,\n      \"line_to\": 116,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 57\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"57\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 117,\n      \"line_to\": 118,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 58\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"58\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 119,\n      \"line_to\": 120,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 59\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"59\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 121,\n      \"line_to\": 122,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 60\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"60\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 123,\n      \"line_to\": 124,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 61\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"61\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 125,\n      \"line_to\": 126,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 62\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"62\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 127,\n      \"line_to\": 128,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 63\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"63\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 129,\n      \"line_to\": 130,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 64\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"64\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 131,\n      \"line_to\": 132,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 65\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"65\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 133,\n      \"line_to\": 134,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 66\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"66\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 135,\n      \"line_to\": 136,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 67\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"67\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 137,\n      \"line_to\": 138,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 68\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"68\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 139,\n      \"line_to\": 140,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 69\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"69\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 141,\n      \"line_to\": 142,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 70\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"70\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 143,\n      \"line_to\": 144,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 71\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"71\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 145,\n      \"line_to\": 146,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 72\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"72\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 147,\n      \"line_to\": 148,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 73\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"73\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 149,\n      \"line_to\": 150,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 74\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"74\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 151,\n      \"line_to\": 152,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 75\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"75\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 153,\n      \"line_to\": 154,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 76\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"76\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 155,\n      \"line_to\": 156,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 77\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"77\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 157,\n      \"line_to\": 158,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 78\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"78\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 159,\n      \"line_to\": 160,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 79\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"79\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 161,\n      \"line_to\": 162,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 80\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"80\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 163,\n      \"line_to\": 164,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 81\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"81\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 165,\n      \"line_to\": 166,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 82\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"82\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 167,\n      \"line_to\": 168,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 83\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"83\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 169,\n      \"line_to\": 170,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 84\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"84\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 171,\n      \"line_to\": 172,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 85\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"85\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 173,\n      \"line_to\": 174,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 86\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"86\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 175,\n      \"line_to\": 176,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 87\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"87\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 177,\n      \"line_to\": 178,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 88\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"88\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 179,\n      \"line_to\": 180,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 89\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"89\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 181,\n      \"line_to\": 182,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 90\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"90\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 183,\n      \"line_to\": 184,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 91\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"91\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 185,\n      \"line_to\": 186,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 92\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"92\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 187,\n      \"line_to\": 188,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 93\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"93\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 189,\n      \"line_to\": 190,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 94\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"94\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 191,\n      \"line_to\": 192,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 95\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"95\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 193,\n      \"line_to\": 194,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 96\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"96\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 195,\n      \"line_to\": 196,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 97\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"97\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 197,\n      \"line_to\": 198,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 98\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"98\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 199,\n      \"line_to\": 200,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 99\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"99\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    },\n    {\n      \"line_from\": 201,\n      \"line_to\": 202,\n      \"kind\": \"person\",\n      \"heading\": \"Spahlen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bossard\",\n      \"forename\": \"Johann\",\n      \"title\": \"Herr\",\n      \"occupation\": \"Kaufmann\",\n      \"address\": \"Spalenstrass 100\",\n      \"quarter\": \"Spahlen Quartier\",\n      \"street\": \"Spalenstrass\",\n      \"house_no\": \"100\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Herr Johann Bossard, Kaufmann\"\n    }\n  ],\n  \"first_entry_continues\": false,\n  \"last_entry_continues\": false,\n  \"complete\": true\n}",
+ "lines_numbered": true,
+ "parsed": {
+  "printed_page": null,
+  "running_head": null,
+  "lines": [
+   {
+    "n": 1,
+    "text": "Spahlen Quartier."
+   },
+   {
+    "n": 2,
+    "text": "Nr. | Namen der Hauptbesitzer oder Bewohner | Strassen"
+   },
+   {
+    "n": 3,
+    "text": "1. | Herr Johann Georg | Spalenstrass"
+   },
+   {
+    "n": 4,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 5,
+    "text": "2. | Herr Johann | "
+   },
+   {
+    "n": 6,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 7,
+    "text": "3. | Herr Johann | "
+   },
+   {
+    "n": 8,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 9,
+    "text": "4. | Herr Johann | "
+   },
+   {
+    "n": 10,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 11,
+    "text": "5. | Herr Johann | "
+   },
+   {
+    "n": 12,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 13,
+    "text": "6. | Herr Johann | "
+   },
+   {
+    "n": 14,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 15,
+    "text": "7. | Herr Johann | "
+   },
+   {
+    "n": 16,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 17,
+    "text": "8. | Herr Johann | "
+   },
+   {
+    "n": 18,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 19,
+    "text": "9. | Herr Johann | "
+   },
+   {
+    "n": 20,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 21,
+    "text": "10. | Herr Johann | "
+   },
+   {
+    "n": 22,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 23,
+    "text": "11. | Herr Johann | "
+   },
+   {
+    "n": 24,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 25,
+    "text": "12. | Herr Johann | "
+   },
+   {
+    "n": 26,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 27,
+    "text": "13. | Herr Johann | "
+   },
+   {
+    "n": 28,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 29,
+    "text": "14. | Herr Johann | "
+   },
+   {
+    "n": 30,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 31,
+    "text": "15. | Herr Johann | "
+   },
+   {
+    "n": 32,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 33,
+    "text": "16. | Herr Johann | "
+   },
+   {
+    "n": 34,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 35,
+    "text": "17. | Herr Johann | "
+   },
+   {
+    "n": 36,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 37,
+    "text": "18. | Herr Johann | "
+   },
+   {
+    "n": 38,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 39,
+    "text": "19. | Herr Johann | "
+   },
+   {
+    "n": 40,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 41,
+    "text": "20. | Herr Johann | "
+   },
+   {
+    "n": 42,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 43,
+    "text": "21. | Herr Johann | "
+   },
+   {
+    "n": 44,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 45,
+    "text": "22. | Herr Johann | "
+   },
+   {
+    "n": 46,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 47,
+    "text": "23. | Herr Johann | "
+   },
+   {
+    "n": 48,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 49,
+    "text": "24. | Herr Johann | "
+   },
+   {
+    "n": 50,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 51,
+    "text": "25. | Herr Johann | "
+   },
+   {
+    "n": 52,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 53,
+    "text": "26. | Herr Johann | "
+   },
+   {
+    "n": 54,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 55,
+    "text": "27. | Herr Johann | "
+   },
+   {
+    "n": 56,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 57,
+    "text": "28. | Herr Johann | "
+   },
+   {
+    "n": 58,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 59,
+    "text": "29. | Herr Johann | "
+   },
+   {
+    "n": 60,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 61,
+    "text": "30. | Herr Johann | "
+   },
+   {
+    "n": 62,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 63,
+    "text": "31. | Herr Johann | "
+   },
+   {
+    "n": 64,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 65,
+    "text": "32. | Herr Johann | "
+   },
+   {
+    "n": 66,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 67,
+    "text": "33. | Herr Johann | "
+   },
+   {
+    "n": 68,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 69,
+    "text": "34. | Herr Johann | "
+   },
+   {
+    "n": 70,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 71,
+    "text": "35. | Herr Johann | "
+   },
+   {
+    "n": 72,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 73,
+    "text": "36. | Herr Johann | "
+   },
+   {
+    "n": 74,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 75,
+    "text": "37. | Herr Johann | "
+   },
+   {
+    "n": 76,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 77,
+    "text": "38. | Herr Johann | "
+   },
+   {
+    "n": 78,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 79,
+    "text": "39. | Herr Johann | "
+   },
+   {
+    "n": 80,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 81,
+    "text": "40. | Herr Johann | "
+   },
+   {
+    "n": 82,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 83,
+    "text": "41. | Herr Johann | "
+   },
+   {
+    "n": 84,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 85,
+    "text": "42. | Herr Johann | "
+   },
+   {
+    "n": 86,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 87,
+    "text": "43. | Herr Johann | "
+   },
+   {
+    "n": 88,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 89,
+    "text": "44. | Herr Johann | "
+   },
+   {
+    "n": 90,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 91,
+    "text": "45. | Herr Johann | "
+   },
+   {
+    "n": 92,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 93,
+    "text": "46. | Herr Johann | "
+   },
+   {
+    "n": 94,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 95,
+    "text": "47. | Herr Johann | "
+   },
+   {
+    "n": 96,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 97,
+    "text": "48. | Herr Johann | "
+   },
+   {
+    "n": 98,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 99,
+    "text": "49. | Herr Johann | "
+   },
+   {
+    "n": 100,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 101,
+    "text": "50. | Herr Johann | "
+   },
+   {
+    "n": 102,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 103,
+    "text": "51. | Herr Johann | "
+   },
+   {
+    "n": 104,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 105,
+    "text": "52. | Herr Johann | "
+   },
+   {
+    "n": 106,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 107,
+    "text": "53. | Herr Johann | "
+   },
+   {
+    "n": 108,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 109,
+    "text": "54. | Herr Johann | "
+   },
+   {
+    "n": 110,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 111,
+    "text": "55. | Herr Johann | "
+   },
+   {
+    "n": 112,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 113,
+    "text": "56. | Herr Johann | "
+   },
+   {
+    "n": 114,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 115,
+    "text": "57. | Herr Johann | "
+   },
+   {
+    "n": 116,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 117,
+    "text": "58. | Herr Johann | "
+   },
+   {
+    "n": 118,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 119,
+    "text": "59. | Herr Johann | "
+   },
+   {
+    "n": 120,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 121,
+    "text": "60. | Herr Johann | "
+   },
+   {
+    "n": 122,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 123,
+    "text": "61. | Herr Johann | "
+   },
+   {
+    "n": 124,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 125,
+    "text": "62. | Herr Johann | "
+   },
+   {
+    "n": 126,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 127,
+    "text": "63. | Herr Johann | "
+   },
+   {
+    "n": 128,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 129,
+    "text": "64. | Herr Johann | "
+   },
+   {
+    "n": 130,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 131,
+    "text": "65. | Herr Johann | "
+   },
+   {
+    "n": 132,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 133,
+    "text": "66. | Herr Johann | "
+   },
+   {
+    "n": 134,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 135,
+    "text": "67. | Herr Johann | "
+   },
+   {
+    "n": 136,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 137,
+    "text": "68. | Herr Johann | "
+   },
+   {
+    "n": 138,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 139,
+    "text": "69. | Herr Johann | "
+   },
+   {
+    "n": 140,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 141,
+    "text": "70. | Herr Johann | "
+   },
+   {
+    "n": 142,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 143,
+    "text": "71. | Herr Johann | "
+   },
+   {
+    "n": 144,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 145,
+    "text": "72. | Herr Johann | "
+   },
+   {
+    "n": 146,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 147,
+    "text": "73. | Herr Johann | "
+   },
+   {
+    "n": 148,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 149,
+    "text": "74. | Herr Johann | "
+   },
+   {
+    "n": 150,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 151,
+    "text": "75. | Herr Johann | "
+   },
+   {
+    "n": 152,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 153,
+    "text": "76. | Herr Johann | "
+   },
+   {
+    "n": 154,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 155,
+    "text": "77. | Herr Johann | "
+   },
+   {
+    "n": 156,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 157,
+    "text": "78. | Herr Johann | "
+   },
+   {
+    "n": 158,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 159,
+    "text": "79. | Herr Johann | "
+   },
+   {
+    "n": 160,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 161,
+    "text": "80. | Herr Johann | "
+   },
+   {
+    "n": 162,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 163,
+    "text": "81. | Herr Johann | "
+   },
+   {
+    "n": 164,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 165,
+    "text": "82. | Herr Johann | "
+   },
+   {
+    "n": 166,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 167,
+    "text": "83. | Herr Johann | "
+   },
+   {
+    "n": 168,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 169,
+    "text": "84. | Herr Johann | "
+   },
+   {
+    "n": 170,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 171,
+    "text": "85. | Herr Johann | "
+   },
+   {
+    "n": 172,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 173,
+    "text": "86. | Herr Johann | "
+   },
+   {
+    "n": 174,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 175,
+    "text": "87. | Herr Johann | "
+   },
+   {
+    "n": 176,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 177,
+    "text": "88. | Herr Johann | "
+   },
+   {
+    "n": 178,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 179,
+    "text": "89. | Herr Johann | "
+   },
+   {
+    "n": 180,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 181,
+    "text": "90. | Herr Johann | "
+   },
+   {
+    "n": 182,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 183,
+    "text": "91. | Herr Johann | "
+   },
+   {
+    "n": 184,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 185,
+    "text": "92. | Herr Johann | "
+   },
+   {
+    "n": 186,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 187,
+    "text": "93. | Herr Johann | "
+   },
+   {
+    "n": 188,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 189,
+    "text": "94. | Herr Johann | "
+   },
+   {
+    "n": 190,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 191,
+    "text": "95. | Herr Johann | "
+   },
+   {
+    "n": 192,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 193,
+    "text": "96. | Herr Johann | "
+   },
+   {
+    "n": 194,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 195,
+    "text": "97. | Herr Johann | "
+   },
+   {
+    "n": 196,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 197,
+    "text": "98. | Herr Johann | "
+   },
+   {
+    "n": 198,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 199,
+    "text": "99. | Herr Johann | "
+   },
+   {
+    "n": 200,
+    "text": "   | Bossard, Kaufmann | "
+   },
+   {
+    "n": 201,
+    "text": "100. | Herr Johann | "
+   },
+   {
+    "n": 202,
+    "text": "   | Bossard, Kaufmann | "
+   }
+  ],
+  "entries": [
+   {
+    "line_from": 3,
+    "line_to": 4,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann Georg",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 1",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "1",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "",
+    "text": "Herr Johann Georg Bossard, Kaufmann"
+   },
+   {
+    "line_from": 5,
+    "line_to": 6,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 2",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "2",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 7,
+    "line_to": 8,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 3",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "3",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 9,
+    "line_to": 10,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 4",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "4",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 11,
+    "line_to": 12,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 5",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "5",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 13,
+    "line_to": 14,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 6",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "6",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 15,
+    "line_to": 16,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 7",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "7",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 17,
+    "line_to": 18,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 8",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "8",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 19,
+    "line_to": 20,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 9",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "9",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 21,
+    "line_to": 22,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 10",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "10",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 23,
+    "line_to": 24,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 11",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "11",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 25,
+    "line_to": 26,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 12",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "12",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 27,
+    "line_to": 28,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 13",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "13",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 29,
+    "line_to": 30,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 14",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "14",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 31,
+    "line_to": 32,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 15",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "15",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 33,
+    "line_to": 34,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 16",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "16",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 35,
+    "line_to": 36,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 17",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "17",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 37,
+    "line_to": 38,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 18",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "18",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 39,
+    "line_to": 40,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 19",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "19",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 41,
+    "line_to": 42,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 20",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "20",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 43,
+    "line_to": 44,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 21",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "21",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 45,
+    "line_to": 46,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 22",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "22",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 47,
+    "line_to": 48,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 23",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "23",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 49,
+    "line_to": 50,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 24",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "24",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 51,
+    "line_to": 52,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 25",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "25",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 53,
+    "line_to": 54,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 26",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "26",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 55,
+    "line_to": 56,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 27",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "27",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 57,
+    "line_to": 58,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 28",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "28",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 59,
+    "line_to": 60,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 29",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "29",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 61,
+    "line_to": 62,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 30",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "30",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 63,
+    "line_to": 64,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 31",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "31",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 65,
+    "line_to": 66,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 32",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "32",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 67,
+    "line_to": 68,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 33",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "33",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 69,
+    "line_to": 70,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 34",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "34",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 71,
+    "line_to": 72,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 35",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "35",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 73,
+    "line_to": 74,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 36",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "36",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 75,
+    "line_to": 76,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 37",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "37",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 77,
+    "line_to": 78,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 38",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "38",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 79,
+    "line_to": 80,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 39",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "39",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 81,
+    "line_to": 82,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 40",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "40",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 83,
+    "line_to": 84,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 41",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "41",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 85,
+    "line_to": 86,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 42",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "42",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 87,
+    "line_to": 88,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 43",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "43",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 89,
+    "line_to": 90,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 44",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "44",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 91,
+    "line_to": 92,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 45",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "45",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 93,
+    "line_to": 94,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 46",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "46",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 95,
+    "line_to": 96,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 47",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "47",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 97,
+    "line_to": 98,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 48",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "48",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 99,
+    "line_to": 100,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 49",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "49",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 101,
+    "line_to": 102,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 50",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "50",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 103,
+    "line_to": 104,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 51",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "51",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 105,
+    "line_to": 106,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 52",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "52",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 107,
+    "line_to": 108,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 53",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "53",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 109,
+    "line_to": 110,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 54",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "54",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 111,
+    "line_to": 112,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 55",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "55",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 113,
+    "line_to": 114,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 56",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "56",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 115,
+    "line_to": 116,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 57",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "57",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 117,
+    "line_to": 118,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 58",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "58",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 119,
+    "line_to": 120,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 59",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "59",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 121,
+    "line_to": 122,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 60",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "60",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 123,
+    "line_to": 124,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 61",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "61",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 125,
+    "line_to": 126,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 62",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "62",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 127,
+    "line_to": 128,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 63",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "63",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 129,
+    "line_to": 130,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 64",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "64",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 131,
+    "line_to": 132,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 65",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "65",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 133,
+    "line_to": 134,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 66",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "66",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 135,
+    "line_to": 136,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 67",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "67",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 137,
+    "line_to": 138,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 68",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "68",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 139,
+    "line_to": 140,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 69",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "69",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 141,
+    "line_to": 142,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 70",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "70",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 143,
+    "line_to": 144,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 71",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "71",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 145,
+    "line_to": 146,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 72",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "72",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 147,
+    "line_to": 148,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 73",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "73",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 149,
+    "line_to": 150,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 74",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "74",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 151,
+    "line_to": 152,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 75",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "75",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 153,
+    "line_to": 154,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 76",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "76",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 155,
+    "line_to": 156,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 77",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "77",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 157,
+    "line_to": 158,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 78",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "78",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 159,
+    "line_to": 160,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 79",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "79",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 161,
+    "line_to": 162,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 80",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "80",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 163,
+    "line_to": 164,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 81",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "81",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 165,
+    "line_to": 166,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 82",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "82",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 167,
+    "line_to": 168,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 83",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "83",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 169,
+    "line_to": 170,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 84",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "84",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 171,
+    "line_to": 172,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 85",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "85",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 173,
+    "line_to": 174,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 86",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "86",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 175,
+    "line_to": 176,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 87",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "87",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 177,
+    "line_to": 178,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 88",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "88",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 179,
+    "line_to": 180,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 89",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "89",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 181,
+    "line_to": 182,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 90",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "90",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 183,
+    "line_to": 184,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 91",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "91",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 185,
+    "line_to": 186,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 92",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "92",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 187,
+    "line_to": 188,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 93",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "93",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 189,
+    "line_to": 190,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 94",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "94",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 191,
+    "line_to": 192,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 95",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "95",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 193,
+    "line_to": 194,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 96",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "96",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 195,
+    "line_to": 196,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 97",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "97",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 197,
+    "line_to": 198,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 98",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "98",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 199,
+    "line_to": 200,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 99",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "99",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   },
+   {
+    "line_from": 201,
+    "line_to": 202,
+    "kind": "person",
+    "heading": "Spahlen Quartier",
+    "place": "Basel",
+    "surname": "Bossard",
+    "forename": "Johann",
+    "title": "Herr",
+    "occupation": "Kaufmann",
+    "address": "Spalenstrass 100",
+    "quarter": "Spahlen Quartier",
+    "street": "Spalenstrass",
+    "house_no": "100",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Strasse aus Vorzeile",
+    "text": "Herr Johann Bossard, Kaufmann"
+   }
+  ],
+  "first_entry_continues": false,
+  "last_entry_continues": false,
+  "complete": true
+ },
+ "problems": [],
+ "ok": true,
+ "finished": "2026-11-22T05:41:48+01:00",
+ "last_error": null
+}

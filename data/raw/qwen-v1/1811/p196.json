@@ -1,0 +1,74 @@
+{
+ "run": "qwen-v1",
+ "model": "qwen3.8-27b",
+ "prompt_sha": "7e3f68da3e41",
+ "volume": "1811",
+ "page": 196,
+ "section": "nummernbuch",
+ "started": "2026-11-22T05:24:21+01:00",
+ "thinking": "low",
+ "temperature": 0.0,
+ "finish_reason": "STOP",
+ "usage": {
+  "prompt": 3780,
+  "output": 115,
+  "thoughts": null
+ },
+ "seconds": 2.6,
+ "response_text": "{\n  \"printed_page\": null,\n  \"running_head\": null,\n  \"lines\": [\n    \"er,\",\n    \"ein.\",\n    \"eld,\",\n    \"gen\",\n    \"gen\",\n    \"gen\",\n    \"erst,\",\n    \"ber=\",\n    \"1818.\",\n    \"äb.\"\n  ],\n  \"entries\": [],\n  \"first_entry_continues\": true,\n  \"last_entry_continues\": true,\n  \"complete\": true\n}",
+ "lines_numbered": true,
+ "parsed": {
+  "printed_page": null,
+  "running_head": null,
+  "lines": [
+   {
+    "n": 1,
+    "text": "er,"
+   },
+   {
+    "n": 2,
+    "text": "ein."
+   },
+   {
+    "n": 3,
+    "text": "eld,"
+   },
+   {
+    "n": 4,
+    "text": "gen"
+   },
+   {
+    "n": 5,
+    "text": "gen"
+   },
+   {
+    "n": 6,
+    "text": "gen"
+   },
+   {
+    "n": 7,
+    "text": "erst,"
+   },
+   {
+    "n": 8,
+    "text": "ber="
+   },
+   {
+    "n": 9,
+    "text": "1818."
+   },
+   {
+    "n": 10,
+    "text": "äb."
+   }
+  ],
+  "entries": [],
+  "first_entry_continues": true,
+  "last_entry_continues": true,
+  "complete": true
+ },
+ "problems": [],
+ "ok": true,
+ "finished": "2026-11-22T05:24:23+01:00",
+ "last_error": null
+}

@@ -1,0 +1,58 @@
+{
+ "run": "qwen-v1",
+ "model": "qwen3.8-27b",
+ "prompt_sha": "7e3f68da3e41",
+ "volume": "1811",
+ "page": 76,
+ "section": "nummernbuch",
+ "started": "2026-11-22T03:50:44+01:00",
+ "thinking": "low",
+ "temperature": 0.0,
+ "finish_reason": "STOP",
+ "usage": {
+  "prompt": 3779,
+  "output": 209,
+  "thoughts": null
+ },
+ "seconds": 3.9,
+ "response_text": "{\n  \"printed_page\": null,\n  \"running_head\": null,\n  \"lines\": [\n    \"Spaltenkopf (unleserlich, verblasst)\",\n    \"Spaltenkopf (unleserlich, verblasst)\",\n    \"Spaltenkopf (unleserlich, verblasst)\",\n    \"837. 5200. 1801 + 5200. 1808.\",\n    \"838. 7848. 1815 + 6550. 1821\",\n    \"5100. 1822. 6150. 1824. 8000. 1828\"\n  ],\n  \"entries\": [],\n  \"first_entry_continues\": false,\n  \"last_entry_continues\": false,\n  \"complete\": true\n}",
+ "lines_numbered": true,
+ "parsed": {
+  "printed_page": null,
+  "running_head": null,
+  "lines": [
+   {
+    "n": 1,
+    "text": "Spaltenkopf (unleserlich, verblasst)"
+   },
+   {
+    "n": 2,
+    "text": "Spaltenkopf (unleserlich, verblasst)"
+   },
+   {
+    "n": 3,
+    "text": "Spaltenkopf (unleserlich, verblasst)"
+   },
+   {
+    "n": 4,
+    "text": "837. 5200. 1801 + 5200. 1808."
+   },
+   {
+    "n": 5,
+    "text": "838. 7848. 1815 + 6550. 1821"
+   },
+   {
+    "n": 6,
+    "text": "5100. 1822. 6150. 1824. 8000. 1828"
+   }
+  ],
+  "entries": [],
+  "first_entry_continues": false,
+  "last_entry_continues": false,
+  "complete": true
+ },
+ "problems": [],
+ "ok": true,
+ "finished": "2026-11-22T03:50:48+01:00",
+ "last_error": null
+}

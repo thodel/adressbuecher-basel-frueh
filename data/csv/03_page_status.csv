@@ -41,259 +41,259 @@ volume,page,section,status,problems,finish_reason,printed_page,running_head,n_li
 1800,26,schema,ok,,STOP,20,,28,21,False,False,qwen3.8-27b,7e3f68da3e41,3700,4403,,2026-11-15T03:10:01+01:00,qwen-v1
 1800,27,schema,ok,,STOP,21,,28,26,False,False,qwen3.8-27b,7e3f68da3e41,3739,5327,,2026-11-15T03:11:17+01:00,qwen-v1
 1800,28,schema,ok,,STOP,22,,26,21,False,False,qwen3.8-27b,7e3f68da3e41,3700,4342,,2026-11-15T03:11:17+01:00,qwen-v1
-1811,14,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,15,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,16,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,17,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,18,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,19,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,20,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,21,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,22,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,23,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,24,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,25,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,26,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,27,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,28,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,29,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,30,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,31,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,32,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,33,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,34,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,35,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,36,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,37,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,38,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,39,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,40,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,41,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,42,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,43,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,44,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,45,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,46,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,47,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,48,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,49,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,50,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,51,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,52,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,53,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,54,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,55,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,56,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,57,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,58,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,59,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,60,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,61,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,62,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,63,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,64,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,65,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,66,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,67,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,68,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,69,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,70,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,71,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,72,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,73,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,74,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,75,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,76,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,77,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,78,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,79,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,80,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,81,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,82,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,83,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,84,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,85,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,86,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,87,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,88,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,89,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,90,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,91,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,92,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,93,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,94,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,95,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,96,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,97,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,98,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,99,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,100,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,101,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,102,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,103,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,104,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,105,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,106,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,107,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,108,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,109,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,110,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,111,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,112,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,113,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,114,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,115,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,116,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,117,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,118,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,119,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,120,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,121,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,122,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,123,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,124,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,125,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,126,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,127,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,128,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,129,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,130,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,131,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,132,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,133,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,134,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,135,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,136,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,137,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,138,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,139,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,140,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,141,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,142,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,143,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,144,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,145,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,146,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,147,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,148,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,149,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,150,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,151,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,152,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,153,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,154,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,155,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,156,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,157,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,158,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,159,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,160,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,161,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,162,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,163,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,164,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,165,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,166,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,167,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,168,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,169,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,170,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,171,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,172,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,173,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,174,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,175,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,176,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,177,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,178,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,179,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,180,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,181,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,182,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,183,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,184,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,185,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,186,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,187,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,188,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,189,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,190,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,191,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,192,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,193,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,194,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,195,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,196,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,197,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,198,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,199,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,200,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,201,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,202,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,203,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,204,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,205,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,206,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,207,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,208,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,209,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,210,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,211,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,212,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,213,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,214,nummernbuch,fehlt,,,,,,,,,,,,,,,
-1811,215,register,fehlt,,,,,,,,,,,,,,,
-1811,216,register,fehlt,,,,,,,,,,,,,,,
-1811,217,register,fehlt,,,,,,,,,,,,,,,
-1811,218,register,fehlt,,,,,,,,,,,,,,,
-1811,219,register,fehlt,,,,,,,,,,,,,,,
-1811,220,register,fehlt,,,,,,,,,,,,,,,
-1811,221,register,fehlt,,,,,,,,,,,,,,,
-1811,222,register,fehlt,,,,,,,,,,,,,,,
-1811,223,register,fehlt,,,,,,,,,,,,,,,
-1811,224,register,fehlt,,,,,,,,,,,,,,,
-1811,225,register,fehlt,,,,,,,,,,,,,,,
-1811,226,register,fehlt,,,,,,,,,,,,,,,
-1811,227,register,fehlt,,,,,,,,,,,,,,,
-1811,228,register,fehlt,,,,,,,,,,,,,,,
-1811,229,register,fehlt,,,,,,,,,,,,,,,
-1811,230,register,fehlt,,,,,,,,,,,,,,,
-1811,231,register,fehlt,,,,,,,,,,,,,,,
-1811,232,register,fehlt,,,,,,,,,,,,,,,
-1811,233,register,fehlt,,,,,,,,,,,,,,,
-1811,234,register,fehlt,,,,,,,,,,,,,,,
-1811,235,register,fehlt,,,,,,,,,,,,,,,
-1811,236,register,fehlt,,,,,,,,,,,,,,,
-1811,237,register,fehlt,,,,,,,,,,,,,,,
-1811,238,register,fehlt,,,,,,,,,,,,,,,
-1811,239,register,fehlt,,,,,,,,,,,,,,,
-1811,240,register,fehlt,,,,,,,,,,,,,,,
-1811,241,register,fehlt,,,,,,,,,,,,,,,
-1811,242,register,fehlt,,,,,,,,,,,,,,,
-1811,243,register,fehlt,,,,,,,,,,,,,,,
-1811,244,register,fehlt,,,,,,,,,,,,,,,
-1811,245,register,fehlt,,,,,,,,,,,,,,,
-1811,246,register,fehlt,,,,,,,,,,,,,,,
-1811,247,register,fehlt,,,,,,,,,,,,,,,
-1811,248,register,fehlt,,,,,,,,,,,,,,,
-1811,249,register,fehlt,,,,,,,,,,,,,,,
-1811,250,register,fehlt,,,,,,,,,,,,,,,
-1811,251,register,fehlt,,,,,,,,,,,,,,,
-1811,252,register,fehlt,,,,,,,,,,,,,,,
-1811,253,register,fehlt,,,,,,,,,,,,,,,
-1811,254,register,fehlt,,,,,,,,,,,,,,,
-1811,255,register,fehlt,,,,,,,,,,,,,,,
-1811,256,register,fehlt,,,,,,,,,,,,,,,
-1811,257,register,fehlt,,,,,,,,,,,,,,,
-1811,258,register,fehlt,,,,,,,,,,,,,,,
-1811,259,register,fehlt,,,,,,,,,,,,,,,
-1811,260,register,fehlt,,,,,,,,,,,,,,,
-1811,261,register,fehlt,,,,,,,,,,,,,,,
-1811,262,register,fehlt,,,,,,,,,,,,,,,
-1811,263,register,fehlt,,,,,,,,,,,,,,,
-1811,264,register,fehlt,,,,,,,,,,,,,,,
-1811,265,register,fehlt,,,,,,,,,,,,,,,
-1811,266,register,fehlt,,,,,,,,,,,,,,,
+1811,14,nummernbuch,ok,,STOP,522,St. Johann Quartier.,42,36,False,False,qwen3.8-27b,7e3f68da3e41,3779,7755,,2026-11-22T03:02:18+01:00,qwen-v1
+1811,15,nummernbuch,ok,,STOP,,St. Johann Quartier.,41,33,False,False,qwen3.8-27b,7e3f68da3e41,3779,6905,,2026-11-22T03:02:03+01:00,qwen-v1
+1811,16,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3779,58,,2026-11-22T03:02:05+01:00,qwen-v1
+1811,17,nummernbuch,ok,,STOP,,,3,0,False,False,qwen3.8-27b,7e3f68da3e41,3779,76,,2026-11-22T03:02:07+01:00,qwen-v1
+1811,18,nummernbuch,ok,,STOP,,St. Johann Quartier.,41,37,False,False,qwen3.8-27b,7e3f68da3e41,3779,7892,,2026-11-22T03:04:17+01:00,qwen-v1
+1811,19,nummernbuch,ok,,STOP,88,St. Johann Vorstadt.,41,32,False,False,qwen3.8-27b,7e3f68da3e41,3779,6951,,2026-11-22T03:04:19+01:00,qwen-v1
+1811,20,nummernbuch,ok,,STOP,,,10,0,False,False,qwen3.8-27b,7e3f68da3e41,3779,121,,2026-11-22T03:04:19+01:00,qwen-v1
+1811,21,nummernbuch,ok,,STOP,,N°.,32,0,False,False,qwen3.8-27b,7e3f68da3e41,3779,278,,2026-11-22T03:04:25+01:00,qwen-v1
+1811,22,nummernbuch,ok,,STOP,,St. Johann Quartier.,41,32,False,False,qwen3.8-27b,7e3f68da3e41,3896,6764,,2026-11-22T03:06:19+01:00,qwen-v1
+1811,23,nummernbuch,ok,,STOP,,St. Johann Quartier.,41,30,False,False,qwen3.8-27b,7e3f68da3e41,3779,6719,,2026-11-22T03:06:22+01:00,qwen-v1
+1811,24,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3740,58,,2026-11-22T03:06:21+01:00,qwen-v1
+1811,25,nummernbuch,ok,,STOP,,,1,0,False,False,qwen3.8-27b,7e3f68da3e41,3779,66,,2026-11-22T03:06:23+01:00,qwen-v1
+1811,26,nummernbuch,ok,,STOP,1806,St. Johann Quartier.,41,32,False,False,qwen3.8-27b,7e3f68da3e41,3779,6840,,2026-11-22T03:08:20+01:00,qwen-v1
+1811,27,nummernbuch,ok,,STOP,,St. Johann Quartier.,41,34,False,False,qwen3.8-27b,7e3f68da3e41,3779,7337,,2026-11-22T03:08:29+01:00,qwen-v1
+1811,28,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3779,58,,2026-11-22T03:08:22+01:00,qwen-v1
+1811,29,nummernbuch,ok,,STOP,,,10,0,False,False,qwen3.8-27b,7e3f68da3e41,3779,273,,2026-11-22T03:08:27+01:00,qwen-v1
+1811,30,nummernbuch,ok,,STOP,B,St. Johann Quartier.,42,37,False,False,qwen3.8-27b,7e3f68da3e41,3857,7898,,2026-11-22T03:10:38+01:00,qwen-v1
+1811,31,nummernbuch,ok,,STOP,,St. Johann Quartier.,41,33,False,False,qwen3.8-27b,7e3f68da3e41,3779,6409,,2026-11-22T03:10:21+01:00,qwen-v1
+1811,32,nummernbuch,ok,,STOP,,,14,0,False,False,qwen3.8-27b,7e3f68da3e41,3779,518,,2026-11-22T03:10:31+01:00,qwen-v1
+1811,33,nummernbuch,ok,,STOP,,,1,0,False,False,qwen3.8-27b,7e3f68da3e41,3779,97,,2026-11-22T03:10:33+01:00,qwen-v1
+1811,34,nummernbuch,ok,,STOP,,St. Johann Quartier.,25,20,False,False,qwen3.8-27b,7e3f68da3e41,3740,4166,,2026-11-22T03:11:40+01:00,qwen-v1
+1811,35,nummernbuch,ok,,STOP,281,Spahlen Quartier.,41,36,False,False,qwen3.8-27b,7e3f68da3e41,3779,6820,,2026-11-22T03:12:33+01:00,qwen-v1
+1811,36,nummernbuch,ok,,STOP,,,4,0,False,False,qwen3.8-27b,7e3f68da3e41,3740,106,,2026-11-22T03:11:42+01:00,qwen-v1
+1811,37,nummernbuch,ok,,STOP,,,35,0,False,False,qwen3.8-27b,7e3f68da3e41,3779,298,,2026-11-22T03:11:48+01:00,qwen-v1
+1811,38,nummernbuch,ok,,STOP,,Spahlen Quartier.,42,35,False,False,qwen3.8-27b,7e3f68da3e41,3935,7472,,2026-11-22T03:13:59+01:00,qwen-v1
+1811,39,nummernbuch,ok,,STOP,,Spahlen Quartier.,43,32,False,False,qwen3.8-27b,7e3f68da3e41,3779,6768,,2026-11-22T03:14:29+01:00,qwen-v1
+1811,40,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3779,58,,2026-11-22T03:14:01+01:00,qwen-v1
+1811,41,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3779,58,,2026-11-22T03:14:04+01:00,qwen-v1
+1811,42,nummernbuch,ok,,STOP,,Spahlen Quartier.,41,27,False,False,qwen3.8-27b,7e3f68da3e41,3740,5787,,2026-11-22T03:15:38+01:00,qwen-v1
+1811,43,nummernbuch,ok,,STOP,,Spahlen Quartier.,41,33,False,False,qwen3.8-27b,7e3f68da3e41,3779,6744,,2026-11-22T03:16:29+01:00,qwen-v1
+1811,44,nummernbuch,ok,,STOP,,,9,7,False,False,qwen3.8-27b,7e3f68da3e41,3857,1442,,2026-11-22T08:09:57+01:00,qwen-v1
+1811,45,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3779,58,,2026-11-22T03:16:30+01:00,qwen-v1
+1811,46,nummernbuch,ok,,STOP,182,Spahlen Quartier.,42,39,False,False,qwen3.8-27b,7e3f68da3e41,3740,8057,,2026-11-22T03:19:02+01:00,qwen-v1
+1811,47,nummernbuch,ok,,STOP,,Spahlen Quartier.,41,36,False,False,qwen3.8-27b,7e3f68da3e41,3779,7324,,2026-11-22T08:12:03+01:00,qwen-v1
+1811,48,nummernbuch,ok,,STOP,,,10,0,False,False,qwen3.8-27b,7e3f68da3e41,3740,150,,2026-11-22T03:21:23+01:00,qwen-v1
+1811,49,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3779,58,,2026-11-22T03:21:24+01:00,qwen-v1
+1811,50,nummernbuch,ok,,STOP,,Spahlen Quartier.,40,37,False,False,qwen3.8-27b,7e3f68da3e41,3740,7411,,2026-11-22T03:23:32+01:00,qwen-v1
+1811,51,nummernbuch,ok,,STOP,,Spahlen Quartier.,41,37,False,False,qwen3.8-27b,7e3f68da3e41,3779,7760,,2026-11-22T03:25:54+01:00,qwen-v1
+1811,52,nummernbuch,ok,,STOP,,,8,0,False,False,qwen3.8-27b,7e3f68da3e41,3779,128,,2026-11-22T03:25:57+01:00,qwen-v1
+1811,53,nummernbuch,ok,,STOP,,N°.,35,0,False,False,qwen3.8-27b,7e3f68da3e41,3779,297,,2026-11-22T03:26:02+01:00,qwen-v1
+1811,54,nummernbuch,ok,,STOP,,Spahlen Quartier.,40,34,False,False,qwen3.8-27b,7e3f68da3e41,3935,7101,,2026-11-22T03:28:13+01:00,qwen-v1
+1811,55,nummernbuch,ok,,STOP,,Spahlen Quartier.,41,37,False,False,qwen3.8-27b,7e3f68da3e41,3779,7238,,2026-11-22T03:30:30+01:00,qwen-v1
+1811,56,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3740,58,,2026-11-22T03:30:31+01:00,qwen-v1
+1811,57,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3779,58,,2026-11-22T03:30:33+01:00,qwen-v1
+1811,58,nummernbuch,ok,,STOP,,Spahlen Quartier.,15,10,False,False,qwen3.8-27b,7e3f68da3e41,3740,2271,,2026-11-22T03:31:11+01:00,qwen-v1
+1811,59,nummernbuch,ok,,STOP,,Steinen Quartier,41,37,False,False,qwen3.8-27b,7e3f68da3e41,3779,7755,,2026-11-22T03:33:26+01:00,qwen-v1
+1811,60,nummernbuch,ok,,STOP,,,17,0,False,False,qwen3.8-27b,7e3f68da3e41,3740,442,,2026-11-22T03:32:14+01:00,qwen-v1
+1811,61,nummernbuch,fehler,finish_reason MAX_TOKENS | JSON: Expecting value: line 4799 column 9 (char 43217),MAX_TOKENS,,,0,0,,,qwen3.8-27b,7e3f68da3e41,3779,24000,,2026-11-22T08:34:51+01:00,qwen-v1
+1811,62,nummernbuch,ok,,STOP,62,Steinen Quartier.,42,34,False,False,qwen3.8-27b,7e3f68da3e41,3779,7206,,2026-11-22T03:35:23+01:00,qwen-v1
+1811,63,nummernbuch,ok,,STOP,,Steinen Quartier.,36,35,False,False,qwen3.8-27b,7e3f68da3e41,3779,7259,,2026-11-22T03:37:30+01:00,qwen-v1
+1811,64,nummernbuch,ok,,STOP,,,12,0,False,False,qwen3.8-27b,7e3f68da3e41,3740,343,,2026-11-22T03:37:36+01:00,qwen-v1
+1811,65,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3779,58,,2026-11-22T03:37:38+01:00,qwen-v1
+1811,66,nummernbuch,ok,,STOP,,Steinen Quartier.,41,38,False,False,qwen3.8-27b,7e3f68da3e41,3740,8103,,2026-11-22T03:40:00+01:00,qwen-v1
+1811,67,nummernbuch,ok,,STOP,,Steinen Quartier.,41,32,False,False,qwen3.8-27b,7e3f68da3e41,3779,6700,,2026-11-22T03:41:56+01:00,qwen-v1
+1811,68,nummernbuch,ok,,STOP,,,9,0,False,False,qwen3.8-27b,7e3f68da3e41,3740,264,,2026-11-22T03:42:01+01:00,qwen-v1
+1811,69,nummernbuch,ok,,STOP,,N°.,31,0,False,False,qwen3.8-27b,7e3f68da3e41,3779,297,,2026-11-22T03:42:06+01:00,qwen-v1
+1811,70,nummernbuch,ok,,STOP,,Steinen Quartier.,47,32,False,False,qwen3.8-27b,7e3f68da3e41,3896,6776,,2026-11-22T03:44:05+01:00,qwen-v1
+1811,71,nummernbuch,ok,,STOP,,Steinen Quartier.,41,35,False,False,qwen3.8-27b,7e3f68da3e41,3779,7423,,2026-11-22T03:46:20+01:00,qwen-v1
+1811,72,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3740,58,,2026-11-22T03:46:22+01:00,qwen-v1
+1811,73,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3779,58,,2026-11-22T03:46:23+01:00,qwen-v1
+1811,74,nummernbuch,ok,,STOP,,Steinen Quartier.,51,39,False,False,qwen3.8-27b,7e3f68da3e41,3740,8341,,2026-11-22T03:48:46+01:00,qwen-v1
+1811,75,nummernbuch,ok,,STOP,,Steinen Quartier.,41,35,False,False,qwen3.8-27b,7e3f68da3e41,3779,7343,,2026-11-22T03:50:44+01:00,qwen-v1
+1811,76,nummernbuch,ok,,STOP,,,6,0,False,False,qwen3.8-27b,7e3f68da3e41,3779,209,,2026-11-22T03:50:48+01:00,qwen-v1
+1811,77,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3779,58,,2026-11-22T03:50:49+01:00,qwen-v1
+1811,78,nummernbuch,ok,,STOP,,Steinen Quartier.,41,38,False,False,qwen3.8-27b,7e3f68da3e41,3740,7806,,2026-11-22T03:53:06+01:00,qwen-v1
+1811,79,nummernbuch,ok,,STOP,,Neuen Quartier.,41,30,False,True,qwen3.8-27b,7e3f68da3e41,3779,6535,,2026-11-22T03:55:00+01:00,qwen-v1
+1811,80,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3740,58,,2026-11-22T03:53:11+01:00,qwen-v1
+1811,81,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3779,58,,2026-11-22T03:53:12+01:00,qwen-v1
+1811,82,nummernbuch,ok,,STOP,,Neuen Quartier.,41,32,False,False,qwen3.8-27b,7e3f68da3e41,3740,6927,,2026-11-22T03:55:08+01:00,qwen-v1
+1811,83,nummernbuch,fehler,Eintrag 34: line_from=41 nicht in lines,STOP,93,Neufchen Quartier.,40,35,False,False,qwen3.8-27b,7e3f68da3e41,3779,7614,,2026-11-22T08:37:06+01:00,qwen-v1
+1811,84,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3740,58,,2026-11-22T03:55:10+01:00,qwen-v1
+1811,85,nummernbuch,ok,,STOP,,,31,0,False,False,qwen3.8-27b,7e3f68da3e41,3779,277,,2026-11-22T03:55:15+01:00,qwen-v1
+1811,86,nummernbuch,ok,,STOP,,Neschen Quartier.,41,33,False,False,qwen3.8-27b,7e3f68da3e41,3974,7388,,2026-11-22T03:57:28+01:00,qwen-v1
+1811,87,nummernbuch,ok,,STOP,,Meschen Quartier.,41,34,False,False,qwen3.8-27b,7e3f68da3e41,3779,7406,,2026-11-22T03:59:22+01:00,qwen-v1
+1811,88,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3740,58,,2026-11-22T03:57:30+01:00,qwen-v1
+1811,89,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3779,58,,2026-11-22T03:57:31+01:00,qwen-v1
+1811,90,nummernbuch,ok,,STOP,,Neschen Quartier.,41,33,False,False,qwen3.8-27b,7e3f68da3e41,3740,7470,,2026-11-22T03:59:38+01:00,qwen-v1
+1811,91,nummernbuch,fehler,Eintrag 28: line_from=42 nicht in lines | Eintrag 29: line_from=43 nicht in lines,STOP,,Neſchen Quartier.,41,30,False,False,qwen3.8-27b,7e3f68da3e41,3779,6608,,2026-11-22T08:39:07+01:00,qwen-v1
+1811,92,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3740,58,,2026-11-22T03:59:39+01:00,qwen-v1
+1811,93,nummernbuch,ok,,STOP,,,13,0,False,False,qwen3.8-27b,7e3f68da3e41,3779,351,,2026-11-22T03:59:46+01:00,qwen-v1
+1811,94,nummernbuch,fehler,Eintrag 31: line_from=41 nicht in lines,STOP,94,Aeschen Quartier.,40,32,False,False,qwen3.8-27b,7e3f68da3e41,3779,6435,,2026-11-22T08:41:03+01:00,qwen-v1
+1811,95,nummernbuch,ok,,STOP,,Neschen Quartier,41,38,False,False,qwen3.8-27b,7e3f68da3e41,3779,7931,,2026-11-22T04:03:27+01:00,qwen-v1
+1811,96,nummernbuch,ok,,STOP,,,7,0,False,False,qwen3.8-27b,7e3f68da3e41,3740,105,,2026-11-22T04:01:43+01:00,qwen-v1
+1811,97,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3779,58,,2026-11-22T04:01:44+01:00,qwen-v1
+1811,98,nummernbuch,ok,,STOP,,Neſchen Quartier.,40,37,False,False,qwen3.8-27b,7e3f68da3e41,3740,7949,,2026-11-22T04:04:09+01:00,qwen-v1
+1811,99,nummernbuch,ok,,STOP,,Aeschen Quartier.,16,11,False,False,qwen3.8-27b,7e3f68da3e41,3779,2457,,2026-11-22T04:04:09+01:00,qwen-v1
+1811,100,nummernbuch,fehler,finish_reason MAX_TOKENS | JSON: Expecting value: line 2002 column 32 (char 63996),MAX_TOKENS,,,0,0,,,qwen3.8-27b,7e3f68da3e41,3741,24000,,2026-11-22T09:03:15+01:00,qwen-v1
+1811,101,nummernbuch,ok,,STOP,,,7,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,224,,2026-11-22T04:04:13+01:00,qwen-v1
+1811,102,nummernbuch,ok,,STOP,,St. Alban Quartier.,41,33,False,False,qwen3.8-27b,7e3f68da3e41,3819,7002,,2026-11-22T04:06:18+01:00,qwen-v1
+1811,103,nummernbuch,ok,,STOP,,St. Alban Quartier.,41,35,False,False,qwen3.8-27b,7e3f68da3e41,3780,7522,,2026-11-22T04:08:24+01:00,qwen-v1
+1811,104,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3741,58,,2026-11-22T04:08:25+01:00,qwen-v1
+1811,105,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,58,,2026-11-22T04:08:27+01:00,qwen-v1
+1811,106,nummernbuch,fehler,Eintrag 34: line_from=42 nicht in lines,STOP,,St. Alban Quartier.,41,35,False,False,qwen3.8-27b,7e3f68da3e41,3741,7647,,2026-11-22T09:06:06+01:00,qwen-v1
+1811,107,nummernbuch,fehler,"JSON: Expecting ',' delimiter: line 45 column 5 (char 1618)",STOP,,,0,0,,,qwen3.8-27b,7e3f68da3e41,3780,6177,,2026-11-22T09:12:05+01:00,qwen-v1
+1811,108,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,58,,2026-11-22T04:15:51+01:00,qwen-v1
+1811,109,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,58,,2026-11-22T04:15:52+01:00,qwen-v1
+1811,110,nummernbuch,ok,,STOP,,St. Alban Quartier.,41,34,False,False,qwen3.8-27b,7e3f68da3e41,3741,7347,,2026-11-22T04:18:01+01:00,qwen-v1
+1811,111,nummernbuch,ok,,STOP,12,St. Alban Quartier.,41,33,False,False,qwen3.8-27b,7e3f68da3e41,3780,6948,,2026-11-22T04:19:58+01:00,qwen-v1
+1811,112,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3741,58,,2026-11-22T04:19:59+01:00,qwen-v1
+1811,113,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,58,,2026-11-22T04:20:01+01:00,qwen-v1
+1811,114,nummernbuch,ok,,STOP,,St. Alban Quartier,41,39,False,False,qwen3.8-27b,7e3f68da3e41,3741,8007,,2026-11-22T04:22:18+01:00,qwen-v1
+1811,115,nummernbuch,ok,,STOP,,St. Alban Quartier.,41,35,False,False,qwen3.8-27b,7e3f68da3e41,3780,7445,,2026-11-22T04:24:21+01:00,qwen-v1
+1811,116,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3741,58,,2026-11-22T04:24:23+01:00,qwen-v1
+1811,117,nummernbuch,ok,,STOP,,N°.,32,31,True,True,qwen3.8-27b,7e3f68da3e41,3780,4844,,2026-11-22T04:25:49+01:00,qwen-v1
+1811,118,nummernbuch,ok,,STOP,,St. Alban Quartier.,43,34,False,False,qwen3.8-27b,7e3f68da3e41,3897,7069,,2026-11-22T04:27:34+01:00,qwen-v1
+1811,119,nummernbuch,ok,,STOP,,St. Alban Quartier.,41,37,False,False,qwen3.8-27b,7e3f68da3e41,3780,7764,,2026-11-22T04:28:06+01:00,qwen-v1
+1811,120,nummernbuch,ok,,STOP,,,9,0,False,False,qwen3.8-27b,7e3f68da3e41,3741,118,,2026-11-22T04:27:36+01:00,qwen-v1
+1811,121,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,58,,2026-11-22T04:27:38+01:00,qwen-v1
+1811,122,nummernbuch,ok,,STOP,,St. Alban Quartier.,41,34,False,False,qwen3.8-27b,7e3f68da3e41,3741,7139,,2026-11-22T04:29:43+01:00,qwen-v1
+1811,123,nummernbuch,ok,,STOP,,St. Alban Quartier.,41,32,False,False,qwen3.8-27b,7e3f68da3e41,3780,7095,,2026-11-22T04:30:06+01:00,qwen-v1
+1811,124,nummernbuch,ok,,STOP,,,10,0,False,False,qwen3.8-27b,7e3f68da3e41,3741,276,,2026-11-22T04:29:49+01:00,qwen-v1
+1811,125,nummernbuch,fehler,finish_reason MAX_TOKENS | JSON: Expecting value: line 4799 column 9 (char 43217),MAX_TOKENS,,,0,0,,,qwen3.8-27b,7e3f68da3e41,3780,24000,,2026-11-22T09:34:27+01:00,qwen-v1
+1811,126,nummernbuch,ok,,STOP,5,St. Alban Quartier.,42,32,False,False,qwen3.8-27b,7e3f68da3e41,3780,6808,,2026-11-22T04:32:04+01:00,qwen-v1
+1811,127,nummernbuch,ok,,STOP,,St. Alban Quartier.,41,36,False,False,qwen3.8-27b,7e3f68da3e41,3780,7703,,2026-11-22T04:34:16+01:00,qwen-v1
+1811,128,nummernbuch,ok,,STOP,,,8,0,False,False,qwen3.8-27b,7e3f68da3e41,3741,109,,2026-11-22T04:34:19+01:00,qwen-v1
+1811,129,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,58,,2026-11-22T04:34:20+01:00,qwen-v1
+1811,130,nummernbuch,ok,,STOP,,Stadt Quartier.,44,31,False,False,qwen3.8-27b,7e3f68da3e41,3741,6624,,2026-11-22T04:36:12+01:00,qwen-v1
+1811,131,nummernbuch,ok,,STOP,,Stadt Quartier.,41,29,False,False,qwen3.8-27b,7e3f68da3e41,3780,6467,,2026-11-22T04:37:57+01:00,qwen-v1
+1811,132,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3741,58,,2026-11-22T04:37:59+01:00,qwen-v1
+1811,133,nummernbuch,ok,,STOP,,No.,28,27,False,False,qwen3.8-27b,7e3f68da3e41,3780,4212,,2026-11-22T04:39:12+01:00,qwen-v1
+1811,134,nummernbuch,ok,,STOP,,Stadt Quartier.,41,32,False,False,qwen3.8-27b,7e3f68da3e41,3897,6802,,2026-11-22T04:41:13+01:00,qwen-v1
+1811,135,nummernbuch,ok,,STOP,,Stadt Quartier.,41,31,False,False,qwen3.8-27b,7e3f68da3e41,3780,6893,,2026-11-22T04:43:16+01:00,qwen-v1
+1811,136,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3741,58,,2026-11-22T04:43:18+01:00,qwen-v1
+1811,137,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,58,,2026-11-22T04:43:20+01:00,qwen-v1
+1811,138,nummernbuch,ok,,STOP,,Stadt Quartier.,41,28,False,False,qwen3.8-27b,7e3f68da3e41,3741,6204,,2026-11-22T04:45:15+01:00,qwen-v1
+1811,139,nummernbuch,ok,,STOP,,Stadt Quartier.,40,30,False,False,qwen3.8-27b,7e3f68da3e41,3780,6181,,2026-11-22T04:46:58+01:00,qwen-v1
+1811,140,nummernbuch,ok,,STOP,,,11,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,131,,2026-11-22T04:47:01+01:00,qwen-v1
+1811,141,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,58,,2026-11-22T04:47:02+01:00,qwen-v1
+1811,142,nummernbuch,ok,,STOP,3,Stadt Quartier.,41,29,False,False,qwen3.8-27b,7e3f68da3e41,3741,6602,,2026-11-22T04:48:56+01:00,qwen-v1
+1811,143,nummernbuch,ok,,STOP,,Stadt Quartier,41,37,False,False,qwen3.8-27b,7e3f68da3e41,3780,7576,,2026-11-22T04:51:05+01:00,qwen-v1
+1811,144,nummernbuch,ok,,STOP,,,9,0,False,False,qwen3.8-27b,7e3f68da3e41,3741,119,,2026-11-22T04:50:47+01:00,qwen-v1
+1811,145,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,58,,2026-11-22T04:50:48+01:00,qwen-v1
+1811,146,nummernbuch,ok,,STOP,,Stadt Quartier.,39,32,False,False,qwen3.8-27b,7e3f68da3e41,3741,6962,,2026-11-22T04:52:50+01:00,qwen-v1
+1811,147,nummernbuch,ok,,STOP,,Klein Basel.,39,28,False,False,qwen3.8-27b,7e3f68da3e41,3780,5725,,2026-11-22T04:52:48+01:00,qwen-v1
+1811,148,nummernbuch,ok,,STOP,,,1,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,66,,2026-11-22T04:52:50+01:00,qwen-v1
+1811,149,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,58,,2026-11-22T04:52:51+01:00,qwen-v1
+1811,150,nummernbuch,ok,,STOP,,Klein Basel.,35,30,False,False,qwen3.8-27b,7e3f68da3e41,3780,6281,,2026-11-22T04:54:43+01:00,qwen-v1
+1811,151,nummernbuch,ok,,STOP,48,Klein Basel.,39,34,False,False,qwen3.8-27b,7e3f68da3e41,3780,7143,,2026-11-22T04:55:01+01:00,qwen-v1
+1811,152,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3741,58,,2026-11-22T04:54:45+01:00,qwen-v1
+1811,153,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,58,,2026-11-22T04:54:46+01:00,qwen-v1
+1811,154,nummernbuch,ok,,STOP,,Klein Basel.,39,32,False,False,qwen3.8-27b,7e3f68da3e41,3741,6708,,2026-11-22T04:56:47+01:00,qwen-v1
+1811,155,nummernbuch,ok,,STOP,,Klein Basel.,39,33,False,False,qwen3.8-27b,7e3f68da3e41,3780,7104,,2026-11-22T04:56:58+01:00,qwen-v1
+1811,156,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3741,58,,2026-11-22T04:56:49+01:00,qwen-v1
+1811,157,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,58,,2026-11-22T04:56:50+01:00,qwen-v1
+1811,158,nummernbuch,ok,,STOP,,Klein Basel.,39,35,False,True,qwen3.8-27b,7e3f68da3e41,3780,7466,,2026-11-22T04:58:56+01:00,qwen-v1
+1811,159,nummernbuch,ok,,STOP,,Klein Basel.,39,33,False,False,qwen3.8-27b,7e3f68da3e41,3780,7069,,2026-11-22T04:59:01+01:00,qwen-v1
+1811,160,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3741,58,,2026-11-22T04:58:57+01:00,qwen-v1
+1811,161,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,58,,2026-11-22T04:58:59+01:00,qwen-v1
+1811,162,nummernbuch,ok,,STOP,,Klein Basel.,37,32,False,False,qwen3.8-27b,7e3f68da3e41,3741,6410,,2026-11-22T05:00:48+01:00,qwen-v1
+1811,163,nummernbuch,ok,,STOP,,Klein Basel.,39,31,False,False,qwen3.8-27b,7e3f68da3e41,3780,6720,,2026-11-22T05:01:05+01:00,qwen-v1
+1811,164,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3741,58,,2026-11-22T05:00:49+01:00,qwen-v1
+1811,165,nummernbuch,ok,,STOP,,N°.,36,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,304,,2026-11-22T05:00:55+01:00,qwen-v1
+1811,166,nummernbuch,ok,,STOP,,Klein Basel.,45,31,False,False,qwen3.8-27b,7e3f68da3e41,3897,6703,,2026-11-22T09:36:24+01:00,qwen-v1
+1811,167,nummernbuch,ok,,STOP,,Klein Basel.,38,31,False,False,qwen3.8-27b,7e3f68da3e41,3780,6672,,2026-11-22T05:03:00+01:00,qwen-v1
+1811,168,nummernbuch,ok,,STOP,819,,1,0,False,False,qwen3.8-27b,7e3f68da3e41,3741,71,,2026-11-22T05:02:58+01:00,qwen-v1
+1811,169,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,58,,2026-11-22T05:03:05+01:00,qwen-v1
+1811,170,nummernbuch,ok,,STOP,,Klein Basel.,38,31,False,False,qwen3.8-27b,7e3f68da3e41,3741,6472,,2026-11-22T05:05:37+01:00,qwen-v1
+1811,171,nummernbuch,fehler,Eintrag 25: line_from=40 nicht in lines,STOP,,Klein Basel.,39,26,False,False,qwen3.8-27b,7e3f68da3e41,3780,5742,,2026-11-22T09:38:12+01:00,qwen-v1
+1811,172,nummernbuch,ok,,STOP,818,,1,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,71,,2026-11-22T05:04:43+01:00,qwen-v1
+1811,173,nummernbuch,ok,,STOP,,,1,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,66,,2026-11-22T05:04:45+01:00,qwen-v1
+1811,174,nummernbuch,ok,,STOP,,Klein Basel.,41,26,False,True,qwen3.8-27b,7e3f68da3e41,3780,5719,,2026-11-22T05:06:40+01:00,qwen-v1
+1811,175,nummernbuch,ok,,STOP,,Klein Basel.,36,28,False,False,qwen3.8-27b,7e3f68da3e41,3780,5931,,2026-11-22T05:07:30+01:00,qwen-v1
+1811,176,nummernbuch,ok,,STOP,,,5,0,False,False,qwen3.8-27b,7e3f68da3e41,3741,92,,2026-11-22T05:06:42+01:00,qwen-v1
+1811,177,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,58,,2026-11-22T05:06:44+01:00,qwen-v1
+1811,178,nummernbuch,ok,,STOP,,Klein Basel.,37,29,False,False,qwen3.8-27b,7e3f68da3e41,3741,6307,,2026-11-22T05:08:28+01:00,qwen-v1
+1811,179,nummernbuch,ok,,STOP,,Klein Basel.,26,21,False,False,qwen3.8-27b,7e3f68da3e41,3780,4678,,2026-11-22T05:09:02+01:00,qwen-v1
+1811,180,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,58,,2026-11-22T05:08:30+01:00,qwen-v1
+1811,181,nummernbuch,ok,,STOP,67,Sämmtliche Häuser und Gebäude der Stadt Basel und ihres Bannes,30,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,257,,2026-11-22T05:08:44+01:00,qwen-v1
+1811,182,nummernbuch,ok,,STOP,,Gross Basel,33,26,False,False,qwen3.8-27b,7e3f68da3e41,4014,5364,,2026-11-22T05:10:22+01:00,qwen-v1
+1811,183,nummernbuch,ok,,STOP,,Gross Basel.,41,35,False,False,qwen3.8-27b,7e3f68da3e41,3780,6929,,2026-11-22T05:11:06+01:00,qwen-v1
+1811,184,nummernbuch,ok,,STOP,,,6,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,100,,2026-11-22T05:10:24+01:00,qwen-v1
+1811,185,nummernbuch,fehler,finish_reason MAX_TOKENS | JSON: Unterminated string starting at: line 6 column 5 (char 78),MAX_TOKENS,,,0,0,,,qwen3.8-27b,7e3f68da3e41,3780,24000,,2026-11-22T09:59:38+01:00,qwen-v1
+1811,186,nummernbuch,ok,,STOP,,Gross Basel.,38,34,False,False,qwen3.8-27b,7e3f68da3e41,3780,6890,,2026-11-22T05:13:12+01:00,qwen-v1
+1811,187,nummernbuch,ok,,STOP,,Gross Basel.,38,34,False,False,qwen3.8-27b,7e3f68da3e41,3780,6986,,2026-11-22T05:15:22+01:00,qwen-v1
+1811,188,nummernbuch,ok,,STOP,,,11,0,False,False,qwen3.8-27b,7e3f68da3e41,3741,130,,2026-11-22T05:15:24+01:00,qwen-v1
+1811,189,nummernbuch,ok,,STOP,,N°.,35,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,307,,2026-11-22T05:15:31+01:00,qwen-v1
+1811,190,nummernbuch,ok,,STOP,8,Groß Basel.,39,34,False,False,qwen3.8-27b,7e3f68da3e41,3897,6762,,2026-11-22T05:17:28+01:00,qwen-v1
+1811,191,nummernbuch,ok,,STOP,,Grok Basel.,36,32,False,False,qwen3.8-27b,7e3f68da3e41,3780,6357,,2026-11-22T05:19:40+01:00,qwen-v1
+1811,192,nummernbuch,ok,,STOP,,,10,0,False,False,qwen3.8-27b,7e3f68da3e41,3819,111,,2026-11-22T05:19:43+01:00,qwen-v1
+1811,193,nummernbuch,ok,,STOP,,,1,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,66,,2026-11-22T05:19:45+01:00,qwen-v1
+1811,194,nummernbuch,ok,,STOP,,Gross Basel.,38,35,False,False,qwen3.8-27b,7e3f68da3e41,3780,7670,,2026-11-22T05:22:13+01:00,qwen-v1
+1811,195,nummernbuch,ok,,STOP,,Groß Basel.,38,35,False,False,qwen3.8-27b,7e3f68da3e41,3780,7231,,2026-11-22T05:24:21+01:00,qwen-v1
+1811,196,nummernbuch,ok,,STOP,,,10,0,True,True,qwen3.8-27b,7e3f68da3e41,3780,115,,2026-11-22T05:24:23+01:00,qwen-v1
+1811,197,nummernbuch,ok,,STOP,,Nº.,32,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,286,,2026-11-22T05:24:29+01:00,qwen-v1
+1811,198,nummernbuch,ok,,STOP,,Gross Basel.,38,31,False,False,qwen3.8-27b,7e3f68da3e41,3975,6361,,2026-11-22T05:26:29+01:00,qwen-v1
+1811,199,nummernbuch,ok,,STOP,,Gross Basel.,38,35,False,False,qwen3.8-27b,7e3f68da3e41,3780,7102,,2026-11-22T05:28:33+01:00,qwen-v1
+1811,200,nummernbuch,ok,,STOP,,,9,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,108,,2026-11-22T05:28:35+01:00,qwen-v1
+1811,201,nummernbuch,ok,,STOP,,,5,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,85,,2026-11-22T05:28:49+01:00,qwen-v1
+1811,202,nummernbuch,ok,,STOP,,Gross Basel.,21,18,False,False,qwen3.8-27b,7e3f68da3e41,3780,3746,,2026-11-22T05:29:53+01:00,qwen-v1
+1811,203,nummernbuch,ok,,STOP,,Klein Basel.,38,35,False,False,qwen3.8-27b,7e3f68da3e41,3780,6858,,2026-11-22T05:32:14+01:00,qwen-v1
+1811,204,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3858,58,,2026-11-22T05:32:16+01:00,qwen-v1
+1811,205,nummernbuch,ok,,STOP,56,N,3,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,81,,2026-11-22T05:32:18+01:00,qwen-v1
+1811,206,nummernbuch,ok,,STOP,206,Klein Basel.,38,35,False,False,qwen3.8-27b,7e3f68da3e41,3819,7067,,2026-11-22T05:34:46+01:00,qwen-v1
+1811,207,nummernbuch,ok,,STOP,,Klein Basel.,35,31,False,False,qwen3.8-27b,7e3f68da3e41,3780,6593,,2026-11-22T05:35:53+01:00,qwen-v1
+1811,208,nummernbuch,ok,,STOP,,,202,100,False,False,qwen3.8-27b,7e3f68da3e41,3819,21861,,2026-11-22T05:41:48+01:00,qwen-v1
+1811,209,nummernbuch,ok,,STOP,,,3,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,120,,2026-11-22T05:35:55+01:00,qwen-v1
+1811,210,nummernbuch,ok,,STOP,,Klein Basel,38,31,False,False,qwen3.8-27b,7e3f68da3e41,3819,6530,,2026-11-22T05:37:47+01:00,qwen-v1
+1811,211,nummernbuch,ok,,STOP,,Klein Basel,38,33,False,False,qwen3.8-27b,7e3f68da3e41,3780,6615,,2026-11-22T05:39:47+01:00,qwen-v1
+1811,212,nummernbuch,ok,,STOP,,,0,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,58,,2026-11-22T05:39:49+01:00,qwen-v1
+1811,213,nummernbuch,ok,,STOP,,,23,0,False,False,qwen3.8-27b,7e3f68da3e41,3780,211,,2026-11-22T05:39:53+01:00,qwen-v1
+1811,214,nummernbuch,ok,,STOP,,Klein Basel,25,22,False,False,qwen3.8-27b,7e3f68da3e41,4053,4536,,2026-11-22T05:41:24+01:00,qwen-v1
+1811,215,register,ok,,STOP,,,39,51,False,False,qwen3.8-27b,7e3f68da3e41,3773,9451,,2026-11-22T05:44:32+01:00,qwen-v1
+1811,216,register,ok,,STOP,,,30,0,True,True,qwen3.8-27b,7e3f68da3e41,3773,236,,2026-11-22T05:41:52+01:00,qwen-v1
+1811,217,register,ok,,STOP,,,37,13,True,True,qwen3.8-27b,7e3f68da3e41,3773,2158,,2026-11-22T10:15:58+01:00,qwen-v1
+1811,218,register,ok,,STOP,,Register.,44,84,False,False,qwen3.8-27b,7e3f68da3e41,3812,15225,,2026-11-22T05:49:49+01:00,qwen-v1
+1811,219,register,ok,,STOP,,Register.,44,84,False,False,qwen3.8-27b,7e3f68da3e41,3773,15244,,2026-11-22T05:54:37+01:00,qwen-v1
+1811,220,register,ok,,STOP,,,43,0,False,False,qwen3.8-27b,7e3f68da3e41,3851,355,,2026-11-22T05:54:44+01:00,qwen-v1
+1811,221,register,fehler,finish_reason MAX_TOKENS | JSON: Unterminated string starting at: line 3999 column 5 (char 44041),MAX_TOKENS,,,0,0,,,qwen3.8-27b,7e3f68da3e41,3773,24000,,2026-11-22T10:37:44+01:00,qwen-v1
+1811,222,register,fehler,Eintrag 82: line_from=88 nicht in lines,STOP,,Register.,87,83,False,False,qwen3.8-27b,7e3f68da3e41,3890,15167,,2026-11-22T10:42:25+01:00,qwen-v1
+1811,223,register,ok,,STOP,,Register.,44,81,False,False,qwen3.8-27b,7e3f68da3e41,3773,14624,,2026-11-22T06:13:09+01:00,qwen-v1
+1811,224,register,ok,,STOP,,,42,0,True,False,qwen3.8-27b,7e3f68da3e41,3851,355,,2026-11-22T06:13:16+01:00,qwen-v1
+1811,225,register,ok,,STOP,,,39,20,True,True,qwen3.8-27b,7e3f68da3e41,3773,3249,,2026-11-22T10:43:31+01:00,qwen-v1
+1811,226,register,ok,,STOP,,Register.,44,84,False,False,qwen3.8-27b,7e3f68da3e41,3851,15232,,2026-11-22T06:19:11+01:00,qwen-v1
+1811,227,register,ok,,STOP,,Register.,44,82,False,False,qwen3.8-27b,7e3f68da3e41,3773,14998,,2026-11-22T06:22:09+01:00,qwen-v1
+1811,228,register,ok,,STOP,,,42,0,False,False,qwen3.8-27b,7e3f68da3e41,3812,329,,2026-11-22T06:19:17+01:00,qwen-v1
+1811,229,register,ok,,STOP,,,39,39,True,True,qwen3.8-27b,7e3f68da3e41,3773,6643,,2026-11-22T06:21:10+01:00,qwen-v1
+1811,230,register,ok,,STOP,,Register.,44,83,False,False,qwen3.8-27b,7e3f68da3e41,3968,10267,,2026-11-22T06:24:17+01:00,qwen-v1
+1811,231,register,ok,,STOP,,Register.,44,81,False,False,qwen3.8-27b,7e3f68da3e41,3773,14711,,2026-11-22T06:26:53+01:00,qwen-v1
+1811,232,register,ok,,STOP,,,41,0,False,False,qwen3.8-27b,7e3f68da3e41,3812,351,,2026-11-22T06:24:24+01:00,qwen-v1
+1811,233,register,ok,,STOP,,,37,37,False,False,qwen3.8-27b,7e3f68da3e41,3773,5593,,2026-11-22T06:25:54+01:00,qwen-v1
+1811,234,register,ok,,STOP,,Register.,44,83,False,False,qwen3.8-27b,7e3f68da3e41,3851,14971,,2026-11-22T06:30:23+01:00,qwen-v1
+1811,235,register,ok,,STOP,,Register.,44,84,False,False,qwen3.8-27b,7e3f68da3e41,3773,15165,,2026-11-22T06:31:52+01:00,qwen-v1
+1811,236,register,ok,,STOP,,,43,0,False,False,qwen3.8-27b,7e3f68da3e41,3851,370,,2026-11-22T06:30:41+01:00,qwen-v1
+1811,237,register,fehler,finish_reason MAX_TOKENS | JSON: Expecting value: line 4799 column 9 (char 43227),MAX_TOKENS,,,0,0,,,qwen3.8-27b,7e3f68da3e41,3773,24000,,2026-11-22T11:05:01+01:00,qwen-v1
+1811,238,register,ok,,STOP,238,Register.,45,80,False,False,qwen3.8-27b,7e3f68da3e41,3851,14753,,2026-11-22T06:36:22+01:00,qwen-v1
+1811,239,register,ok,,STOP,,Register.,44,83,False,False,qwen3.8-27b,7e3f68da3e41,3773,14973,,2026-11-22T06:40:39+01:00,qwen-v1
+1811,240,register,ok,,STOP,,,43,0,False,False,qwen3.8-27b,7e3f68da3e41,3851,347,,2026-11-22T06:40:45+01:00,qwen-v1
+1811,241,register,ok,,STOP,,,39,13,False,False,qwen3.8-27b,7e3f68da3e41,3773,2173,,2026-11-22T06:41:25+01:00,qwen-v1
+1811,242,register,ok,,STOP,,Register.,44,83,False,False,qwen3.8-27b,7e3f68da3e41,3812,15115,,2026-11-22T06:46:25+01:00,qwen-v1
+1811,243,register,ok,,STOP,,Register.,44,80,False,False,qwen3.8-27b,7e3f68da3e41,3773,14569,,2026-11-22T06:50:27+01:00,qwen-v1
+1811,244,register,ok,,STOP,,,38,0,False,False,qwen3.8-27b,7e3f68da3e41,3812,329,,2026-11-22T06:50:33+01:00,qwen-v1
+1811,245,register,fehler,JSON: Expecting value: line 1829 column 11 (char 20140),STOP,,,0,0,,,qwen3.8-27b,7e3f68da3e41,3773,10974,,2026-11-22T11:22:36+01:00,qwen-v1
+1811,246,register,fehler,Eintrag 38: line_from=45 nicht in lines,STOP,,Register.,44,78,False,False,qwen3.8-27b,7e3f68da3e41,3929,14360,,2026-11-22T11:26:54+01:00,qwen-v1
+1811,247,register,ok,,STOP,,Register.,44,83,False,False,qwen3.8-27b,7e3f68da3e41,3773,14984,,2026-11-22T07:01:21+01:00,qwen-v1
+1811,248,register,ok,,STOP,,,41,0,False,False,qwen3.8-27b,7e3f68da3e41,3773,307,,2026-11-22T07:01:28+01:00,qwen-v1
+1811,249,register,fehler,finish_reason MAX_TOKENS | JSON: Expecting value: line 4798 column 9 (char 43231),MAX_TOKENS,,,0,0,,,qwen3.8-27b,7e3f68da3e41,3773,24000,,2026-11-22T11:47:24+01:00,qwen-v1
+1811,250,register,ok,,STOP,,Register.,45,81,False,False,qwen3.8-27b,7e3f68da3e41,3773,14698,,2026-11-22T07:09:22+01:00,qwen-v1
+1811,251,register,ok,,STOP,,Register.,44,81,False,False,qwen3.8-27b,7e3f68da3e41,3773,14713,,2026-11-22T07:13:22+01:00,qwen-v1
+1811,252,register,ok,,STOP,,,43,0,False,False,qwen3.8-27b,7e3f68da3e41,3734,344,,2026-11-22T07:13:28+01:00,qwen-v1
+1811,253,register,fehler,finish_reason MAX_TOKENS | JSON: Expecting value: line 4799 column 9 (char 43225),MAX_TOKENS,,,0,0,,,qwen3.8-27b,7e3f68da3e41,3773,24000,,2026-11-22T12:08:37+01:00,qwen-v1
+1811,254,register,ok,,STOP,,Register.,44,77,False,False,qwen3.8-27b,7e3f68da3e41,3773,14054,,2026-11-22T07:27:46+01:00,qwen-v1
+1811,255,register,ok,,STOP,,Register.,45,78,False,False,qwen3.8-27b,7e3f68da3e41,3773,14308,,2026-11-22T07:32:35+01:00,qwen-v1
+1811,256,register,ok,,STOP,,,40,0,False,False,qwen3.8-27b,7e3f68da3e41,3890,327,,2026-11-22T07:32:41+01:00,qwen-v1
+1811,257,register,ok,,STOP,,,37,37,True,True,qwen3.8-27b,7e3f68da3e41,3773,5685,,2026-11-22T07:34:23+01:00,qwen-v1
+1811,258,register,ok,,STOP,,Register.,45,83,False,False,qwen3.8-27b,7e3f68da3e41,3851,15015,,2026-11-22T07:39:12+01:00,qwen-v1
+1811,259,register,ok,,STOP,,Register.,44,79,False,False,qwen3.8-27b,7e3f68da3e41,3773,14628,,2026-11-22T07:39:32+01:00,qwen-v1
+1811,260,register,ok,,STOP,,,41,0,False,False,qwen3.8-27b,7e3f68da3e41,3890,307,,2026-11-22T07:39:18+01:00,qwen-v1
+1811,261,register,fehler,finish_reason MAX_TOKENS | JSON: Expecting value: line 4798 column 9 (char 43243),MAX_TOKENS,,,0,0,,,qwen3.8-27b,7e3f68da3e41,3773,24000,,2026-11-22T12:29:24+01:00,qwen-v1
+1811,262,register,ok,,STOP,,Register.,44,82,False,False,qwen3.8-27b,7e3f68da3e41,4007,14873,,2026-11-22T07:43:57+01:00,qwen-v1
+1811,263,register,ok,,STOP,,Register.,44,80,False,False,qwen3.8-27b,7e3f68da3e41,3773,14606,,2026-11-22T07:48:27+01:00,qwen-v1
+1811,264,register,fehler,finish_reason MAX_TOKENS | JSON: Unterminated string starting at: line 1415 column 5 (char 50862),MAX_TOKENS,,,0,0,,,qwen3.8-27b,7e3f68da3e41,3851,24000,,2026-11-22T12:49:43+01:00,qwen-v1
+1811,265,register,ok,,STOP,,,10,7,True,True,qwen3.8-27b,7e3f68da3e41,3773,1123,,2026-11-22T08:02:53+01:00,qwen-v1
+1811,266,register,ok,,STOP,,Register.,17,28,True,False,qwen3.8-27b,7e3f68da3e41,3851,5101,,2026-11-22T08:04:26+01:00,qwen-v1
 1834,14,nummernbuch,fehlt,,,,,,,,,,,,,,,
 1834,15,nummernbuch,fehlt,,,,,,,,,,,,,,,
 1834,16,nummernbuch,fehlt,,,,,,,,,,,,,,,

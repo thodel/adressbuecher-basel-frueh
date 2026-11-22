@@ -1,0 +1,82 @@
+{
+ "run": "qwen-v1",
+ "model": "qwen3.8-27b",
+ "prompt_sha": "7e3f68da3e41",
+ "volume": "1811",
+ "page": 64,
+ "section": "nummernbuch",
+ "started": "2026-11-22T03:37:30+01:00",
+ "thinking": "low",
+ "temperature": 0.0,
+ "finish_reason": "STOP",
+ "usage": {
+  "prompt": 3740,
+  "output": 343,
+  "thoughts": null
+ },
+ "seconds": 6.7,
+ "response_text": "{\n  \"printed_page\": null,\n  \"running_head\": null,\n  \"lines\": [\n    \"664. — 6400. 1811.\",\n    \"668 — 4800 — 1809.\",\n    \"674. — 6800. 1810 | 7200. 1819 — 8500. 1836\",\n    \"675. 7800. 1805\",\n    \"676. 3000. 1818 3000. 1825\",\n    \"678. 7200. 1830\",\n    \"680. 3800. 1812\",\n    \"682. — 3900. 1810\",\n    \"683. 4880. 1826\",\n    \"684. 2640. 1813\",\n    \"688. — 2223. 6. 1809\",\n    \"690. 3540. 1813. 9200. 1827\"\n  ],\n  \"entries\": [],\n  \"first_entry_continues\": false,\n  \"last_entry_continues\": false,\n  \"complete\": true\n}",
+ "lines_numbered": true,
+ "parsed": {
+  "printed_page": null,
+  "running_head": null,
+  "lines": [
+   {
+    "n": 1,
+    "text": "664. — 6400. 1811."
+   },
+   {
+    "n": 2,
+    "text": "668 — 4800 — 1809."
+   },
+   {
+    "n": 3,
+    "text": "674. — 6800. 1810 | 7200. 1819 — 8500. 1836"
+   },
+   {
+    "n": 4,
+    "text": "675. 7800. 1805"
+   },
+   {
+    "n": 5,
+    "text": "676. 3000. 1818 3000. 1825"
+   },
+   {
+    "n": 6,
+    "text": "678. 7200. 1830"
+   },
+   {
+    "n": 7,
+    "text": "680. 3800. 1812"
+   },
+   {
+    "n": 8,
+    "text": "682. — 3900. 1810"
+   },
+   {
+    "n": 9,
+    "text": "683. 4880. 1826"
+   },
+   {
+    "n": 10,
+    "text": "684. 2640. 1813"
+   },
+   {
+    "n": 11,
+    "text": "688. — 2223. 6. 1809"
+   },
+   {
+    "n": 12,
+    "text": "690. 3540. 1813. 9200. 1827"
+   }
+  ],
+  "entries": [],
+  "first_entry_continues": false,
+  "last_entry_continues": false,
+  "complete": true
+ },
+ "problems": [],
+ "ok": true,
+ "finished": "2026-11-22T03:37:36+01:00",
+ "last_error": null
+}

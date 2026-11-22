@@ -1,0 +1,464 @@
+{
+ "run": "qwen-v1",
+ "model": "qwen3.8-27b",
+ "prompt_sha": "7e3f68da3e41",
+ "volume": "1811",
+ "page": 241,
+ "section": "register",
+ "started": "2026-11-22T06:40:45+01:00",
+ "thinking": "low",
+ "temperature": 0.0,
+ "finish_reason": "STOP",
+ "usage": {
+  "prompt": 3773,
+  "output": 2173,
+  "thoughts": null
+ },
+ "seconds": 39.7,
+ "response_text": "{\n  \"printed_page\": null,\n  \"running_head\": null,\n  \"lines\": [\n    \"Leibzi\",\n    \"Lemm\",\n    \"Lerch\",\n    \"Leuba\",\n    \"Lichte\",\n    \"—\",\n    \"—\",\n    \"—\",\n    \"—\",\n    \"—\",\n    \"—\",\n    \"—\",\n    \"—\",\n    \"—\",\n    \"Linde\",\n    \"—\",\n    \"—\",\n    \"—\",\n    \"—\",\n    \"Linde\",\n    \"Linde\",\n    \"—\",\n    \"—\",\n    \"—\",\n    \"—\",\n    \"—\",\n    \"—\",\n    \"—\",\n    \"—\",\n    \"—\",\n    \"—\",\n    \"Lipp\",\n    \"—\",\n    \"—\",\n    \"Loc\",\n    \"—\",\n    \"Lob\",\n    \"Lor\",\n    \"Lo\"\n  ],\n  \"entries\": [\n    {\n      \"line_from\": 1,\n      \"line_to\": 1,\n      \"kind\": \"person\",\n      \"heading\": \"Leibzi\",\n      \"place\": \"Basel\",\n      \"surname\": \"Leibzi\",\n      \"forename\": \"\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"\",\n      \"quarter\": \"\",\n      \"street\": \"\",\n      \"house_no\": \"\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Leibzi\"\n    },\n    {\n      \"line_from\": 2,\n      \"line_to\": 2,\n      \"kind\": \"person\",\n      \"heading\": \"Lemm\",\n      \"place\": \"Basel\",\n      \"surname\": \"Lemm\",\n      \"forename\": \"\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"\",\n      \"quarter\": \"\",\n      \"street\": \"\",\n      \"house_no\": \"\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Lemm\"\n    },\n    {\n      \"line_from\": 3,\n      \"line_to\": 3,\n      \"kind\": \"person\",\n      \"heading\": \"Lerch\",\n      \"place\": \"Basel\",\n      \"surname\": \"Lerch\",\n      \"forename\": \"\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"\",\n      \"quarter\": \"\",\n      \"street\": \"\",\n      \"house_no\": \"\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Lerch\"\n    },\n    {\n      \"line_from\": 4,\n      \"line_to\": 4,\n      \"kind\": \"person\",\n      \"heading\": \"Leuba\",\n      \"place\": \"Basel\",\n      \"surname\": \"Leuba\",\n      \"forename\": \"\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"\",\n      \"quarter\": \"\",\n      \"street\": \"\",\n      \"house_no\": \"\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Leuba\"\n    },\n    {\n      \"line_from\": 5,\n      \"line_to\": 5,\n      \"kind\": \"person\",\n      \"heading\": \"Lichte\",\n      \"place\": \"Basel\",\n      \"surname\": \"Lichte\",\n      \"forename\": \"\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"\",\n      \"quarter\": \"\",\n      \"street\": \"\",\n      \"house_no\": \"\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Lichte\"\n    },\n    {\n      \"line_from\": 15,\n      \"line_to\": 15,\n      \"kind\": \"person\",\n      \"heading\": \"Linde\",\n      \"place\": \"Basel\",\n      \"surname\": \"Linde\",\n      \"forename\": \"\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"\",\n      \"quarter\": \"\",\n      \"street\": \"\",\n      \"house_no\": \"\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Linde\"\n    },\n    {\n      \"line_from\": 20,\n      \"line_to\": 20,\n      \"kind\": \"person\",\n      \"heading\": \"Linde\",\n      \"place\": \"Basel\",\n      \"surname\": \"Linde\",\n      \"forename\": \"\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"\",\n      \"quarter\": \"\",\n      \"street\": \"\",\n      \"house_no\": \"\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Linde\"\n    },\n    {\n      \"line_from\": 21,\n      \"line_to\": 21,\n      \"kind\": \"person\",\n      \"heading\": \"Linde\",\n      \"place\": \"Basel\",\n      \"surname\": \"Linde\",\n      \"forename\": \"\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"\",\n      \"quarter\": \"\",\n      \"street\": \"\",\n      \"house_no\": \"\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Linde\"\n    },\n    {\n      \"line_from\": 32,\n      \"line_to\": 32,\n      \"kind\": \"person\",\n      \"heading\": \"Lipp\",\n      \"place\": \"Basel\",\n      \"surname\": \"Lipp\",\n      \"forename\": \"\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"\",\n      \"quarter\": \"\",\n      \"street\": \"\",\n      \"house_no\": \"\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Lipp\"\n    },\n    {\n      \"line_from\": 35,\n      \"line_to\": 35,\n      \"kind\": \"person\",\n      \"heading\": \"Loc\",\n      \"place\": \"Basel\",\n      \"surname\": \"Loc\",\n      \"forename\": \"\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"\",\n      \"quarter\": \"\",\n      \"street\": \"\",\n      \"house_no\": \"\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Loc\"\n    },\n    {\n      \"line_from\": 37,\n      \"line_to\": 37,\n      \"kind\": \"person\",\n      \"heading\": \"Lob\",\n      \"place\": \"Basel\",\n      \"surname\": \"Lob\",\n      \"forename\": \"\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"\",\n      \"quarter\": \"\",\n      \"street\": \"\",\n      \"house_no\": \"\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Lob\"\n    },\n    {\n      \"line_from\": 38,\n      \"line_to\": 38,\n      \"kind\": \"person\",\n      \"heading\": \"Lor\",\n      \"place\": \"Basel\",\n      \"surname\": \"Lor\",\n      \"forename\": \"\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"\",\n      \"quarter\": \"\",\n      \"street\": \"\",\n      \"house_no\": \"\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Lor\"\n    },\n    {\n      \"line_from\": 39,\n      \"line_to\": 39,\n      \"kind\": \"person\",\n      \"heading\": \"Lo\",\n      \"place\": \"Basel\",\n      \"surname\": \"Lo\",\n      \"forename\": \"\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"\",\n      \"quarter\": \"\",\n      \"street\": \"\",\n      \"house_no\": \"\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Lo\"\n    }\n  ],\n  \"first_entry_continues\": false,\n  \"last_entry_continues\": false,\n  \"complete\": true\n}",
+ "lines_numbered": true,
+ "parsed": {
+  "printed_page": null,
+  "running_head": null,
+  "lines": [
+   {
+    "n": 1,
+    "text": "Leibzi"
+   },
+   {
+    "n": 2,
+    "text": "Lemm"
+   },
+   {
+    "n": 3,
+    "text": "Lerch"
+   },
+   {
+    "n": 4,
+    "text": "Leuba"
+   },
+   {
+    "n": 5,
+    "text": "Lichte"
+   },
+   {
+    "n": 6,
+    "text": "—"
+   },
+   {
+    "n": 7,
+    "text": "—"
+   },
+   {
+    "n": 8,
+    "text": "—"
+   },
+   {
+    "n": 9,
+    "text": "—"
+   },
+   {
+    "n": 10,
+    "text": "—"
+   },
+   {
+    "n": 11,
+    "text": "—"
+   },
+   {
+    "n": 12,
+    "text": "—"
+   },
+   {
+    "n": 13,
+    "text": "—"
+   },
+   {
+    "n": 14,
+    "text": "—"
+   },
+   {
+    "n": 15,
+    "text": "Linde"
+   },
+   {
+    "n": 16,
+    "text": "—"
+   },
+   {
+    "n": 17,
+    "text": "—"
+   },
+   {
+    "n": 18,
+    "text": "—"
+   },
+   {
+    "n": 19,
+    "text": "—"
+   },
+   {
+    "n": 20,
+    "text": "Linde"
+   },
+   {
+    "n": 21,
+    "text": "Linde"
+   },
+   {
+    "n": 22,
+    "text": "—"
+   },
+   {
+    "n": 23,
+    "text": "—"
+   },
+   {
+    "n": 24,
+    "text": "—"
+   },
+   {
+    "n": 25,
+    "text": "—"
+   },
+   {
+    "n": 26,
+    "text": "—"
+   },
+   {
+    "n": 27,
+    "text": "—"
+   },
+   {
+    "n": 28,
+    "text": "—"
+   },
+   {
+    "n": 29,
+    "text": "—"
+   },
+   {
+    "n": 30,
+    "text": "—"
+   },
+   {
+    "n": 31,
+    "text": "—"
+   },
+   {
+    "n": 32,
+    "text": "Lipp"
+   },
+   {
+    "n": 33,
+    "text": "—"
+   },
+   {
+    "n": 34,
+    "text": "—"
+   },
+   {
+    "n": 35,
+    "text": "Loc"
+   },
+   {
+    "n": 36,
+    "text": "—"
+   },
+   {
+    "n": 37,
+    "text": "Lob"
+   },
+   {
+    "n": 38,
+    "text": "Lor"
+   },
+   {
+    "n": 39,
+    "text": "Lo"
+   }
+  ],
+  "entries": [
+   {
+    "line_from": 1,
+    "line_to": 1,
+    "kind": "person",
+    "heading": "Leibzi",
+    "place": "Basel",
+    "surname": "Leibzi",
+    "forename": "",
+    "title": "",
+    "occupation": "",
+    "address": "",
+    "quarter": "",
+    "street": "",
+    "house_no": "",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "",
+    "text": "Leibzi"
+   },
+   {
+    "line_from": 2,
+    "line_to": 2,
+    "kind": "person",
+    "heading": "Lemm",
+    "place": "Basel",
+    "surname": "Lemm",
+    "forename": "",
+    "title": "",
+    "occupation": "",
+    "address": "",
+    "quarter": "",
+    "street": "",
+    "house_no": "",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "",
+    "text": "Lemm"
+   },
+   {
+    "line_from": 3,
+    "line_to": 3,
+    "kind": "person",
+    "heading": "Lerch",
+    "place": "Basel",
+    "surname": "Lerch",
+    "forename": "",
+    "title": "",
+    "occupation": "",
+    "address": "",
+    "quarter": "",
+    "street": "",
+    "house_no": "",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "",
+    "text": "Lerch"
+   },
+   {
+    "line_from": 4,
+    "line_to": 4,
+    "kind": "person",
+    "heading": "Leuba",
+    "place": "Basel",
+    "surname": "Leuba",
+    "forename": "",
+    "title": "",
+    "occupation": "",
+    "address": "",
+    "quarter": "",
+    "street": "",
+    "house_no": "",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "",
+    "text": "Leuba"
+   },
+   {
+    "line_from": 5,
+    "line_to": 5,
+    "kind": "person",
+    "heading": "Lichte",
+    "place": "Basel",
+    "surname": "Lichte",
+    "forename": "",
+    "title": "",
+    "occupation": "",
+    "address": "",
+    "quarter": "",
+    "street": "",
+    "house_no": "",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "",
+    "text": "Lichte"
+   },
+   {
+    "line_from": 15,
+    "line_to": 15,
+    "kind": "person",
+    "heading": "Linde",
+    "place": "Basel",
+    "surname": "Linde",
+    "forename": "",
+    "title": "",
+    "occupation": "",
+    "address": "",
+    "quarter": "",
+    "street": "",
+    "house_no": "",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "",
+    "text": "Linde"
+   },
+   {
+    "line_from": 20,
+    "line_to": 20,
+    "kind": "person",
+    "heading": "Linde",
+    "place": "Basel",
+    "surname": "Linde",
+    "forename": "",
+    "title": "",
+    "occupation": "",
+    "address": "",
+    "quarter": "",
+    "street": "",
+    "house_no": "",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "",
+    "text": "Linde"
+   },
+   {
+    "line_from": 21,
+    "line_to": 21,
+    "kind": "person",
+    "heading": "Linde",
+    "place": "Basel",
+    "surname": "Linde",
+    "forename": "",
+    "title": "",
+    "occupation": "",
+    "address": "",
+    "quarter": "",
+    "street": "",
+    "house_no": "",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "",
+    "text": "Linde"
+   },
+   {
+    "line_from": 32,
+    "line_to": 32,
+    "kind": "person",
+    "heading": "Lipp",
+    "place": "Basel",
+    "surname": "Lipp",
+    "forename": "",
+    "title": "",
+    "occupation": "",
+    "address": "",
+    "quarter": "",
+    "street": "",
+    "house_no": "",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "",
+    "text": "Lipp"
+   },
+   {
+    "line_from": 35,
+    "line_to": 35,
+    "kind": "person",
+    "heading": "Loc",
+    "place": "Basel",
+    "surname": "Loc",
+    "forename": "",
+    "title": "",
+    "occupation": "",
+    "address": "",
+    "quarter": "",
+    "street": "",
+    "house_no": "",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "",
+    "text": "Loc"
+   },
+   {
+    "line_from": 37,
+    "line_to": 37,
+    "kind": "person",
+    "heading": "Lob",
+    "place": "Basel",
+    "surname": "Lob",
+    "forename": "",
+    "title": "",
+    "occupation": "",
+    "address": "",
+    "quarter": "",
+    "street": "",
+    "house_no": "",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "",
+    "text": "Lob"
+   },
+   {
+    "line_from": 38,
+    "line_to": 38,
+    "kind": "person",
+    "heading": "Lor",
+    "place": "Basel",
+    "surname": "Lor",
+    "forename": "",
+    "title": "",
+    "occupation": "",
+    "address": "",
+    "quarter": "",
+    "street": "",
+    "house_no": "",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "",
+    "text": "Lor"
+   },
+   {
+    "line_from": 39,
+    "line_to": 39,
+    "kind": "person",
+    "heading": "Lo",
+    "place": "Basel",
+    "surname": "Lo",
+    "forename": "",
+    "title": "",
+    "occupation": "",
+    "address": "",
+    "quarter": "",
+    "street": "",
+    "house_no": "",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "",
+    "text": "Lo"
+   }
+  ],
+  "first_entry_continues": false,
+  "last_entry_continues": false,
+  "complete": true
+ },
+ "problems": [],
+ "ok": true,
+ "finished": "2026-11-22T06:41:25+01:00",
+ "last_error": null
+}

@@ -1,0 +1,86 @@
+{
+ "run": "qwen-v1",
+ "model": "qwen3.8-27b",
+ "prompt_sha": "7e3f68da3e41",
+ "volume": "1811",
+ "page": 93,
+ "section": "nummernbuch",
+ "started": "2026-11-22T03:59:39+01:00",
+ "thinking": "low",
+ "temperature": 0.0,
+ "finish_reason": "STOP",
+ "usage": {
+  "prompt": 3779,
+  "output": 351,
+  "thoughts": null
+ },
+ "seconds": 6.5,
+ "response_text": "{\n  \"printed_page\": null,\n  \"running_head\": null,\n  \"lines\": [\n    \"1076. 21500.\",\n    \"2b. - 12500. privilegirt 2 Wendel\",\n    \"1077. 7200. 1830.\",\n    \"1081. 7200. 1812\",\n    \"1082. 4800. 1803 + 3640. 1808\",\n    \"1083. 8500. 1824\",\n    \"1085. - 12800. - 1809\",\n    \"1087. - 4440 - 1812 1/2.\",\n    \"1090. 6000. 1812.\",\n    \"1092. 11600. 1811.\",\n    \"1093. 6400. 1813. 6000. 1820.\",\n    \"1095. 8000. 1804\",\n    \"1099. 3390. 1803.\"\n  ],\n  \"entries\": [],\n  \"first_entry_continues\": false,\n  \"last_entry_continues\": false,\n  \"complete\": true\n}",
+ "lines_numbered": true,
+ "parsed": {
+  "printed_page": null,
+  "running_head": null,
+  "lines": [
+   {
+    "n": 1,
+    "text": "1076. 21500."
+   },
+   {
+    "n": 2,
+    "text": "2b. - 12500. privilegirt 2 Wendel"
+   },
+   {
+    "n": 3,
+    "text": "1077. 7200. 1830."
+   },
+   {
+    "n": 4,
+    "text": "1081. 7200. 1812"
+   },
+   {
+    "n": 5,
+    "text": "1082. 4800. 1803 + 3640. 1808"
+   },
+   {
+    "n": 6,
+    "text": "1083. 8500. 1824"
+   },
+   {
+    "n": 7,
+    "text": "1085. - 12800. - 1809"
+   },
+   {
+    "n": 8,
+    "text": "1087. - 4440 - 1812 1/2."
+   },
+   {
+    "n": 9,
+    "text": "1090. 6000. 1812."
+   },
+   {
+    "n": 10,
+    "text": "1092. 11600. 1811."
+   },
+   {
+    "n": 11,
+    "text": "1093. 6400. 1813. 6000. 1820."
+   },
+   {
+    "n": 12,
+    "text": "1095. 8000. 1804"
+   },
+   {
+    "n": 13,
+    "text": "1099. 3390. 1803."
+   }
+  ],
+  "entries": [],
+  "first_entry_continues": false,
+  "last_entry_continues": false,
+  "complete": true
+ },
+ "problems": [],
+ "ok": true,
+ "finished": "2026-11-22T03:59:46+01:00",
+ "last_error": null
+}

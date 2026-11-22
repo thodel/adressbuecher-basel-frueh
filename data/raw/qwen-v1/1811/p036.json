@@ -1,0 +1,50 @@
+{
+ "run": "qwen-v1",
+ "model": "qwen3.8-27b",
+ "prompt_sha": "7e3f68da3e41",
+ "volume": "1811",
+ "page": 36,
+ "section": "nummernbuch",
+ "started": "2026-11-22T03:11:40+01:00",
+ "thinking": "low",
+ "temperature": 0.0,
+ "finish_reason": "STOP",
+ "usage": {
+  "prompt": 3740,
+  "output": 106,
+  "thoughts": null
+ },
+ "seconds": 2.4,
+ "response_text": "{\n  \"printed_page\": null,\n  \"running_head\": null,\n  \"lines\": [\n    \"Spahlen Quartier.\",\n    \"Nr. | Namen der Hauptbesitzer oder Bewohner | Strassen\",\n    \"281. | | \",\n    \"294. | | \"\n  ],\n  \"entries\": [],\n  \"first_entry_continues\": false,\n  \"last_entry_continues\": false,\n  \"complete\": true\n}",
+ "lines_numbered": true,
+ "parsed": {
+  "printed_page": null,
+  "running_head": null,
+  "lines": [
+   {
+    "n": 1,
+    "text": "Spahlen Quartier."
+   },
+   {
+    "n": 2,
+    "text": "Nr. | Namen der Hauptbesitzer oder Bewohner | Strassen"
+   },
+   {
+    "n": 3,
+    "text": "281. | | "
+   },
+   {
+    "n": 4,
+    "text": "294. | | "
+   }
+  ],
+  "entries": [],
+  "first_entry_continues": false,
+  "last_entry_continues": false,
+  "complete": true
+ },
+ "problems": [],
+ "ok": true,
+ "finished": "2026-11-22T03:11:42+01:00",
+ "last_error": null
+}

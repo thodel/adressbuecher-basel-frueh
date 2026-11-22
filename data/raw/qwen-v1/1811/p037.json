@@ -1,0 +1,174 @@
+{
+ "run": "qwen-v1",
+ "model": "qwen3.8-27b",
+ "prompt_sha": "7e3f68da3e41",
+ "volume": "1811",
+ "page": 37,
+ "section": "nummernbuch",
+ "started": "2026-11-22T03:11:42+01:00",
+ "thinking": "low",
+ "temperature": 0.0,
+ "finish_reason": "STOP",
+ "usage": {
+  "prompt": 3779,
+  "output": 298,
+  "thoughts": null
+ },
+ "seconds": 5.7,
+ "response_text": "{\n  \"printed_page\": null,\n  \"running_head\": null,\n  \"lines\": [\n    \"No.\",\n    \"306\",\n    \"307\",\n    \"308\",\n    \"309\",\n    \"—\",\n    \"310\",\n    \"311\",\n    \"—\",\n    \"—\",\n    \"312\",\n    \"313\",\n    \"—\",\n    \"314\",\n    \"315\",\n    \"316\",\n    \"317\",\n    \"—\",\n    \"318\",\n    \"A 318\",\n    \"B 318\",\n    \"319\",\n    \"320\",\n    \"321\",\n    \"322\",\n    \"323\",\n    \"324\",\n    \"325\",\n    \"326\",\n    \"327\",\n    \"328\",\n    \"329\",\n    \"330\",\n    \"331\",\n    \"332\"\n  ],\n  \"entries\": [],\n  \"first_entry_continues\": false,\n  \"last_entry_continues\": false,\n  \"complete\": true\n}",
+ "lines_numbered": true,
+ "parsed": {
+  "printed_page": null,
+  "running_head": null,
+  "lines": [
+   {
+    "n": 1,
+    "text": "No."
+   },
+   {
+    "n": 2,
+    "text": "306"
+   },
+   {
+    "n": 3,
+    "text": "307"
+   },
+   {
+    "n": 4,
+    "text": "308"
+   },
+   {
+    "n": 5,
+    "text": "309"
+   },
+   {
+    "n": 6,
+    "text": "—"
+   },
+   {
+    "n": 7,
+    "text": "310"
+   },
+   {
+    "n": 8,
+    "text": "311"
+   },
+   {
+    "n": 9,
+    "text": "—"
+   },
+   {
+    "n": 10,
+    "text": "—"
+   },
+   {
+    "n": 11,
+    "text": "312"
+   },
+   {
+    "n": 12,
+    "text": "313"
+   },
+   {
+    "n": 13,
+    "text": "—"
+   },
+   {
+    "n": 14,
+    "text": "314"
+   },
+   {
+    "n": 15,
+    "text": "315"
+   },
+   {
+    "n": 16,
+    "text": "316"
+   },
+   {
+    "n": 17,
+    "text": "317"
+   },
+   {
+    "n": 18,
+    "text": "—"
+   },
+   {
+    "n": 19,
+    "text": "318"
+   },
+   {
+    "n": 20,
+    "text": "A 318"
+   },
+   {
+    "n": 21,
+    "text": "B 318"
+   },
+   {
+    "n": 22,
+    "text": "319"
+   },
+   {
+    "n": 23,
+    "text": "320"
+   },
+   {
+    "n": 24,
+    "text": "321"
+   },
+   {
+    "n": 25,
+    "text": "322"
+   },
+   {
+    "n": 26,
+    "text": "323"
+   },
+   {
+    "n": 27,
+    "text": "324"
+   },
+   {
+    "n": 28,
+    "text": "325"
+   },
+   {
+    "n": 29,
+    "text": "326"
+   },
+   {
+    "n": 30,
+    "text": "327"
+   },
+   {
+    "n": 31,
+    "text": "328"
+   },
+   {
+    "n": 32,
+    "text": "329"
+   },
+   {
+    "n": 33,
+    "text": "330"
+   },
+   {
+    "n": 34,
+    "text": "331"
+   },
+   {
+    "n": 35,
+    "text": "332"
+   }
+  ],
+  "entries": [],
+  "first_entry_continues": false,
+  "last_entry_continues": false,
+  "complete": true
+ },
+ "problems": [],
+ "ok": true,
+ "finished": "2026-11-22T03:11:48+01:00",
+ "last_error": null
+}

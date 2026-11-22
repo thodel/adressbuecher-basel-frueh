@@ -1,0 +1,174 @@
+{
+ "run": "qwen-v1",
+ "model": "qwen3.8-27b",
+ "prompt_sha": "7e3f68da3e41",
+ "volume": "1811",
+ "page": 53,
+ "section": "nummernbuch",
+ "started": "2026-11-22T03:25:57+01:00",
+ "thinking": "low",
+ "temperature": 0.0,
+ "finish_reason": "STOP",
+ "usage": {
+  "prompt": 3779,
+  "output": 297,
+  "thoughts": null
+ },
+ "seconds": 5.7,
+ "response_text": "{\n  \"printed_page\": null,\n  \"running_head\": \"N°.\",\n  \"lines\": [\n    \"N°.\",\n    \"542\",\n    \"543\",\n    \"—\",\n    \"544\",\n    \"545\",\n    \"546\",\n    \"547\",\n    \"548\",\n    \"549\",\n    \"550\",\n    \"551\",\n    \"552\",\n    \"553\",\n    \"554\",\n    \"555\",\n    \"556\",\n    \"557\",\n    \"558\",\n    \"559\",\n    \"560\",\n    \"—\",\n    \"561\",\n    \"562\",\n    \"—\",\n    \"563\",\n    \"564\",\n    \"565\",\n    \"—\",\n    \"566\",\n    \"567\",\n    \"—\",\n    \"568\",\n    \"569\",\n    \"570\"\n  ],\n  \"entries\": [],\n  \"first_entry_continues\": false,\n  \"last_entry_continues\": false,\n  \"complete\": true\n}",
+ "lines_numbered": true,
+ "parsed": {
+  "printed_page": null,
+  "running_head": "N°.",
+  "lines": [
+   {
+    "n": 1,
+    "text": "N°."
+   },
+   {
+    "n": 2,
+    "text": "542"
+   },
+   {
+    "n": 3,
+    "text": "543"
+   },
+   {
+    "n": 4,
+    "text": "—"
+   },
+   {
+    "n": 5,
+    "text": "544"
+   },
+   {
+    "n": 6,
+    "text": "545"
+   },
+   {
+    "n": 7,
+    "text": "546"
+   },
+   {
+    "n": 8,
+    "text": "547"
+   },
+   {
+    "n": 9,
+    "text": "548"
+   },
+   {
+    "n": 10,
+    "text": "549"
+   },
+   {
+    "n": 11,
+    "text": "550"
+   },
+   {
+    "n": 12,
+    "text": "551"
+   },
+   {
+    "n": 13,
+    "text": "552"
+   },
+   {
+    "n": 14,
+    "text": "553"
+   },
+   {
+    "n": 15,
+    "text": "554"
+   },
+   {
+    "n": 16,
+    "text": "555"
+   },
+   {
+    "n": 17,
+    "text": "556"
+   },
+   {
+    "n": 18,
+    "text": "557"
+   },
+   {
+    "n": 19,
+    "text": "558"
+   },
+   {
+    "n": 20,
+    "text": "559"
+   },
+   {
+    "n": 21,
+    "text": "560"
+   },
+   {
+    "n": 22,
+    "text": "—"
+   },
+   {
+    "n": 23,
+    "text": "561"
+   },
+   {
+    "n": 24,
+    "text": "562"
+   },
+   {
+    "n": 25,
+    "text": "—"
+   },
+   {
+    "n": 26,
+    "text": "563"
+   },
+   {
+    "n": 27,
+    "text": "564"
+   },
+   {
+    "n": 28,
+    "text": "565"
+   },
+   {
+    "n": 29,
+    "text": "—"
+   },
+   {
+    "n": 30,
+    "text": "566"
+   },
+   {
+    "n": 31,
+    "text": "567"
+   },
+   {
+    "n": 32,
+    "text": "—"
+   },
+   {
+    "n": 33,
+    "text": "568"
+   },
+   {
+    "n": 34,
+    "text": "569"
+   },
+   {
+    "n": 35,
+    "text": "570"
+   }
+  ],
+  "entries": [],
+  "first_entry_continues": false,
+  "last_entry_continues": false,
+  "complete": true
+ },
+ "problems": [],
+ "ok": true,
+ "finished": "2026-11-22T03:26:02+01:00",
+ "last_error": null
+}

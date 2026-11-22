@@ -1,0 +1,78 @@
+{
+ "run": "qwen-v1",
+ "model": "qwen3.8-27b",
+ "prompt_sha": "7e3f68da3e41",
+ "volume": "1811",
+ "page": 140,
+ "section": "nummernbuch",
+ "started": "2026-11-22T04:46:58+01:00",
+ "thinking": "low",
+ "temperature": 0.0,
+ "finish_reason": "STOP",
+ "usage": {
+  "prompt": 3780,
+  "output": 131,
+  "thoughts": null
+ },
+ "seconds": 2.8,
+ "response_text": "{\n  \"printed_page\": null,\n  \"running_head\": null,\n  \"lines\": [\n    \"Nr.\",\n    \"ft.\",\n    \"ft.\",\n    \"1817\",\n    \"ft.\",\n    \"805\",\n    \"reubbo\",\n    \"0.1819\",\n    \"8.\",\n    \"826\",\n    \"30\"\n  ],\n  \"entries\": [],\n  \"first_entry_continues\": false,\n  \"last_entry_continues\": false,\n  \"complete\": true\n}",
+ "lines_numbered": true,
+ "parsed": {
+  "printed_page": null,
+  "running_head": null,
+  "lines": [
+   {
+    "n": 1,
+    "text": "Nr."
+   },
+   {
+    "n": 2,
+    "text": "ft."
+   },
+   {
+    "n": 3,
+    "text": "ft."
+   },
+   {
+    "n": 4,
+    "text": "1817"
+   },
+   {
+    "n": 5,
+    "text": "ft."
+   },
+   {
+    "n": 6,
+    "text": "805"
+   },
+   {
+    "n": 7,
+    "text": "reubbo"
+   },
+   {
+    "n": 8,
+    "text": "0.1819"
+   },
+   {
+    "n": 9,
+    "text": "8."
+   },
+   {
+    "n": 10,
+    "text": "826"
+   },
+   {
+    "n": 11,
+    "text": "30"
+   }
+  ],
+  "entries": [],
+  "first_entry_continues": false,
+  "last_entry_continues": false,
+  "complete": true
+ },
+ "problems": [],
+ "ok": true,
+ "finished": "2026-11-22T04:47:01+01:00",
+ "last_error": null
+}

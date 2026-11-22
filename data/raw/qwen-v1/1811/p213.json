@@ -1,0 +1,126 @@
+{
+ "run": "qwen-v1",
+ "model": "qwen3.8-27b",
+ "prompt_sha": "7e3f68da3e41",
+ "volume": "1811",
+ "page": 213,
+ "section": "nummernbuch",
+ "started": "2026-11-22T05:39:49+01:00",
+ "thinking": "low",
+ "temperature": 0.0,
+ "finish_reason": "STOP",
+ "usage": {
+  "prompt": 3780,
+  "output": 211,
+  "thoughts": null
+ },
+ "seconds": 4.4,
+ "response_text": "{\n  \"printed_page\": null,\n  \"running_head\": null,\n  \"lines\": [\n    \"N°.\",\n    \"C 78\",\n    \"D 78\",\n    \"E 78\",\n    \"F 78\",\n    \"G 78\",\n    \"79\",\n    \"80\",\n    \"81\",\n    \"82\",\n    \"A 82\",\n    \"83\",\n    \"84\",\n    \"85\",\n    \"86\",\n    \"87\",\n    \"88\",\n    \"89\",\n    \"90\",\n    \"91\",\n    \"92\",\n    \"93\",\n    \"94\"\n  ],\n  \"entries\": [],\n  \"first_entry_continues\": false,\n  \"last_entry_continues\": false,\n  \"complete\": true\n}",
+ "lines_numbered": true,
+ "parsed": {
+  "printed_page": null,
+  "running_head": null,
+  "lines": [
+   {
+    "n": 1,
+    "text": "N°."
+   },
+   {
+    "n": 2,
+    "text": "C 78"
+   },
+   {
+    "n": 3,
+    "text": "D 78"
+   },
+   {
+    "n": 4,
+    "text": "E 78"
+   },
+   {
+    "n": 5,
+    "text": "F 78"
+   },
+   {
+    "n": 6,
+    "text": "G 78"
+   },
+   {
+    "n": 7,
+    "text": "79"
+   },
+   {
+    "n": 8,
+    "text": "80"
+   },
+   {
+    "n": 9,
+    "text": "81"
+   },
+   {
+    "n": 10,
+    "text": "82"
+   },
+   {
+    "n": 11,
+    "text": "A 82"
+   },
+   {
+    "n": 12,
+    "text": "83"
+   },
+   {
+    "n": 13,
+    "text": "84"
+   },
+   {
+    "n": 14,
+    "text": "85"
+   },
+   {
+    "n": 15,
+    "text": "86"
+   },
+   {
+    "n": 16,
+    "text": "87"
+   },
+   {
+    "n": 17,
+    "text": "88"
+   },
+   {
+    "n": 18,
+    "text": "89"
+   },
+   {
+    "n": 19,
+    "text": "90"
+   },
+   {
+    "n": 20,
+    "text": "91"
+   },
+   {
+    "n": 21,
+    "text": "92"
+   },
+   {
+    "n": 22,
+    "text": "93"
+   },
+   {
+    "n": 23,
+    "text": "94"
+   }
+  ],
+  "entries": [],
+  "first_entry_continues": false,
+  "last_entry_continues": false,
+  "complete": true
+ },
+ "problems": [],
+ "ok": true,
+ "finished": "2026-11-22T05:39:53+01:00",
+ "last_error": null
+}

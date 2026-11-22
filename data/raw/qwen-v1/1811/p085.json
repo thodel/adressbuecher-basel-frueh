@@ -1,0 +1,158 @@
+{
+ "run": "qwen-v1",
+ "model": "qwen3.8-27b",
+ "prompt_sha": "7e3f68da3e41",
+ "volume": "1811",
+ "page": 85,
+ "section": "nummernbuch",
+ "started": "2026-11-22T03:55:10+01:00",
+ "thinking": "low",
+ "temperature": 0.0,
+ "finish_reason": "STOP",
+ "usage": {
+  "prompt": 3779,
+  "output": 277,
+  "thoughts": null
+ },
+ "seconds": 5.0,
+ "response_text": "{\n  \"printed_page\": null,\n  \"running_head\": null,\n  \"lines\": [\n    \"N°.\",\n    \"961\",\n    \"962\",\n    \"963\",\n    \"964\",\n    \"965\",\n    \"966\",\n    \"967\",\n    \"968\",\n    \"969\",\n    \"970\",\n    \"971\",\n    \"972\",\n    \"973\",\n    \"974\",\n    \"975\",\n    \"976\",\n    \"977\",\n    \"978\",\n    \"979\",\n    \"980\",\n    \"981\",\n    \"982\",\n    \"983\",\n    \"984\",\n    \"985\",\n    \"986\",\n    \"987\",\n    \"988\",\n    \"989\",\n    \"990\"\n  ],\n  \"entries\": [],\n  \"first_entry_continues\": false,\n  \"last_entry_continues\": false,\n  \"complete\": true\n}",
+ "lines_numbered": true,
+ "parsed": {
+  "printed_page": null,
+  "running_head": null,
+  "lines": [
+   {
+    "n": 1,
+    "text": "N°."
+   },
+   {
+    "n": 2,
+    "text": "961"
+   },
+   {
+    "n": 3,
+    "text": "962"
+   },
+   {
+    "n": 4,
+    "text": "963"
+   },
+   {
+    "n": 5,
+    "text": "964"
+   },
+   {
+    "n": 6,
+    "text": "965"
+   },
+   {
+    "n": 7,
+    "text": "966"
+   },
+   {
+    "n": 8,
+    "text": "967"
+   },
+   {
+    "n": 9,
+    "text": "968"
+   },
+   {
+    "n": 10,
+    "text": "969"
+   },
+   {
+    "n": 11,
+    "text": "970"
+   },
+   {
+    "n": 12,
+    "text": "971"
+   },
+   {
+    "n": 13,
+    "text": "972"
+   },
+   {
+    "n": 14,
+    "text": "973"
+   },
+   {
+    "n": 15,
+    "text": "974"
+   },
+   {
+    "n": 16,
+    "text": "975"
+   },
+   {
+    "n": 17,
+    "text": "976"
+   },
+   {
+    "n": 18,
+    "text": "977"
+   },
+   {
+    "n": 19,
+    "text": "978"
+   },
+   {
+    "n": 20,
+    "text": "979"
+   },
+   {
+    "n": 21,
+    "text": "980"
+   },
+   {
+    "n": 22,
+    "text": "981"
+   },
+   {
+    "n": 23,
+    "text": "982"
+   },
+   {
+    "n": 24,
+    "text": "983"
+   },
+   {
+    "n": 25,
+    "text": "984"
+   },
+   {
+    "n": 26,
+    "text": "985"
+   },
+   {
+    "n": 27,
+    "text": "986"
+   },
+   {
+    "n": 28,
+    "text": "987"
+   },
+   {
+    "n": 29,
+    "text": "988"
+   },
+   {
+    "n": 30,
+    "text": "989"
+   },
+   {
+    "n": 31,
+    "text": "990"
+   }
+  ],
+  "entries": [],
+  "first_entry_continues": false,
+  "last_entry_continues": false,
+  "complete": true
+ },
+ "problems": [],
+ "ok": true,
+ "finished": "2026-11-22T03:55:15+01:00",
+ "last_error": null
+}

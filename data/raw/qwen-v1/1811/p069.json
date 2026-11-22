@@ -1,0 +1,158 @@
+{
+ "run": "qwen-v1",
+ "model": "qwen3.8-27b",
+ "prompt_sha": "7e3f68da3e41",
+ "volume": "1811",
+ "page": 69,
+ "section": "nummernbuch",
+ "started": "2026-11-22T03:42:01+01:00",
+ "thinking": "low",
+ "temperature": 0.0,
+ "finish_reason": "STOP",
+ "usage": {
+  "prompt": 3779,
+  "output": 297,
+  "thoughts": null
+ },
+ "seconds": 5.5,
+ "response_text": "{\n  \"printed_page\": null,\n  \"running_head\": \"N°.\",\n  \"lines\": [\n    \"N°.\",\n    \"A 744\",\n    \"745\",\n    \"A 745\",\n    \"746\",\n    \"747\",\n    \"748\",\n    \"749\",\n    \"750\",\n    \"751\",\n    \"752\",\n    \"753\",\n    \"754\",\n    \"A 754\",\n    \"B 754\",\n    \"C 754\",\n    \"D 754\",\n    \"E 754\",\n    \"755\",\n    \"A 755\",\n    \"756\",\n    \"757\",\n    \"758\",\n    \"759\",\n    \"760\",\n    \"761\",\n    \"762\",\n    \"763\",\n    \"A 763\",\n    \"764\",\n    \"765\"\n  ],\n  \"entries\": [],\n  \"first_entry_continues\": false,\n  \"last_entry_continues\": false,\n  \"complete\": true\n}",
+ "lines_numbered": true,
+ "parsed": {
+  "printed_page": null,
+  "running_head": "N°.",
+  "lines": [
+   {
+    "n": 1,
+    "text": "N°."
+   },
+   {
+    "n": 2,
+    "text": "A 744"
+   },
+   {
+    "n": 3,
+    "text": "745"
+   },
+   {
+    "n": 4,
+    "text": "A 745"
+   },
+   {
+    "n": 5,
+    "text": "746"
+   },
+   {
+    "n": 6,
+    "text": "747"
+   },
+   {
+    "n": 7,
+    "text": "748"
+   },
+   {
+    "n": 8,
+    "text": "749"
+   },
+   {
+    "n": 9,
+    "text": "750"
+   },
+   {
+    "n": 10,
+    "text": "751"
+   },
+   {
+    "n": 11,
+    "text": "752"
+   },
+   {
+    "n": 12,
+    "text": "753"
+   },
+   {
+    "n": 13,
+    "text": "754"
+   },
+   {
+    "n": 14,
+    "text": "A 754"
+   },
+   {
+    "n": 15,
+    "text": "B 754"
+   },
+   {
+    "n": 16,
+    "text": "C 754"
+   },
+   {
+    "n": 17,
+    "text": "D 754"
+   },
+   {
+    "n": 18,
+    "text": "E 754"
+   },
+   {
+    "n": 19,
+    "text": "755"
+   },
+   {
+    "n": 20,
+    "text": "A 755"
+   },
+   {
+    "n": 21,
+    "text": "756"
+   },
+   {
+    "n": 22,
+    "text": "757"
+   },
+   {
+    "n": 23,
+    "text": "758"
+   },
+   {
+    "n": 24,
+    "text": "759"
+   },
+   {
+    "n": 25,
+    "text": "760"
+   },
+   {
+    "n": 26,
+    "text": "761"
+   },
+   {
+    "n": 27,
+    "text": "762"
+   },
+   {
+    "n": 28,
+    "text": "763"
+   },
+   {
+    "n": 29,
+    "text": "A 763"
+   },
+   {
+    "n": 30,
+    "text": "764"
+   },
+   {
+    "n": 31,
+    "text": "765"
+   }
+  ],
+  "entries": [],
+  "first_entry_continues": false,
+  "last_entry_continues": false,
+  "complete": true
+ },
+ "problems": [],
+ "ok": true,
+ "finished": "2026-11-22T03:42:06+01:00",
+ "last_error": null
+}
