@@ -84,17 +84,14 @@ def main() -> None:
         entries = list(rd)
         cols = S.COLS + site_nav.extra_columns(entries, rd.fieldnames, S.COLS)
 
-    recs, seen = [], {}
+    recs = []
     for e in entries:
         v = vols.get(e["volume"])
         if not v:
             continue
         img = e.get("page_image", "")
-        # 1841/1850 (aus adressbuecher-basel) tragen einige Kennungen doppelt, für verschiedene Einträge: der zweite
-        # bekommt «#2» (die Korrektur-Links von site_search lassen den Zusatz weg, der Korrekturmodus zeigt dann beide)
-        n = seen[e["entry_id"]] = seen.get(e["entry_id"], 0) + 1
         recs.append({
-            "id": e["entry_id"] if n == 1 else f"{e['entry_id']}#{n}", "vol": e["volume"], "year": int(v["year"]), "part": e["section"],
+            "id": e["entry_id"], "vol": e["volume"], "year": int(v["year"]), "part": e["section"],
             "name": e["surname"], "forename": e["forename"], "title": e["title"], "occupation": e["occupation"],
             "street": street_of(e), "no": e["house_no"], "area": e["quarter"], "origin": e["origin"],
             "heading": e["heading"], "text": e["text"],

@@ -57,7 +57,8 @@ def main() -> None:
             " ".join(x for x in (r["title"], r["civil_status"]) if x), r["occupation_raw"], r["street_raw"],
             r["building_no"], r["city_part"], "", r["origin_raw"],
             "; ".join(x for x in (f"geb. {r['maiden_name']}" if r["maiden_name"] else "", "Name aus Vorzeile" if r["surname_inherited"] else "") if x),
-            r["text"], f"{r['entry_id']}")
+            r["text"], r["entry_id"] + (f"#{r['address_seq']}" if r.get("address_seq") not in ("", "1", None) else ""))
+    # zweite Adresse eines Registereintrags: gleiche entry_id, address_seq 2 → «#2» wie in der Basler Kontrollseite
     for b in blds:
         o = json.loads(b["owner_entry"] or "{}")
         add(b, "nummernbuch", "person" if b["owner_surname"] else "sonst", b["owner_surname"], o.get("forename", ""), o.get("title", ""),
