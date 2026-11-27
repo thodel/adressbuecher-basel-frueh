@@ -47,6 +47,11 @@ der Umgebung oder in `.env` (nicht eingecheckt). Prompt `prompts/entries.md`, Ba
 Rohantworten in `data/raw/<lauf>/<band>/`. Die Seite (`site/`) ist statisch; die Seitenbilder liegen verkleinert
 in `site/img/`.
 
+Startseite ist die Suche über alle Bände (Liste, Facetten, Zeitstrahl) mit einer Seite je Eintrag
+(`scripts/89_suche.py` mit dem gemeinsamen `scripts/site_search.py`); die bisherige Seite aus `site/` (Suchen und
+Blättern mit Seitenbild) liegt im Korrekturmodus unter <https://thodel.github.io/adressbuecher-basel-frueh/korrektur/>.
+`make suche` baut alles nach `_site/` wie GitHub Pages.
+
 1811 und 1834 sind durchschossene Exemplare mit vielen handschriftlichen Nachträgen; gelesen wird nur das
 Gedruckte, von Hand gestrichene gedruckte Namen tragen den Vermerk «gestrichen (Hand)».
 
