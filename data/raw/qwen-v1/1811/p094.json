@@ -5,17 +5,17 @@
  "volume": "1811",
  "page": 94,
  "section": "nummernbuch",
- "started": "2026-11-22T08:39:07+01:00",
+ "started": "2026-11-29T05:41:40+01:00",
  "thinking": "low",
  "temperature": 0.0,
  "finish_reason": "STOP",
  "usage": {
   "prompt": 3779,
-  "output": 6435,
+  "output": 6571,
   "thoughts": null
  },
- "seconds": 116.5,
- "response_text": "{\n  \"printed_page\": \"94\",\n  \"running_head\": \"Aeschen Quartier.\",\n  \"lines\": [\n    \"Aeschen Quartier.\",\n    \"No. | Namen der Hauseigenthümer | Strassen.\",\n    \"oder Bewohner.\",\n    \"1076 Wittib von Em. Brandmüller, Apothek. | Tiefe.\",\n    \"1077 Wittib von Christ. Heiz. | Spittalgäßl.\",\n    \"1078 Lukas Mangold, Buchbinder. | Baumleitt.\",\n    \"1079 Jgfr. Margreth Banler.\",\n    \"— Lukas Thurweisen, Buchhalter bey Löbl.\",\n    \"Zins- u. Zehnten-Commission.\",\n    \"1081 Caspar Schüly, Kornhauschrebr.\",\n    \"1082 Wittib Maring gehörend, bewohnt von\",\n    \"— Frau Wittib Schill, Wollen u. Baum-\",\n    \"wollen Handel.\",\n    \"1083 Jgfr. Ursula Hersperger, Specierladen.\",\n    \"— Friedr. Lichtenhahn, Drechsler.\",\n    \"1084 Der grosse Burger-Spital.\",\n    \"— Ludwig Raillard, Spitalmeister.\",\n    \"1085 Friedrich Streckisen, J. U. L. und\",\n    \"Notarius.\",\n    \"1086 J. J. Schneider, Uhrenmacher.\",\n    \"1087 J. J. Schmid, Kübler.\",\n    \"1088 Martin Müller. | Streitgass.\",\n    \"— Giesen, Buchbinder.\",\n    \"1089 Wittib von Christof Fäsch.\",\n    \"— Joh. Fäsch, Sohn, Kupferschmid.\",\n    \"1090 Heinr. Ehrensperger, Handelsmann.\",\n    \"— Conrad Ehrensperger, idem.\",\n    \"1091 Peter Stähelin, idem.\",\n    \"1092 Christof Stähelin, idem.\",\n    \"1093 Christof Genger.\",\n    \"1094 Wittib von Hs. Conrad Meyer, Leinen-\",\n    \"tuchhandlung.\",\n    \"1095 Joh. Meyer-Merian.\",\n    \"— Wittib Schmid.\",\n    \"1096\",\n    \"1097 Zwen Magazine dem Spital gehörend.\",\n    \"1098 Martin Frey, Informator.\",\n    \"— Emanuel Frey.\",\n    \"— Jakob Frey.\",\n    \"1099 Joseph Mager, Seiler.\"\n  ],\n  \"entries\": [\n    {\n      \"line_from\": 4,\n      \"line_to\": 4,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Brandmüller\",\n      \"forename\": \"Em.\",\n      \"title\": \"Wittib von\",\n      \"occupation\": \"Apothek.\",\n      \"address\": \"Tiefe.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Tiefe.\",\n      \"house_no\": \"1076\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Wittib von Em. Brandmüller, Apothek.\"\n    },\n    {\n      \"line_from\": 5,\n      \"line_to\": 5,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Heiz\",\n      \"forename\": \"Christ.\",\n      \"title\": \"Wittib von\",\n      \"occupation\": \"\",\n      \"address\": \"Spittalgäßl.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Spittalgäßl.\",\n      \"house_no\": \"1077\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Wittib von Christ. Heiz.\"\n    },\n    {\n      \"line_from\": 6,\n      \"line_to\": 6,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Mangold\",\n      \"forename\": \"Lukas\",\n      \"title\": \"\",\n      \"occupation\": \"Buchbinder\",\n      \"address\": \"Baumleitt.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Baumleitt.\",\n      \"house_no\": \"1078\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Lukas Mangold, Buchbinder.\"\n    },\n    {\n      \"line_from\": 7,\n      \"line_to\": 7,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Banler\",\n      \"forename\": \"Margreth\",\n      \"title\": \"Jgfr.\",\n      \"occupation\": \"\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Baumleitt.\",\n      \"house_no\": \"1079\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Jgfr. Margreth Banler.\"\n    },\n    {\n      \"line_from\": 8,\n      \"line_to\": 10,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Thurweisen\",\n      \"forename\": \"Lukas\",\n      \"title\": \"\",\n      \"occupation\": \"Buchhalter bey Löbl. Zins- u. Zehnten-Commission.\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Baumleitt.\",\n      \"house_no\": \"1079\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Lukas Thurweisen, Buchhalter bey Löbl. Zins- u. Zehnten-Commission.\"\n    },\n    {\n      \"line_from\": 11,\n      \"line_to\": 11,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Schüly\",\n      \"forename\": \"Caspar\",\n      \"title\": \"\",\n      \"occupation\": \"Kornhauschrebr.\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Baumleitt.\",\n      \"house_no\": \"1081\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Caspar Schüly, Kornhauschrebr.\"\n    },\n    {\n      \"line_from\": 12,\n      \"line_to\": 12,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Maring\",\n      \"forename\": \"\",\n      \"title\": \"Wittib\",\n      \"occupation\": \"\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Baumleitt.\",\n      \"house_no\": \"1082\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Wittib Maring gehörend, bewohnt von\"\n    },\n    {\n      \"line_from\": 13,\n      \"line_to\": 14,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Schill\",\n      \"forename\": \"\",\n      \"title\": \"Frau Wittib\",\n      \"occupation\": \"Wollen u. Baumwollen Handel.\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Baumleitt.\",\n      \"house_no\": \"1082\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Frau Wittib Schill, Wollen u. Baumwollen Handel.\"\n    },\n    {\n      \"line_from\": 15,\n      \"line_to\": 15,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Hersperger\",\n      \"forename\": \"Ursula\",\n      \"title\": \"Jgfr.\",\n      \"occupation\": \"Specierladen.\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Baumleitt.\",\n      \"house_no\": \"1083\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Jgfr. Ursula Hersperger, Specierladen.\"\n    },\n    {\n      \"line_from\": 16,\n      \"line_to\": 16,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Lichtenhahn\",\n      \"forename\": \"Friedr.\",\n      \"title\": \"\",\n      \"occupation\": \"Drechsler.\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Baumleitt.\",\n      \"house_no\": \"1083\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Friedr. Lichtenhahn, Drechsler.\"\n    },\n    {\n      \"line_from\": 17,\n      \"line_to\": 17,\n      \"kind\": \"institution\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"\",\n      \"forename\": \"\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Baumleitt.\",\n      \"house_no\": \"1084\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Der grosse Burger-Spital.\"\n    },\n    {\n      \"line_from\": 18,\n      \"line_to\": 18,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Raillard\",\n      \"forename\": \"Ludwig\",\n      \"title\": \"\",\n      \"occupation\": \"Spitalmeister.\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Baumleitt.\",\n      \"house_no\": \"1084\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Ludwig Raillard, Spitalmeister.\"\n    },\n    {\n      \"line_from\": 19,\n      \"line_to\": 20,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Streckisen\",\n      \"forename\": \"Friedrich\",\n      \"title\": \"\",\n      \"occupation\": \"J. U. L. und Notarius.\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Baumleitt.\",\n      \"house_no\": \"1085\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Friedrich Streckisen, J. U. L. und Notarius.\"\n    },\n    {\n      \"line_from\": 21,\n      \"line_to\": 21,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Schneider\",\n      \"forename\": \"J. J.\",\n      \"title\": \"\",\n      \"occupation\": \"Uhrenmacher.\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Baumleitt.\",\n      \"house_no\": \"1086\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"J. J. Schneider, Uhrenmacher.\"\n    },\n    {\n      \"line_from\": 22,\n      \"line_to\": 22,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Schmid\",\n      \"forename\": \"J. J.\",\n      \"title\": \"\",\n      \"occupation\": \"Kübler.\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Baumleitt.\",\n      \"house_no\": \"1087\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"J. J. Schmid, Kübler.\"\n    },\n    {\n      \"line_from\": 23,\n      \"line_to\": 23,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Müller\",\n      \"forename\": \"Martin\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"Streitgass.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1088\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Martin Müller.\"\n    },\n    {\n      \"line_from\": 24,\n      \"line_to\": 24,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Giesen\",\n      \"forename\": \"\",\n      \"title\": \"\",\n      \"occupation\": \"Buchbinder.\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1088\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Giesen, Buchbinder.\"\n    },\n    {\n      \"line_from\": 25,\n      \"line_to\": 25,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Fäsch\",\n      \"forename\": \"Christof\",\n      \"title\": \"Wittib von\",\n      \"occupation\": \"\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1089\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Wittib von Christof Fäsch.\"\n    },\n    {\n      \"line_from\": 26,\n      \"line_to\": 26,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Fäsch\",\n      \"forename\": \"Joh.\",\n      \"title\": \"Sohn\",\n      \"occupation\": \"Kupferschmid.\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1089\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Joh. Fäsch, Sohn, Kupferschmid.\"\n    },\n    {\n      \"line_from\": 27,\n      \"line_to\": 27,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Ehrensperger\",\n      \"forename\": \"Heinr.\",\n      \"title\": \"\",\n      \"occupation\": \"Handelsmann.\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1090\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Heinr. Ehrensperger, Handelsmann.\"\n    },\n    {\n      \"line_from\": 28,\n      \"line_to\": 28,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Ehrensperger\",\n      \"forename\": \"Conrad\",\n      \"title\": \"\",\n      \"occupation\": \"idem.\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1090\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Conrad Ehrensperger, idem.\"\n    },\n    {\n      \"line_from\": 29,\n      \"line_to\": 29,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Stähelin\",\n      \"forename\": \"Peter\",\n      \"title\": \"\",\n      \"occupation\": \"idem.\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1091\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Peter Stähelin, idem.\"\n    },\n    {\n      \"line_from\": 30,\n      \"line_to\": 30,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Stähelin\",\n      \"forename\": \"Christof\",\n      \"title\": \"\",\n      \"occupation\": \"idem.\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1092\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Christof Stähelin, idem.\"\n    },\n    {\n      \"line_from\": 31,\n      \"line_to\": 31,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Genger\",\n      \"forename\": \"Christof\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1093\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Christof Genger.\"\n    },\n    {\n      \"line_from\": 32,\n      \"line_to\": 33,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Meyer\",\n      \"forename\": \"Conrad\",\n      \"title\": \"Wittib von Hs.\",\n      \"occupation\": \"Leinentuchhandlung.\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1094\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Wittib von Hs. Conrad Meyer, Leinentuchhandlung.\"\n    },\n    {\n      \"line_from\": 34,\n      \"line_to\": 34,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Meyer-Merian\",\n      \"forename\": \"Joh.\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1095\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Joh. Meyer-Merian.\"\n    },\n    {\n      \"line_from\": 35,\n      \"line_to\": 35,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Schmid\",\n      \"forename\": \"\",\n      \"title\": \"Wittib\",\n      \"occupation\": \"\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1095\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Wittib Schmid.\"\n    },\n    {\n      \"line_from\": 37,\n      \"line_to\": 37,\n      \"kind\": \"institution\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"\",\n      \"forename\": \"\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1097\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Zwen Magazine dem Spital gehörend.\"\n    },\n    {\n      \"line_from\": 38,\n      \"line_to\": 38,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Frey\",\n      \"forename\": \"Martin\",\n      \"title\": \"\",\n      \"occupation\": \"Informator.\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1098\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Martin Frey, Informator.\"\n    },\n    {\n      \"line_from\": 39,\n      \"line_to\": 39,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Frey\",\n      \"forename\": \"Emanuel\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1098\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Emanuel Frey.\"\n    },\n    {\n      \"line_from\": 40,\n      \"line_to\": 40,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Frey\",\n      \"forename\": \"Jakob\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1098\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Jakob Frey.\"\n    },\n    {\n      \"line_from\": 41,\n      \"line_to\": 41,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Mager\",\n      \"forename\": \"Joseph\",\n      \"title\": \"\",\n      \"occupation\": \"Seiler.\",\n      \"address\": \"\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1099\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Joseph Mager, Seiler.\"\n    }\n  ],\n  \"first_entry_continues\": false,\n  \"last_entry_continues\": false,\n  \"complete\": true\n}",
+ "seconds": 116.9,
+ "response_text": "{\n  \"printed_page\": \"94\",\n  \"running_head\": \"Aeschen Quartier.\",\n  \"lines\": [\n    \"Aeschen Quartier.\",\n    \"No. | Namen der Hauseigenthümer | Strassen.\",\n    \"oder Bewohner.\",\n    \"1076 Wittib von Em. Brandmüller, Apothek. | Tiefe.\",\n    \"1077 Wittib von Christ. Heiz. | Spittalgäßl.\",\n    \"1078 Lukas Mangold, Buchbinder. | Baumleitt.\",\n    \"1079\",\n    \"1080 Gfr. Margreth Banler.\",\n    \"— Lukas Thurweisen, Buchhalter bey Löbl.\",\n    \"Zins- u. Zehnten-Commission.\",\n    \"1081 Caspar Schüly, Kornhauschrebr.\",\n    \"1082 Wittib Maring gehörend, bewohnt von\",\n    \"— Frau Wittib Schill, Wollen u. Baum-\",\n    \"wollen Handel.\",\n    \"1083 Gfr. Ursula Hersperger, Specierladen.\",\n    \"— Friedr. Lichtenhahn, Drechsler.\",\n    \"1084 Der grosse Burger-Spital.\",\n    \"— Ludwig Raillard, Spitalmeister.\",\n    \"1085 Friedrich Streckisen, J. U. L. und\",\n    \"Notarius.\",\n    \"1086 J. J. Schneider, Uhrenmacher.\",\n    \"1087 J. J. Schmid, Kübler.\",\n    \"1088 Martin Müller. | Streitgass.\",\n    \"— Giesen, Buchbinder.\",\n    \"1089 Wittib von Christof Fäsch.\",\n    \"— Joh. Fäsch, Sohn, Kupferschmid.\",\n    \"1090 Heinr. Ehrensperger, Handelsmann.\",\n    \"— Conrad Ehrensperger, idem.\",\n    \"1091 Peter Stähelin, idem.\",\n    \"1092 Christof Stähelin, idem.\",\n    \"1093 Christof Genger.\",\n    \"1094 Wittib von Hs. Conrad Meyer, Leinen-\",\n    \"tuchhandlung.\",\n    \"1095 Joh. Meyer-Merian.\",\n    \"— Wittib Schmid.\",\n    \"1096\",\n    \"1097 Zwen Magazine dem Spital gehörend.\",\n    \"1098 Martin Frey, Informator.\",\n    \"— Emanuel Frey.\",\n    \"— Jakob Frey.\",\n    \"1099 Joseph Mager, Seiler.\"\n  ],\n  \"entries\": [\n    {\n      \"line_from\": 4,\n      \"line_to\": 4,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Brandmüller\",\n      \"forename\": \"Em.\",\n      \"title\": \"Wittib von\",\n      \"occupation\": \"Apothek.\",\n      \"address\": \"Tiefe.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Tiefe.\",\n      \"house_no\": \"1076\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Wittib von Em. Brandmüller, Apothek.\"\n    },\n    {\n      \"line_from\": 5,\n      \"line_to\": 5,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Heiz\",\n      \"forename\": \"Christ.\",\n      \"title\": \"Wittib von\",\n      \"occupation\": \"\",\n      \"address\": \"Spittalgäßl.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Spittalgäßl.\",\n      \"house_no\": \"1077\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Wittib von Christ. Heiz.\"\n    },\n    {\n      \"line_from\": 6,\n      \"line_to\": 6,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Mangold\",\n      \"forename\": \"Lukas\",\n      \"title\": \"\",\n      \"occupation\": \"Buchbinder\",\n      \"address\": \"Baumleitt.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Baumleitt.\",\n      \"house_no\": \"1078\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Lukas Mangold, Buchbinder.\"\n    },\n    {\n      \"line_from\": 9,\n      \"line_to\": 9,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Banler\",\n      \"forename\": \"Margreth\",\n      \"title\": \"Gfr.\",\n      \"occupation\": \"\",\n      \"address\": \"Baumleitt.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Baumleitt.\",\n      \"house_no\": \"1080\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Gfr. Margreth Banler.\"\n    },\n    {\n      \"line_from\": 10,\n      \"line_to\": 11,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Thurweisen\",\n      \"forename\": \"Lukas\",\n      \"title\": \"\",\n      \"occupation\": \"Buchhalter bey Löbl. Zins- u. Zehnten-Commission.\",\n      \"address\": \"Baumleitt.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Baumleitt.\",\n      \"house_no\": \"1080\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Lukas Thurweisen, Buchhalter bey Löbl. Zins- u. Zehnten-Commission.\"\n    },\n    {\n      \"line_from\": 12,\n      \"line_to\": 12,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Schüly\",\n      \"forename\": \"Caspar\",\n      \"title\": \"\",\n      \"occupation\": \"Kornhauschrebr.\",\n      \"address\": \"Baumleitt.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Baumleitt.\",\n      \"house_no\": \"1081\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Caspar Schüly, Kornhauschrebr.\"\n    },\n    {\n      \"line_from\": 13,\n      \"line_to\": 13,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Maring\",\n      \"forename\": \"\",\n      \"title\": \"Wittib\",\n      \"occupation\": \"\",\n      \"address\": \"Baumleitt.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Baumleitt.\",\n      \"house_no\": \"1082\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Wittib Maring gehörend, bewohnt von\"\n    },\n    {\n      \"line_from\": 14,\n      \"line_to\": 15,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Schill\",\n      \"forename\": \"\",\n      \"title\": \"Frau Wittib\",\n      \"occupation\": \"Wollen u. Baumwollen Handel.\",\n      \"address\": \"Baumleitt.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Baumleitt.\",\n      \"house_no\": \"1082\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Frau Wittib Schill, Wollen u. Baumwollen Handel.\"\n    },\n    {\n      \"line_from\": 16,\n      \"line_to\": 16,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Hersperger\",\n      \"forename\": \"Ursula\",\n      \"title\": \"Gfr.\",\n      \"occupation\": \"Specierladen.\",\n      \"address\": \"Baumleitt.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Baumleitt.\",\n      \"house_no\": \"1083\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Gfr. Ursula Hersperger, Specierladen.\"\n    },\n    {\n      \"line_from\": 17,\n      \"line_to\": 17,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Lichtenhahn\",\n      \"forename\": \"Friedr.\",\n      \"title\": \"\",\n      \"occupation\": \"Drechsler\",\n      \"address\": \"Baumleitt.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Baumleitt.\",\n      \"house_no\": \"1083\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Friedr. Lichtenhahn, Drechsler.\"\n    },\n    {\n      \"line_from\": 18,\n      \"line_to\": 18,\n      \"kind\": \"institution\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"\",\n      \"forename\": \"\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"Baumleitt.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Baumleitt.\",\n      \"house_no\": \"1084\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Der grosse Burger-Spital.\"\n    },\n    {\n      \"line_from\": 19,\n      \"line_to\": 19,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Raillard\",\n      \"forename\": \"Ludwig\",\n      \"title\": \"\",\n      \"occupation\": \"Spitalmeister\",\n      \"address\": \"Baumleitt.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Baumleitt.\",\n      \"house_no\": \"1084\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Ludwig Raillard, Spitalmeister.\"\n    },\n    {\n      \"line_from\": 20,\n      \"line_to\": 21,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Streckisen\",\n      \"forename\": \"Friedrich\",\n      \"title\": \"\",\n      \"occupation\": \"J. U. L. und Notarius.\",\n      \"address\": \"Baumleitt.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Baumleitt.\",\n      \"house_no\": \"1085\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Friedrich Streckisen, J. U. L. und Notarius.\"\n    },\n    {\n      \"line_from\": 22,\n      \"line_to\": 22,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Schneider\",\n      \"forename\": \"J. J.\",\n      \"title\": \"\",\n      \"occupation\": \"Uhrenmacher\",\n      \"address\": \"Baumleitt.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Baumleitt.\",\n      \"house_no\": \"1086\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"J. J. Schneider, Uhrenmacher.\"\n    },\n    {\n      \"line_from\": 23,\n      \"line_to\": 23,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Schmid\",\n      \"forename\": \"J. J.\",\n      \"title\": \"\",\n      \"occupation\": \"Kübler\",\n      \"address\": \"Baumleitt.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Baumleitt.\",\n      \"house_no\": \"1087\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"J. J. Schmid, Kübler.\"\n    },\n    {\n      \"line_from\": 24,\n      \"line_to\": 24,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Müller\",\n      \"forename\": \"Martin\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"Streitgass.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1088\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Martin Müller.\"\n    },\n    {\n      \"line_from\": 25,\n      \"line_to\": 25,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Giesen\",\n      \"forename\": \"\",\n      \"title\": \"\",\n      \"occupation\": \"Buchbinder\",\n      \"address\": \"Streitgass.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1088\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Giesen, Buchbinder.\"\n    },\n    {\n      \"line_from\": 26,\n      \"line_to\": 26,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Fäsch\",\n      \"forename\": \"Christof\",\n      \"title\": \"Wittib von\",\n      \"occupation\": \"\",\n      \"address\": \"Streitgass.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1089\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Wittib von Christof Fäsch.\"\n    },\n    {\n      \"line_from\": 27,\n      \"line_to\": 27,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Fäsch\",\n      \"forename\": \"Joh.\",\n      \"title\": \"Sohn\",\n      \"occupation\": \"Kupferschmid\",\n      \"address\": \"Streitgass.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1089\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Joh. Fäsch, Sohn, Kupferschmid.\"\n    },\n    {\n      \"line_from\": 28,\n      \"line_to\": 28,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Ehrensperger\",\n      \"forename\": \"Heinr.\",\n      \"title\": \"\",\n      \"occupation\": \"Handelsmann\",\n      \"address\": \"Streitgass.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1090\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Heinr. Ehrensperger, Handelsmann.\"\n    },\n    {\n      \"line_from\": 29,\n      \"line_to\": 29,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Ehrensperger\",\n      \"forename\": \"Conrad\",\n      \"title\": \"\",\n      \"occupation\": \"idem\",\n      \"address\": \"Streitgass.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1090\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Conrad Ehrensperger, idem.\"\n    },\n    {\n      \"line_from\": 30,\n      \"line_to\": 30,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Stähelin\",\n      \"forename\": \"Peter\",\n      \"title\": \"\",\n      \"occupation\": \"idem\",\n      \"address\": \"Streitgass.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1091\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Peter Stähelin, idem.\"\n    },\n    {\n      \"line_from\": 31,\n      \"line_to\": 31,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Stähelin\",\n      \"forename\": \"Christof\",\n      \"title\": \"\",\n      \"occupation\": \"idem\",\n      \"address\": \"Streitgass.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1092\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Christof Stähelin, idem.\"\n    },\n    {\n      \"line_from\": 32,\n      \"line_to\": 32,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Genger\",\n      \"forename\": \"Christof\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"Streitgass.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1093\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Christof Genger.\"\n    },\n    {\n      \"line_from\": 33,\n      \"line_to\": 34,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Meyer\",\n      \"forename\": \"Conrad\",\n      \"title\": \"Wittib von Hs.\",\n      \"occupation\": \"Leinentuchhandlung.\",\n      \"address\": \"Streitgass.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1094\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Wittib von Hs. Conrad Meyer, Leinentuchhandlung.\"\n    },\n    {\n      \"line_from\": 35,\n      \"line_to\": 35,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Meyer-Merian\",\n      \"forename\": \"Joh.\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"Streitgass.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1095\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Joh. Meyer-Merian.\"\n    },\n    {\n      \"line_from\": 36,\n      \"line_to\": 36,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Schmid\",\n      \"forename\": \"\",\n      \"title\": \"Wittib\",\n      \"occupation\": \"\",\n      \"address\": \"Streitgass.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1095\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Wittib Schmid.\"\n    },\n    {\n      \"line_from\": 38,\n      \"line_to\": 38,\n      \"kind\": \"institution\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"\",\n      \"forename\": \"\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"Streitgass.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1097\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Zwen Magazine dem Spital gehörend.\"\n    },\n    {\n      \"line_from\": 39,\n      \"line_to\": 39,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Frey\",\n      \"forename\": \"Martin\",\n      \"title\": \"\",\n      \"occupation\": \"Informator\",\n      \"address\": \"Streitgass.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1098\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Martin Frey, Informator.\"\n    },\n    {\n      \"line_from\": 40,\n      \"line_to\": 40,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Frey\",\n      \"forename\": \"Emanuel\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"Streitgass.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1098\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Emanuel Frey.\"\n    },\n    {\n      \"line_from\": 41,\n      \"line_to\": 41,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Frey\",\n      \"forename\": \"Jakob\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"Streitgass.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1098\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Jakob Frey.\"\n    },\n    {\n      \"line_from\": 42,\n      \"line_to\": 42,\n      \"kind\": \"person\",\n      \"heading\": \"\",\n      \"place\": \"Basel\",\n      \"surname\": \"Mager\",\n      \"forename\": \"Joseph\",\n      \"title\": \"\",\n      \"occupation\": \"Seiler\",\n      \"address\": \"Streitgass.\",\n      \"quarter\": \"Aeschen Quartier\",\n      \"street\": \"Streitgass.\",\n      \"house_no\": \"1099\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Joseph Mager, Seiler.\"\n    }\n  ],\n  \"first_entry_continues\": false,\n  \"last_entry_continues\": false,\n  \"complete\": true\n}",
  "lines_numbered": true,
  "parsed": {
   "printed_page": "94",
@@ -47,138 +47,142 @@
    },
    {
     "n": 7,
-    "text": "1079 Jgfr. Margreth Banler."
+    "text": "1079"
    },
    {
     "n": 8,
-    "text": "— Lukas Thurweisen, Buchhalter bey Löbl."
+    "text": "1080 Gfr. Margreth Banler."
    },
    {
     "n": 9,
-    "text": "Zins- u. Zehnten-Commission."
+    "text": "— Lukas Thurweisen, Buchhalter bey Löbl."
    },
    {
     "n": 10,
-    "text": "1081 Caspar Schüly, Kornhauschrebr."
+    "text": "Zins- u. Zehnten-Commission."
    },
    {
     "n": 11,
-    "text": "1082 Wittib Maring gehörend, bewohnt von"
+    "text": "1081 Caspar Schüly, Kornhauschrebr."
    },
    {
     "n": 12,
-    "text": "— Frau Wittib Schill, Wollen u. Baum-"
+    "text": "1082 Wittib Maring gehörend, bewohnt von"
    },
    {
     "n": 13,
-    "text": "wollen Handel."
+    "text": "— Frau Wittib Schill, Wollen u. Baum-"
    },
    {
     "n": 14,
-    "text": "1083 Jgfr. Ursula Hersperger, Specierladen."
+    "text": "wollen Handel."
    },
    {
     "n": 15,
-    "text": "— Friedr. Lichtenhahn, Drechsler."
+    "text": "1083 Gfr. Ursula Hersperger, Specierladen."
    },
    {
     "n": 16,
-    "text": "1084 Der grosse Burger-Spital."
+    "text": "— Friedr. Lichtenhahn, Drechsler."
    },
    {
     "n": 17,
-    "text": "— Ludwig Raillard, Spitalmeister."
+    "text": "1084 Der grosse Burger-Spital."
    },
    {
     "n": 18,
-    "text": "1085 Friedrich Streckisen, J. U. L. und"
+    "text": "— Ludwig Raillard, Spitalmeister."
    },
    {
     "n": 19,
-    "text": "Notarius."
+    "text": "1085 Friedrich Streckisen, J. U. L. und"
    },
    {
     "n": 20,
-    "text": "1086 J. J. Schneider, Uhrenmacher."
+    "text": "Notarius."
    },
    {
     "n": 21,
-    "text": "1087 J. J. Schmid, Kübler."
+    "text": "1086 J. J. Schneider, Uhrenmacher."
    },
    {
     "n": 22,
-    "text": "1088 Martin Müller. | Streitgass."
+    "text": "1087 J. J. Schmid, Kübler."
    },
    {
     "n": 23,
-    "text": "— Giesen, Buchbinder."
+    "text": "1088 Martin Müller. | Streitgass."
    },
    {
     "n": 24,
-    "text": "1089 Wittib von Christof Fäsch."
+    "text": "— Giesen, Buchbinder."
    },
    {
     "n": 25,
-    "text": "— Joh. Fäsch, Sohn, Kupferschmid."
+    "text": "1089 Wittib von Christof Fäsch."
    },
    {
     "n": 26,
-    "text": "1090 Heinr. Ehrensperger, Handelsmann."
+    "text": "— Joh. Fäsch, Sohn, Kupferschmid."
    },
    {
     "n": 27,
-    "text": "— Conrad Ehrensperger, idem."
+    "text": "1090 Heinr. Ehrensperger, Handelsmann."
    },
    {
     "n": 28,
-    "text": "1091 Peter Stähelin, idem."
+    "text": "— Conrad Ehrensperger, idem."
    },
    {
     "n": 29,
-    "text": "1092 Christof Stähelin, idem."
+    "text": "1091 Peter Stähelin, idem."
    },
    {
     "n": 30,
-    "text": "1093 Christof Genger."
+    "text": "1092 Christof Stähelin, idem."
    },
    {
     "n": 31,
-    "text": "1094 Wittib von Hs. Conrad Meyer, Leinen-"
+    "text": "1093 Christof Genger."
    },
    {
     "n": 32,
-    "text": "tuchhandlung."
+    "text": "1094 Wittib von Hs. Conrad Meyer, Leinen-"
    },
    {
     "n": 33,
-    "text": "1095 Joh. Meyer-Merian."
+    "text": "tuchhandlung."
    },
    {
     "n": 34,
-    "text": "— Wittib Schmid."
+    "text": "1095 Joh. Meyer-Merian."
    },
    {
     "n": 35,
-    "text": "1096"
+    "text": "— Wittib Schmid."
    },
    {
     "n": 36,
-    "text": "1097 Zwen Magazine dem Spital gehörend."
+    "text": "1096"
    },
    {
     "n": 37,
-    "text": "1098 Martin Frey, Informator."
+    "text": "1097 Zwen Magazine dem Spital gehörend."
    },
    {
     "n": 38,
-    "text": "— Emanuel Frey."
+    "text": "1098 Martin Frey, Informator."
    },
    {
     "n": 39,
-    "text": "— Jakob Frey."
+    "text": "— Emanuel Frey."
    },
    {
     "n": 40,
+    "text": "— Jakob Frey."
+   },
+   {
+    "n": 41,
     "text": "1099 Joseph Mager, Seiler."
    }
   ],
@@ -247,29 +251,29 @@
     "text": "Lukas Mangold, Buchbinder."
    },
    {
-    "line_from": 7,
-    "line_to": 7,
+    "line_from": 9,
+    "line_to": 9,
     "kind": "person",
     "heading": "",
     "place": "Basel",
     "surname": "Banler",
     "forename": "Margreth",
-    "title": "Jgfr.",
+    "title": "Gfr.",
     "occupation": "",
-    "address": "",
+    "address": "Baumleitt.",
     "quarter": "Aeschen Quartier",
     "street": "Baumleitt.",
-    "house_no": "1079",
+    "house_no": "1080",
     "house_name": "",
     "origin": "",
     "birth_year": "",
     "household": "",
-    "note": "Strasse aus Vorzeile",
-    "text": "Jgfr. Margreth Banler."
+    "note": "",
+    "text": "Gfr. Margreth Banler."
    },
    {
-    "line_from": 8,
-    "line_to": 10,
+    "line_from": 10,
+    "line_to": 11,
     "kind": "person",
     "heading": "",
     "place": "Basel",
@@ -277,10 +281,10 @@
     "forename": "Lukas",
     "title": "",
     "occupation": "Buchhalter bey Löbl. Zins- u. Zehnten-Commission.",
-    "address": "",
+    "address": "Baumleitt.",
     "quarter": "Aeschen Quartier",
     "street": "Baumleitt.",
-    "house_no": "1079",
+    "house_no": "1080",
     "house_name": "",
     "origin": "",
     "birth_year": "",
@@ -289,8 +293,8 @@
     "text": "Lukas Thurweisen, Buchhalter bey Löbl. Zins- u. Zehnten-Commission."
    },
    {
-    "line_from": 11,
-    "line_to": 11,
+    "line_from": 12,
+    "line_to": 12,
     "kind": "person",
     "heading": "",
     "place": "Basel",
@@ -298,7 +302,7 @@
     "forename": "Caspar",
     "title": "",
     "occupation": "Kornhauschrebr.",
-    "address": "",
+    "address": "Baumleitt.",
     "quarter": "Aeschen Quartier",
     "street": "Baumleitt.",
     "house_no": "1081",
@@ -310,8 +314,8 @@
     "text": "Caspar Schüly, Kornhauschrebr."
    },
    {
-    "line_from": 12,
-    "line_to": 12,
+    "line_from": 13,
+    "line_to": 13,
     "kind": "person",
     "heading": "",
     "place": "Basel",
@@ -319,7 +323,7 @@
     "forename": "",
     "title": "Wittib",
     "occupation": "",
-    "address": "",
+    "address": "Baumleitt.",
     "quarter": "Aeschen Quartier",
     "street": "Baumleitt.",
     "house_no": "1082",
@@ -331,8 +335,8 @@
     "text": "Wittib Maring gehörend, bewohnt von"
    },
    {
-    "line_from": 13,
-    "line_to": 14,
+    "line_from": 14,
+    "line_to": 15,
     "kind": "person",
     "heading": "",
     "place": "Basel",
@@ -340,7 +344,7 @@
     "forename": "",
     "title": "Frau Wittib",
     "occupation": "Wollen u. Baumwollen Handel.",
-    "address": "",
+    "address": "Baumleitt.",
     "quarter": "Aeschen Quartier",
     "street": "Baumleitt.",
     "house_no": "1082",
@@ -352,16 +356,16 @@
     "text": "Frau Wittib Schill, Wollen u. Baumwollen Handel."
    },
    {
-    "line_from": 15,
-    "line_to": 15,
+    "line_from": 16,
+    "line_to": 16,
     "kind": "person",
     "heading": "",
     "place": "Basel",
     "surname": "Hersperger",
     "forename": "Ursula",
-    "title": "Jgfr.",
+    "title": "Gfr.",
     "occupation": "Specierladen.",
-    "address": "",
+    "address": "Baumleitt.",
     "quarter": "Aeschen Quartier",
     "street": "Baumleitt.",
     "house_no": "1083",
@@ -370,19 +374,19 @@
     "birth_year": "",
     "household": "",
     "note": "Strasse aus Vorzeile",
-    "text": "Jgfr. Ursula Hersperger, Specierladen."
+    "text": "Gfr. Ursula Hersperger, Specierladen."
    },
    {
-    "line_from": 16,
-    "line_to": 16,
+    "line_from": 17,
+    "line_to": 17,
     "kind": "person",
     "heading": "",
     "place": "Basel",
     "surname": "Lichtenhahn",
     "forename": "Friedr.",
     "title": "",
-    "occupation": "Drechsler.",
-    "address": "",
+    "occupation": "Drechsler",
+    "address": "Baumleitt.",
     "quarter": "Aeschen Quartier",
     "street": "Baumleitt.",
     "house_no": "1083",
@@ -394,8 +398,8 @@
     "text": "Friedr. Lichtenhahn, Drechsler."
    },
    {
-    "line_from": 17,
-    "line_to": 17,
+    "line_from": 18,
+    "line_to": 18,
     "kind": "institution",
     "heading": "",
     "place": "Basel",
@@ -403,7 +407,7 @@
     "forename": "",
     "title": "",
     "occupation": "",
-    "address": "",
+    "address": "Baumleitt.",
     "quarter": "Aeschen Quartier",
     "street": "Baumleitt.",
     "house_no": "1084",
@@ -415,16 +419,16 @@
     "text": "Der grosse Burger-Spital."
    },
    {
-    "line_from": 18,
-    "line_to": 18,
+    "line_from": 19,
+    "line_to": 19,
     "kind": "person",
     "heading": "",
     "place": "Basel",
     "surname": "Raillard",
     "forename": "Ludwig",
     "title": "",
-    "occupation": "Spitalmeister.",
-    "address": "",
+    "occupation": "Spitalmeister",
+    "address": "Baumleitt.",
     "quarter": "Aeschen Quartier",
     "street": "Baumleitt.",
     "house_no": "1084",
@@ -436,8 +440,8 @@
     "text": "Ludwig Raillard, Spitalmeister."
    },
    {
-    "line_from": 19,
-    "line_to": 20,
+    "line_from": 20,
+    "line_to": 21,
     "kind": "person",
     "heading": "",
     "place": "Basel",
@@ -445,7 +449,7 @@
     "forename": "Friedrich",
     "title": "",
     "occupation": "J. U. L. und Notarius.",
-    "address": "",
+    "address": "Baumleitt.",
     "quarter": "Aeschen Quartier",
     "street": "Baumleitt.",
     "house_no": "1085",
@@ -457,16 +461,16 @@
     "text": "Friedrich Streckisen, J. U. L. und Notarius."
    },
    {
-    "line_from": 21,
-    "line_to": 21,
+    "line_from": 22,
+    "line_to": 22,
     "kind": "person",
     "heading": "",
     "place": "Basel",
     "surname": "Schneider",
     "forename": "J. J.",
     "title": "",
-    "occupation": "Uhrenmacher.",
-    "address": "",
+    "occupation": "Uhrenmacher",
+    "address": "Baumleitt.",
     "quarter": "Aeschen Quartier",
     "street": "Baumleitt.",
     "house_no": "1086",
@@ -478,16 +482,16 @@
     "text": "J. J. Schneider, Uhrenmacher."
    },
    {
-    "line_from": 22,
-    "line_to": 22,
+    "line_from": 23,
+    "line_to": 23,
     "kind": "person",
     "heading": "",
     "place": "Basel",
     "surname": "Schmid",
     "forename": "J. J.",
     "title": "",
-    "occupation": "Kübler.",
-    "address": "",
+    "occupation": "Kübler",
+    "address": "Baumleitt.",
     "quarter": "Aeschen Quartier",
     "street": "Baumleitt.",
     "house_no": "1087",
@@ -499,8 +503,8 @@
     "text": "J. J. Schmid, Kübler."
    },
    {
-    "line_from": 23,
-    "line_to": 23,
+    "line_from": 24,
+    "line_to": 24,
     "kind": "person",
     "heading": "",
     "place": "Basel",
@@ -520,16 +524,16 @@
     "text": "Martin Müller."
    },
    {
-    "line_from": 24,
-    "line_to": 24,
+    "line_from": 25,
+    "line_to": 25,
     "kind": "person",
     "heading": "",
     "place": "Basel",
     "surname": "Giesen",
     "forename": "",
     "title": "",
-    "occupation": "Buchbinder.",
-    "address": "",
+    "occupation": "Buchbinder",
+    "address": "Streitgass.",
     "quarter": "Aeschen Quartier",
     "street": "Streitgass.",
     "house_no": "1088",
@@ -541,8 +545,8 @@
     "text": "Giesen, Buchbinder."
    },
    {
-    "line_from": 25,
-    "line_to": 25,
+    "line_from": 26,
+    "line_to": 26,
     "kind": "person",
     "heading": "",
     "place": "Basel",
@@ -550,7 +554,7 @@
     "forename": "Christof",
     "title": "Wittib von",
     "occupation": "",
-    "address": "",
+    "address": "Streitgass.",
     "quarter": "Aeschen Quartier",
     "street": "Streitgass.",
     "house_no": "1089",
@@ -562,16 +566,16 @@
     "text": "Wittib von Christof Fäsch."
    },
    {
-    "line_from": 26,
-    "line_to": 26,
+    "line_from": 27,
+    "line_to": 27,
     "kind": "person",
     "heading": "",
     "place": "Basel",
     "surname": "Fäsch",
     "forename": "Joh.",
     "title": "Sohn",
-    "occupation": "Kupferschmid.",
-    "address": "",
+    "occupation": "Kupferschmid",
+    "address": "Streitgass.",
     "quarter": "Aeschen Quartier",
     "street": "Streitgass.",
     "house_no": "1089",
@@ -583,16 +587,16 @@
     "text": "Joh. Fäsch, Sohn, Kupferschmid."
    },
    {
-    "line_from": 27,
-    "line_to": 27,
+    "line_from": 28,
+    "line_to": 28,
     "kind": "person",
     "heading": "",
     "place": "Basel",
     "surname": "Ehrensperger",
     "forename": "Heinr.",
     "title": "",
-    "occupation": "Handelsmann.",
-    "address": "",
+    "occupation": "Handelsmann",
+    "address": "Streitgass.",
     "quarter": "Aeschen Quartier",
     "street": "Streitgass.",
     "house_no": "1090",
@@ -604,16 +608,16 @@
     "text": "Heinr. Ehrensperger, Handelsmann."
    },
    {
-    "line_from": 28,
-    "line_to": 28,
+    "line_from": 29,
+    "line_to": 29,
     "kind": "person",
     "heading": "",
     "place": "Basel",
     "surname": "Ehrensperger",
     "forename": "Conrad",
     "title": "",
-    "occupation": "idem.",
-    "address": "",
+    "occupation": "idem",
+    "address": "Streitgass.",
     "quarter": "Aeschen Quartier",
     "street": "Streitgass.",
     "house_no": "1090",
@@ -625,16 +629,16 @@
     "text": "Conrad Ehrensperger, idem."
    },
    {
-    "line_from": 29,
-    "line_to": 29,
+    "line_from": 30,
+    "line_to": 30,
     "kind": "person",
     "heading": "",
     "place": "Basel",
     "surname": "Stähelin",
     "forename": "Peter",
     "title": "",
-    "occupation": "idem.",
-    "address": "",
+    "occupation": "idem",
+    "address": "Streitgass.",
     "quarter": "Aeschen Quartier",
     "street": "Streitgass.",
     "house_no": "1091",
@@ -646,16 +650,16 @@
     "text": "Peter Stähelin, idem."
    },
    {
-    "line_from": 30,
-    "line_to": 30,
+    "line_from": 31,
+    "line_to": 31,
     "kind": "person",
     "heading": "",
     "place": "Basel",
     "surname": "Stähelin",
     "forename": "Christof",
     "title": "",
-    "occupation": "idem.",
-    "address": "",
+    "occupation": "idem",
+    "address": "Streitgass.",
     "quarter": "Aeschen Quartier",
     "street": "Streitgass.",
     "house_no": "1092",
@@ -667,8 +671,8 @@
     "text": "Christof Stähelin, idem."
    },
    {
-    "line_from": 31,
-    "line_to": 31,
+    "line_from": 32,
+    "line_to": 32,
     "kind": "person",
     "heading": "",
     "place": "Basel",
@@ -676,7 +680,7 @@
     "forename": "Christof",
     "title": "",
     "occupation": "",
-    "address": "",
+    "address": "Streitgass.",
     "quarter": "Aeschen Quartier",
     "street": "Streitgass.",
     "house_no": "1093",
@@ -688,8 +692,8 @@
     "text": "Christof Genger."
    },
    {
-    "line_from": 32,
-    "line_to": 33,
+    "line_from": 33,
+    "line_to": 34,
     "kind": "person",
     "heading": "",
     "place": "Basel",
@@ -697,7 +701,7 @@
     "forename": "Conrad",
     "title": "Wittib von Hs.",
     "occupation": "Leinentuchhandlung.",
-    "address": "",
+    "address": "Streitgass.",
     "quarter": "Aeschen Quartier",
     "street": "Streitgass.",
     "house_no": "1094",
@@ -709,8 +713,8 @@
     "text": "Wittib von Hs. Conrad Meyer, Leinentuchhandlung."
    },
    {
-    "line_from": 34,
-    "line_to": 34,
+    "line_from": 35,
+    "line_to": 35,
     "kind": "person",
     "heading": "",
     "place": "Basel",
@@ -718,7 +722,7 @@
     "forename": "Joh.",
     "title": "",
     "occupation": "",
-    "address": "",
+    "address": "Streitgass.",
     "quarter": "Aeschen Quartier",
     "street": "Streitgass.",
     "house_no": "1095",
@@ -730,8 +734,8 @@
     "text": "Joh. Meyer-Merian."
    },
    {
-    "line_from": 35,
-    "line_to": 35,
+    "line_from": 36,
+    "line_to": 36,
     "kind": "person",
     "heading": "",
     "place": "Basel",
@@ -739,7 +743,7 @@
     "forename": "",
     "title": "Wittib",
     "occupation": "",
-    "address": "",
+    "address": "Streitgass.",
     "quarter": "Aeschen Quartier",
     "street": "Streitgass.",
     "house_no": "1095",
@@ -751,8 +755,8 @@
     "text": "Wittib Schmid."
    },
    {
-    "line_from": 37,
-    "line_to": 37,
+    "line_from": 38,
+    "line_to": 38,
     "kind": "institution",
     "heading": "",
     "place": "Basel",
@@ -760,7 +764,7 @@
     "forename": "",
     "title": "",
     "occupation": "",
-    "address": "",
+    "address": "Streitgass.",
     "quarter": "Aeschen Quartier",
     "street": "Streitgass.",
     "house_no": "1097",
@@ -772,16 +776,16 @@
     "text": "Zwen Magazine dem Spital gehörend."
    },
    {
-    "line_from": 38,
-    "line_to": 38,
+    "line_from": 39,
+    "line_to": 39,
     "kind": "person",
     "heading": "",
     "place": "Basel",
     "surname": "Frey",
     "forename": "Martin",
     "title": "",
-    "occupation": "Informator.",
-    "address": "",
+    "occupation": "Informator",
+    "address": "Streitgass.",
     "quarter": "Aeschen Quartier",
     "street": "Streitgass.",
     "house_no": "1098",
@@ -793,8 +797,8 @@
     "text": "Martin Frey, Informator."
    },
    {
-    "line_from": 39,
-    "line_to": 39,
+    "line_from": 40,
+    "line_to": 40,
     "kind": "person",
     "heading": "",
     "place": "Basel",
@@ -802,7 +806,7 @@
     "forename": "Emanuel",
     "title": "",
     "occupation": "",
-    "address": "",
+    "address": "Streitgass.",
     "quarter": "Aeschen Quartier",
     "street": "Streitgass.",
     "house_no": "1098",
@@ -814,8 +818,8 @@
     "text": "Emanuel Frey."
    },
    {
-    "line_from": 40,
-    "line_to": 40,
+    "line_from": 41,
+    "line_to": 41,
     "kind": "person",
     "heading": "",
     "place": "Basel",
@@ -823,7 +827,7 @@
     "forename": "Jakob",
     "title": "",
     "occupation": "",
-    "address": "",
+    "address": "Streitgass.",
     "quarter": "Aeschen Quartier",
     "street": "Streitgass.",
     "house_no": "1098",
@@ -835,16 +839,16 @@
     "text": "Jakob Frey."
    },
    {
-    "line_from": 41,
-    "line_to": 41,
+    "line_from": 42,
+    "line_to": 42,
     "kind": "person",
     "heading": "",
     "place": "Basel",
     "surname": "Mager",
     "forename": "Joseph",
     "title": "",
-    "occupation": "Seiler.",
-    "address": "",
+    "occupation": "Seiler",
+    "address": "Streitgass.",
     "quarter": "Aeschen Quartier",
     "street": "Streitgass.",
     "house_no": "1099",
@@ -861,9 +865,9 @@
   "complete": true
  },
  "problems": [
-  "Eintrag 31: line_from=41 nicht in lines"
+  "Eintrag 31: line_from=42 nicht in lines"
  ],
  "ok": false,
- "finished": "2026-11-22T08:41:03+01:00",
+ "finished": "2026-11-29T05:43:37+01:00",
  "last_error": null
 }
