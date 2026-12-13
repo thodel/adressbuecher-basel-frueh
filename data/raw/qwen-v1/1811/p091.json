@@ -5,17 +5,17 @@
  "volume": "1811",
  "page": 91,
  "section": "nummernbuch",
- "started": "2026-12-06T05:27:25+01:00",
+ "started": "2026-12-13T05:36:37+01:00",
  "thinking": "low",
  "temperature": 0.0,
  "finish_reason": "STOP",
  "usage": {
   "prompt": 3779,
-  "output": 6597,
+  "output": 6606,
   "thoughts": null
  },
- "seconds": 117.5,
- "response_text": "{\n  \"printed_page\": null,\n  \"running_head\": \"Neſchen Quartier.\",\n  \"lines\": [\n    \"Neſchen Quartier.\",\n    \"No. | Namen der Hauſeigenthümer | Strassen.\",\n    \"oder Bewohner.\",\n    \"1047 Sam. Merian-Ruder, Handelsmann. | St. Alban\",\n    \"1048 | Graben,\",\n    \"1049\",\n    \"1050 Joh. Rud. Forkardt-Weiß, Bandfabrik.\",\n    \"1051\",\n    \"1052\",\n    \"1053 Achilles Biſchof, Handelsmann.\",\n    \"1054 Dietrich Forkardt, idem.\",\n    \"1055 Jgfr. Forkardt.\",\n    \"1056 Samuel Thurweisen, Schneider und | Tiefe:\",\n    \"Kremper.\",\n    \"1057 Emanuel Peter Herzog, Goldarbeiter.\",\n    \"1058 Jakob Keller, Strumpfweber.\",\n    \"1059 Lukas Werthemann, Handelsmann. —\",\n    \"1060 Inſormator Wunzinger gehörend,\",\n    \"— Martin Müller.\",\n    \"1061 Jgfr. Helena Wagner.\",\n    \"— David Eberbach, Fabrikarbeiter.\",\n    \"1062 Lukas Werthemann gehörend, bewohnt\",\n    \"von Scholer.\",\n    \"1063 Wolfgang Schütz, Schneider.\",\n    \"— Andreas Schaltenbrand, Secretair.\",\n    \"1064 Leonhard Mieg, Wundarzt.\",\n    \"1065 Heinr. Haag, Buchbinder.\",\n    \"— Heinrich Korn, idem.\",\n    \"1066 Rettenhof. Rathsherr Balth. Etebelins\",\n    \"1067 Wittib\",\n    \"1068 Niklaus Geymüller, Weinhandlung.\",\n    \"— Joh. Jakob Beck.\",\n    \"1069 Jakob Schaffner, Schneider.\",\n    \"1070 Ulrich Hug, Weißbeck.\",\n    \"1071 Rudolf Goller, Schneider.\",\n    \"1072 Wittib von Chriſtof Schölln gehörend,\",\n    \"bewohnt von Wittib Bieler.\",\n    \"1073 Peter Knellwolf\",\n    \"1074 Benedikt Scherb, Nagler.\",\n    \"1075 Mathias Böbli, Schloſſer.\",\n    \"— Jak. Galathe, Zeugſchmied.\"\n  ],\n  \"entries\": [\n    {\n      \"line_from\": 4,\n      \"line_to\": 4,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Merian-Ruder\",\n      \"forename\": \"Sam.\",\n      \"title\": \"\",\n      \"occupation\": \"Handelsmann\",\n      \"address\": \"St. Alban Graben, 1047\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"St. Alban Graben\",\n      \"house_no\": \"1047\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Sam. Merian-Ruder, Handelsmann.\"\n    },\n    {\n      \"line_from\": 7,\n      \"line_to\": 7,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Forkardt-Weiß\",\n      \"forename\": \"Joh. Rud.\",\n      \"title\": \"\",\n      \"occupation\": \"Bandfabrik\",\n      \"address\": \"St. Alban Graben, 1050\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"St. Alban Graben\",\n      \"house_no\": \"1050\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Joh. Rud. Forkardt-Weiß, Bandfabrik.\"\n    },\n    {\n      \"line_from\": 11,\n      \"line_to\": 11,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bischof\",\n      \"forename\": \"Achilles\",\n      \"title\": \"\",\n      \"occupation\": \"Handelsmann\",\n      \"address\": \"St. Alban Graben, 1053\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"St. Alban Graben\",\n      \"house_no\": \"1053\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Achilles Bischof, Handelsmann.\"\n    },\n    {\n      \"line_from\": 12,\n      \"line_to\": 12,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Forkardt\",\n      \"forename\": \"Dietrich\",\n      \"title\": \"\",\n      \"occupation\": \"idem\",\n      \"address\": \"St. Alban Graben, 1054\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"St. Alban Graben\",\n      \"house_no\": \"1054\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Dietrich Forkardt, idem.\"\n    },\n    {\n      \"line_from\": 13,\n      \"line_to\": 13,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Forkardt\",\n      \"forename\": \"\",\n      \"title\": \"Jgfr.\",\n      \"occupation\": \"\",\n      \"address\": \"St. Alban Graben, 1055\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"St. Alban Graben\",\n      \"house_no\": \"1055\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Jgfr. Forkardt.\"\n    },\n    {\n      \"line_from\": 14,\n      \"line_to\": 15,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Thurweisen\",\n      \"forename\": \"Samuel\",\n      \"title\": \"\",\n      \"occupation\": \"Schneider und Kremper\",\n      \"address\": \"Tiefe, 1056\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1056\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Samuel Thurweisen, Schneider und Kremper.\"\n    },\n    {\n      \"line_from\": 16,\n      \"line_to\": 16,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Herzog\",\n      \"forename\": \"Emanuel Peter\",\n      \"title\": \"\",\n      \"occupation\": \"Goldarbeiter\",\n      \"address\": \"Tiefe, 1057\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1057\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Emanuel Peter Herzog, Goldarbeiter.\"\n    },\n    {\n      \"line_from\": 17,\n      \"line_to\": 17,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Keller\",\n      \"forename\": \"Jakob\",\n      \"title\": \"\",\n      \"occupation\": \"Strumpfweber\",\n      \"address\": \"Tiefe, 1058\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1058\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Jakob Keller, Strumpfweber.\"\n    },\n    {\n      \"line_from\": 18,\n      \"line_to\": 18,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Werthemann\",\n      \"forename\": \"Lukas\",\n      \"title\": \"\",\n      \"occupation\": \"Handelsmann\",\n      \"address\": \"Tiefe, 1059\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1059\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Lukas Werthemann, Handelsmann.\"\n    },\n    {\n      \"line_from\": 19,\n      \"line_to\": 20,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Müller\",\n      \"forename\": \"Martin\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"Tiefe, 1060\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1060\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile; Haus gehört Inſormator Wunzinger\",\n      \"text\": \"Inſormator Wunzinger gehörend, Martin Müller.\"\n    },\n    {\n      \"line_from\": 21,\n      \"line_to\": 21,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Wagner\",\n      \"forename\": \"Helena\",\n      \"title\": \"Jgfr.\",\n      \"occupation\": \"\",\n      \"address\": \"Tiefe, 1061\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1061\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Jgfr. Helena Wagner.\"\n    },\n    {\n      \"line_from\": 22,\n      \"line_to\": 22,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Eberbach\",\n      \"forename\": \"David\",\n      \"title\": \"\",\n      \"occupation\": \"Fabrikarbeiter\",\n      \"address\": \"Tiefe, 1061\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1061\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile; Hausnummer aus Vorzeile\",\n      \"text\": \"David Eberbach, Fabrikarbeiter.\"\n    },\n    {\n      \"line_from\": 23,\n      \"line_to\": 24,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Scholer\",\n      \"forename\": \"\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"Tiefe, 1062\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1062\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile; Haus gehört Lukas Werthemann\",\n      \"text\": \"Lukas Werthemann gehörend, bewohnt von Scholer.\"\n    },\n    {\n      \"line_from\": 25,\n      \"line_to\": 25,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Schütz\",\n      \"forename\": \"Wolfgang\",\n      \"title\": \"\",\n      \"occupation\": \"Schneider\",\n      \"address\": \"Tiefe, 1063\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1063\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Wolfgang Schütz, Schneider.\"\n    },\n    {\n      \"line_from\": 26,\n      \"line_to\": 26,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Schaltenbrand\",\n      \"forename\": \"Andreas\",\n      \"title\": \"\",\n      \"occupation\": \"Secretair\",\n      \"address\": \"Tiefe, 1063\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1063\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile; Hausnummer aus Vorzeile\",\n      \"text\": \"Andreas Schaltenbrand, Secretair.\"\n    },\n    {\n      \"line_from\": 27,\n      \"line_to\": 27,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Mieg\",\n      \"forename\": \"Leonhard\",\n      \"title\": \"\",\n      \"occupation\": \"Wundarzt\",\n      \"address\": \"Tiefe, 1064\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1064\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Leonhard Mieg, Wundarzt.\"\n    },\n    {\n      \"line_from\": 28,\n      \"line_to\": 28,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Haag\",\n      \"forename\": \"Heinr.\",\n      \"title\": \"\",\n      \"occupation\": \"Buchbinder\",\n      \"address\": \"Tiefe, 1065\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1065\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Heinr. Haag, Buchbinder.\"\n    },\n    {\n      \"line_from\": 29,\n      \"line_to\": 29,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Korn\",\n      \"forename\": \"Heinrich\",\n      \"title\": \"\",\n      \"occupation\": \"idem\",\n      \"address\": \"Tiefe, 1065\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1065\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile; Hausnummer aus Vorzeile\",\n      \"text\": \"Heinrich Korn, idem.\"\n    },\n    {\n      \"line_from\": 30,\n      \"line_to\": 31,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Etebelins\",\n      \"forename\": \"Balth.\",\n      \"title\": \"Rathsherr\",\n      \"occupation\": \"\",\n      \"address\": \"Tiefe, 1066\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1066\",\n      \"house_name\": \"Rettenhof\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Rettenhof. Rathsherr Balth. Etebelins\"\n    },\n    {\n      \"line_from\": 32,\n      \"line_to\": 32,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"\",\n      \"forename\": \"\",\n      \"title\": \"Wittib\",\n      \"occupation\": \"\",\n      \"address\": \"Tiefe, 1067\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1067\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Wittib\"\n    },\n    {\n      \"line_from\": 33,\n      \"line_to\": 33,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Geymüller\",\n      \"forename\": \"Niklaus\",\n      \"title\": \"\",\n      \"occupation\": \"Weinhandlung\",\n      \"address\": \"Tiefe, 1068\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1068\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Niklaus Geymüller, Weinhandlung.\"\n    },\n    {\n      \"line_from\": 34,\n      \"line_to\": 34,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Beck\",\n      \"forename\": \"Joh. Jakob\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"Tiefe, 1068\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1068\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile; Hausnummer aus Vorzeile\",\n      \"text\": \"Joh. Jakob Beck.\"\n    },\n    {\n      \"line_from\": 35,\n      \"line_to\": 35,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Schaffner\",\n      \"forename\": \"Jakob\",\n      \"title\": \"\",\n      \"occupation\": \"Schneider\",\n      \"address\": \"Tiefe, 1069\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1069\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Jakob Schaffner, Schneider.\"\n    },\n    {\n      \"line_from\": 36,\n      \"line_to\": 36,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Hug\",\n      \"forename\": \"Ulrich\",\n      \"title\": \"\",\n      \"occupation\": \"Weißbeck\",\n      \"address\": \"Tiefe, 1070\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1070\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Ulrich Hug, Weißbeck.\"\n    },\n    {\n      \"line_from\": 37,\n      \"line_to\": 37,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Goller\",\n      \"forename\": \"Rudolf\",\n      \"title\": \"\",\n      \"occupation\": \"Schneider\",\n      \"address\": \"Tiefe, 1071\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1071\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Rudolf Goller, Schneider.\"\n    },\n    {\n      \"line_from\": 38,\n      \"line_to\": 39,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bieler\",\n      \"forename\": \"\",\n      \"title\": \"Wittib\",\n      \"occupation\": \"\",\n      \"address\": \"Tiefe, 1072\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1072\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile; Haus gehört Wittib von Chriſtof Schölln\",\n      \"text\": \"Wittib von Chriſtof Schölln gehörend, bewohnt von Wittib Bieler.\"\n    },\n    {\n      \"line_from\": 40,\n      \"line_to\": 40,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Knellwolf\",\n      \"forename\": \"Peter\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"Tiefe, 1073\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1073\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Peter Knellwolf\"\n    },\n    {\n      \"line_from\": 41,\n      \"line_to\": 41,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Scherb\",\n      \"forename\": \"Benedikt\",\n      \"title\": \"\",\n      \"occupation\": \"Nagler\",\n      \"address\": \"Tiefe, 1074\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1074\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Benedikt Scherb, Nagler.\"\n    },\n    {\n      \"line_from\": 42,\n      \"line_to\": 42,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Böbli\",\n      \"forename\": \"Mathias\",\n      \"title\": \"\",\n      \"occupation\": \"Schlosser\",\n      \"address\": \"Tiefe, 1075\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1075\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Mathias Böbli, Schlosser.\"\n    },\n    {\n      \"line_from\": 43,\n      \"line_to\": 43,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Galathe\",\n      \"forename\": \"Jak.\",\n      \"title\": \"\",\n      \"occupation\": \"Zeugschmied\",\n      \"address\": \"Tiefe, 1075\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1075\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile; Hausnummer aus Vorzeile\",\n      \"text\": \"Jak. Galathe, Zeugschmied.\"\n    }\n  ],\n  \"first_entry_continues\": false,\n  \"last_entry_continues\": false,\n  \"complete\": true\n}",
+ "seconds": 113.4,
+ "response_text": "{\n  \"printed_page\": null,\n  \"running_head\": \"Neſchen Quartier.\",\n  \"lines\": [\n    \"Neſchen Quartier.\",\n    \"No. | Namen der Hauſeigenthümer | Strassen.\",\n    \"oder Bewohner.\",\n    \"1047 Sam. Merian-Ruder, Handelsmann. | St. Alban\",\n    \"1048 | Graben,\",\n    \"1049\",\n    \"1050 Joh. Rud. Forkardt-Weiß, Bandfabrik.\",\n    \"1051\",\n    \"1052\",\n    \"1053 Achilles Biſchof, Handelsmann.\",\n    \"1054 Dietrich Forkardt, idem.\",\n    \"1055 Jgfr. Forkardt.\",\n    \"1056 Samuel Churſenſen, Schneider und | Tiefe:\",\n    \"Kremper.\",\n    \"1057 Emanuel Peter Herzog, Goldarbeiter.\",\n    \"1058 Jakob Keller, Strumpfweber.\",\n    \"1059 Luſas Werthemann, Handelsmann. —\",\n    \"1060 Inſormator Wunzinger gehörend,\",\n    \"— Martin Müller.\",\n    \"1061 Jgfr. Helena Wagner.\",\n    \"— David Eberbach, Fabrikarbeiter.\",\n    \"1062 Luſas Werthemann gehörend, bewohnt\",\n    \"von Scholer.\",\n    \"1063 Wolfgang Schütz, Schneider.\",\n    \"— Andreas Schaltenbrand, Secretair.\",\n    \"1064 Leonhard Mieg, Wundarzt.\",\n    \"1065 Heinr. Haag, Buchbinder.\",\n    \"— Heinrich Korn, idem.\",\n    \"1066 Rettenhof. Rathsherr Balth. Etebelins\",\n    \"1067 Wittib\",\n    \"1068 Nikolaus Geymüller, Weinhandlung.\",\n    \"— Joh. Jakob Beck.\",\n    \"1069 Jakob Schaffner, Schneider.\",\n    \"1070 Ulrich Hug, Weißbeck.\",\n    \"1071 Rudolf Goller, Schneider.\",\n    \"1072 Wittib von Chriſtof Schölln gehörend,\",\n    \"bewohnt von Wittib Bieler.\",\n    \"1073 Peter Anellwolf\",\n    \"1074 Benedikt Scherb, Nagler.\",\n    \"1075 Mathias Böbli, Schloſſer.\",\n    \"— Jak. Galathe, Zeugſchmied.\"\n  ],\n  \"entries\": [\n    {\n      \"line_from\": 4,\n      \"line_to\": 4,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Merian-Ruder\",\n      \"forename\": \"Sam.\",\n      \"title\": \"\",\n      \"occupation\": \"Handelsmann\",\n      \"address\": \"St. Alban Graben 1047\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"St. Alban Graben\",\n      \"house_no\": \"1047\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Sam. Merian-Ruder, Handelsmann.\"\n    },\n    {\n      \"line_from\": 5,\n      \"line_to\": 7,\n      \"kind\": \"sonst\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"\",\n      \"forename\": \"\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"St. Alban Graben 1048-1049\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"St. Alban Graben\",\n      \"house_no\": \"1048-1049\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Leere Zeilen\",\n      \"text\": \"\"\n    },\n    {\n      \"line_from\": 8,\n      \"line_to\": 10,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Forkardt-Weiß\",\n      \"forename\": \"Joh. Rud.\",\n      \"title\": \"\",\n      \"occupation\": \"Bandfabrik\",\n      \"address\": \"St. Alban Graben 1050-1052\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"St. Alban Graben\",\n      \"house_no\": \"1050-1052\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Joh. Rud. Forkardt-Weiß, Bandfabrik.\"\n    },\n    {\n      \"line_from\": 11,\n      \"line_to\": 11,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bischof\",\n      \"forename\": \"Achilles\",\n      \"title\": \"\",\n      \"occupation\": \"Handelsmann\",\n      \"address\": \"St. Alban Graben 1053\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"St. Alban Graben\",\n      \"house_no\": \"1053\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Achilles Bischof, Handelsmann.\"\n    },\n    {\n      \"line_from\": 12,\n      \"line_to\": 12,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Forkardt\",\n      \"forename\": \"Dietrich\",\n      \"title\": \"\",\n      \"occupation\": \"idem\",\n      \"address\": \"St. Alban Graben 1054\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"St. Alban Graben\",\n      \"house_no\": \"1054\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Dietrich Forkardt, idem.\"\n    },\n    {\n      \"line_from\": 13,\n      \"line_to\": 13,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Forkardt\",\n      \"forename\": \"\",\n      \"title\": \"Jgfr.\",\n      \"occupation\": \"\",\n      \"address\": \"St. Alban Graben 1055\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"St. Alban Graben\",\n      \"house_no\": \"1055\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Jgfr. Forkardt.\"\n    },\n    {\n      \"line_from\": 14,\n      \"line_to\": 15,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Chursensen\",\n      \"forename\": \"Samuel\",\n      \"title\": \"\",\n      \"occupation\": \"Schneider und Kremper\",\n      \"address\": \"Tiefe 1056\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1056\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"\",\n      \"text\": \"Samuel Chursensen, Schneider und Kremper.\"\n    },\n    {\n      \"line_from\": 16,\n      \"line_to\": 16,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Herzog\",\n      \"forename\": \"Emanuel Peter\",\n      \"title\": \"\",\n      \"occupation\": \"Goldarbeiter\",\n      \"address\": \"Tiefe 1057\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1057\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Emanuel Peter Herzog, Goldarbeiter.\"\n    },\n    {\n      \"line_from\": 17,\n      \"line_to\": 17,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Keller\",\n      \"forename\": \"Jakob\",\n      \"title\": \"\",\n      \"occupation\": \"Strumpfweber\",\n      \"address\": \"Tiefe 1058\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1058\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Jakob Keller, Strumpfweber.\"\n    },\n    {\n      \"line_from\": 18,\n      \"line_to\": 18,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Werthemann\",\n      \"forename\": \"Lukas\",\n      \"title\": \"\",\n      \"occupation\": \"Handelsmann\",\n      \"address\": \"Tiefe 1059\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1059\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Lukas Werthemann, Handelsmann.\"\n    },\n    {\n      \"line_from\": 19,\n      \"line_to\": 20,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Müller\",\n      \"forename\": \"Martin\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"Tiefe 1060\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1060\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile; Haus gehört Inſormator Wunzinger\",\n      \"text\": \"Inſormator Wunzinger gehörend, Martin Müller.\"\n    },\n    {\n      \"line_from\": 21,\n      \"line_to\": 21,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Wagner\",\n      \"forename\": \"Helena\",\n      \"title\": \"Jgfr.\",\n      \"occupation\": \"\",\n      \"address\": \"Tiefe 1061\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1061\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Jgfr. Helena Wagner.\"\n    },\n    {\n      \"line_from\": 22,\n      \"line_to\": 22,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Eberbach\",\n      \"forename\": \"David\",\n      \"title\": \"\",\n      \"occupation\": \"Fabrikarbeiter\",\n      \"address\": \"Tiefe 1061\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1061\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile; gleiche Hausnummer wie Vorzeile\",\n      \"text\": \"David Eberbach, Fabrikarbeiter.\"\n    },\n    {\n      \"line_from\": 23,\n      \"line_to\": 24,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Scholer\",\n      \"forename\": \"\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"Tiefe 1062\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1062\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile; Haus gehört Lukas Werthemann\",\n      \"text\": \"Lukas Werthemann gehörend, bewohnt von Scholer.\"\n    },\n    {\n      \"line_from\": 25,\n      \"line_to\": 25,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Schütz\",\n      \"forename\": \"Wolfgang\",\n      \"title\": \"\",\n      \"occupation\": \"Schneider\",\n      \"address\": \"Tiefe 1063\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1063\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Wolfgang Schütz, Schneider.\"\n    },\n    {\n      \"line_from\": 26,\n      \"line_to\": 26,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Schaltenbrand\",\n      \"forename\": \"Andreas\",\n      \"title\": \"\",\n      \"occupation\": \"Secretair\",\n      \"address\": \"Tiefe 1063\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1063\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile; gleiche Hausnummer wie Vorzeile\",\n      \"text\": \"Andreas Schaltenbrand, Secretair.\"\n    },\n    {\n      \"line_from\": 27,\n      \"line_to\": 27,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Mieg\",\n      \"forename\": \"Leonhard\",\n      \"title\": \"\",\n      \"occupation\": \"Wundarzt\",\n      \"address\": \"Tiefe 1064\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1064\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Leonhard Mieg, Wundarzt.\"\n    },\n    {\n      \"line_from\": 28,\n      \"line_to\": 28,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Haag\",\n      \"forename\": \"Heinr.\",\n      \"title\": \"\",\n      \"occupation\": \"Buchbinder\",\n      \"address\": \"Tiefe 1065\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1065\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Heinr. Haag, Buchbinder.\"\n    },\n    {\n      \"line_from\": 29,\n      \"line_to\": 29,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Korn\",\n      \"forename\": \"Heinrich\",\n      \"title\": \"\",\n      \"occupation\": \"idem\",\n      \"address\": \"Tiefe 1065\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1065\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile; gleiche Hausnummer wie Vorzeile\",\n      \"text\": \"Heinrich Korn, idem.\"\n    },\n    {\n      \"line_from\": 30,\n      \"line_to\": 31,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Etebelin\",\n      \"forename\": \"Balth.\",\n      \"title\": \"Rathsherr\",\n      \"occupation\": \"\",\n      \"address\": \"Tiefe 1066-1067\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1066-1067\",\n      \"house_name\": \"Rettenhof\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Rettenhof. Rathsherr Balth. Etebelins Wittib\"\n    },\n    {\n      \"line_from\": 32,\n      \"line_to\": 32,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Geymüller\",\n      \"forename\": \"Nikolaus\",\n      \"title\": \"\",\n      \"occupation\": \"Weinhandlung\",\n      \"address\": \"Tiefe 1068\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1068\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Nikolaus Geymüller, Weinhandlung.\"\n    },\n    {\n      \"line_from\": 33,\n      \"line_to\": 33,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Beck\",\n      \"forename\": \"Joh. Jakob\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"Tiefe 1068\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1068\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile; gleiche Hausnummer wie Vorzeile\",\n      \"text\": \"Joh. Jakob Beck.\"\n    },\n    {\n      \"line_from\": 34,\n      \"line_to\": 34,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Schaffner\",\n      \"forename\": \"Jakob\",\n      \"title\": \"\",\n      \"occupation\": \"Schneider\",\n      \"address\": \"Tiefe 1069\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1069\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Jakob Schaffner, Schneider.\"\n    },\n    {\n      \"line_from\": 35,\n      \"line_to\": 35,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Hug\",\n      \"forename\": \"Ulrich\",\n      \"title\": \"\",\n      \"occupation\": \"Weißbeck\",\n      \"address\": \"Tiefe 1070\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1070\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Ulrich Hug, Weißbeck.\"\n    },\n    {\n      \"line_from\": 36,\n      \"line_to\": 36,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Goller\",\n      \"forename\": \"Rudolf\",\n      \"title\": \"\",\n      \"occupation\": \"Schneider\",\n      \"address\": \"Tiefe 1071\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1071\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Rudolf Goller, Schneider.\"\n    },\n    {\n      \"line_from\": 37,\n      \"line_to\": 38,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Bieler\",\n      \"forename\": \"\",\n      \"title\": \"Wittib\",\n      \"occupation\": \"\",\n      \"address\": \"Tiefe 1072\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1072\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile; Haus gehört Wittib von Christof Schölln\",\n      \"text\": \"Wittib von Christof Schölln gehörend, bewohnt von Wittib Bieler.\"\n    },\n    {\n      \"line_from\": 39,\n      \"line_to\": 39,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Anellwolf\",\n      \"forename\": \"Peter\",\n      \"title\": \"\",\n      \"occupation\": \"\",\n      \"address\": \"Tiefe 1073\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1073\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Peter Anellwolf\"\n    },\n    {\n      \"line_from\": 40,\n      \"line_to\": 40,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Scherb\",\n      \"forename\": \"Benedikt\",\n      \"title\": \"\",\n      \"occupation\": \"Nagler\",\n      \"address\": \"Tiefe 1074\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1074\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Benedikt Scherb, Nagler.\"\n    },\n    {\n      \"line_from\": 41,\n      \"line_to\": 41,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Böbli\",\n      \"forename\": \"Mathias\",\n      \"title\": \"\",\n      \"occupation\": \"Schlosser\",\n      \"address\": \"Tiefe 1075\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1075\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile\",\n      \"text\": \"Mathias Böbli, Schlosser.\"\n    },\n    {\n      \"line_from\": 42,\n      \"line_to\": 42,\n      \"kind\": \"person\",\n      \"heading\": \"Neſchen Quartier\",\n      \"place\": \"Basel\",\n      \"surname\": \"Galathe\",\n      \"forename\": \"Jak.\",\n      \"title\": \"\",\n      \"occupation\": \"Zeugschmied\",\n      \"address\": \"Tiefe 1075\",\n      \"quarter\": \"Neſchen Quartier\",\n      \"street\": \"Tiefe\",\n      \"house_no\": \"1075\",\n      \"house_name\": \"\",\n      \"origin\": \"\",\n      \"birth_year\": \"\",\n      \"household\": \"\",\n      \"note\": \"Strasse aus Vorzeile; gleiche Hausnummer wie Vorzeile\",\n      \"text\": \"Jak. Galathe, Zeugschmied.\"\n    }\n  ],\n  \"first_entry_continues\": false,\n  \"last_entry_continues\": false,\n  \"complete\": true\n}",
  "lines_numbered": true,
  "parsed": {
   "printed_page": null,
@@ -71,7 +71,7 @@
    },
    {
     "n": 13,
-    "text": "1056 Samuel Thurweisen, Schneider und | Tiefe:"
+    "text": "1056 Samuel Churſenſen, Schneider und | Tiefe:"
    },
    {
     "n": 14,
@@ -87,7 +87,7 @@
    },
    {
     "n": 17,
-    "text": "1059 Lukas Werthemann, Handelsmann. —"
+    "text": "1059 Luſas Werthemann, Handelsmann. —"
    },
    {
     "n": 18,
@@ -107,7 +107,7 @@
    },
    {
     "n": 22,
-    "text": "1062 Lukas Werthemann gehörend, bewohnt"
+    "text": "1062 Luſas Werthemann gehörend, bewohnt"
    },
    {
     "n": 23,
@@ -143,7 +143,7 @@
    },
    {
     "n": 31,
-    "text": "1068 Niklaus Geymüller, Weinhandlung."
+    "text": "1068 Nikolaus Geymüller, Weinhandlung."
    },
    {
     "n": 32,
@@ -171,7 +171,7 @@
    },
    {
     "n": 38,
-    "text": "1073 Peter Knellwolf"
+    "text": "1073 Peter Anellwolf"
    },
    {
     "n": 39,
@@ -197,7 +197,7 @@
     "forename": "Sam.",
     "title": "",
     "occupation": "Handelsmann",
-    "address": "St. Alban Graben, 1047",
+    "address": "St. Alban Graben 1047",
     "quarter": "Neſchen Quartier",
     "street": "St. Alban Graben",
     "house_no": "1047",
@@ -209,8 +209,29 @@
     "text": "Sam. Merian-Ruder, Handelsmann."
    },
    {
-    "line_from": 7,
+    "line_from": 5,
     "line_to": 7,
+    "kind": "sonst",
+    "heading": "Neſchen Quartier",
+    "place": "Basel",
+    "surname": "",
+    "forename": "",
+    "title": "",
+    "occupation": "",
+    "address": "St. Alban Graben 1048-1049",
+    "quarter": "Neſchen Quartier",
+    "street": "St. Alban Graben",
+    "house_no": "1048-1049",
+    "house_name": "",
+    "origin": "",
+    "birth_year": "",
+    "household": "",
+    "note": "Leere Zeilen",
+    "text": ""
+   },
+   {
+    "line_from": 8,
+    "line_to": 10,
     "kind": "person",
     "heading": "Neſchen Quartier",
     "place": "Basel",
@@ -218,10 +239,10 @@
     "forename": "Joh. Rud.",
     "title": "",
     "occupation": "Bandfabrik",
-    "address": "St. Alban Graben, 1050",
+    "address": "St. Alban Graben 1050-1052",
     "quarter": "Neſchen Quartier",
     "street": "St. Alban Graben",
-    "house_no": "1050",
+    "house_no": "1050-1052",
     "house_name": "",
     "origin": "",
     "birth_year": "",
@@ -239,7 +260,7 @@
     "forename": "Achilles",
     "title": "",
     "occupation": "Handelsmann",
-    "address": "St. Alban Graben, 1053",
+    "address": "St. Alban Graben 1053",
     "quarter": "Neſchen Quartier",
     "street": "St. Alban Graben",
     "house_no": "1053",
@@ -260,7 +281,7 @@
     "forename": "Dietrich",
     "title": "",
     "occupation": "idem",
-    "address": "St. Alban Graben, 1054",
+    "address": "St. Alban Graben 1054",
     "quarter": "Neſchen Quartier",
     "street": "St. Alban Graben",
     "house_no": "1054",
@@ -281,7 +302,7 @@
     "forename": "",
     "title": "Jgfr.",
     "occupation": "",
-    "address": "St. Alban Graben, 1055",
+    "address": "St. Alban Graben 1055",
     "quarter": "Neſchen Quartier",
     "street": "St. Alban Graben",
     "house_no": "1055",
@@ -298,11 +319,11 @@
     "kind": "person",
     "heading": "Neſchen Quartier",
     "place": "Basel",
-    "surname": "Thurweisen",
+    "surname": "Chursensen",
     "forename": "Samuel",
     "title": "",
     "occupation": "Schneider und Kremper",
-    "address": "Tiefe, 1056",
+    "address": "Tiefe 1056",
     "quarter": "Neſchen Quartier",
     "street": "Tiefe",
     "house_no": "1056",
@@ -311,7 +332,7 @@
     "birth_year": "",
     "household": "",
     "note": "",
-    "text": "Samuel Thurweisen, Schneider und Kremper."
+    "text": "Samuel Chursensen, Schneider und Kremper."
    },
    {
     "line_from": 16,
@@ -323,7 +344,7 @@
     "forename": "Emanuel Peter",
     "title": "",
     "occupation": "Goldarbeiter",
-    "address": "Tiefe, 1057",
+    "address": "Tiefe 1057",
     "quarter": "Neſchen Quartier",
     "street": "Tiefe",
     "house_no": "1057",
@@ -344,7 +365,7 @@
     "forename": "Jakob",
     "title": "",
     "occupation": "Strumpfweber",
-    "address": "Tiefe, 1058",
+    "address": "Tiefe 1058",
     "quarter": "Neſchen Quartier",
     "street": "Tiefe",
     "house_no": "1058",
@@ -365,7 +386,7 @@
     "forename": "Lukas",
     "title": "",
     "occupation": "Handelsmann",
-    "address": "Tiefe, 1059",
+    "address": "Tiefe 1059",
     "quarter": "Neſchen Quartier",
     "street": "Tiefe",
     "house_no": "1059",
@@ -386,7 +407,7 @@
     "forename": "Martin",
     "title": "",
     "occupation": "",
-    "address": "Tiefe, 1060",
+    "address": "Tiefe 1060",
     "quarter": "Neſchen Quartier",
     "street": "Tiefe",
     "house_no": "1060",
@@ -407,7 +428,7 @@
     "forename": "Helena",
     "title": "Jgfr.",
     "occupation": "",
-    "address": "Tiefe, 1061",
+    "address": "Tiefe 1061",
     "quarter": "Neſchen Quartier",
     "street": "Tiefe",
     "house_no": "1061",
@@ -428,7 +449,7 @@
     "forename": "David",
     "title": "",
     "occupation": "Fabrikarbeiter",
-    "address": "Tiefe, 1061",
+    "address": "Tiefe 1061",
     "quarter": "Neſchen Quartier",
     "street": "Tiefe",
     "house_no": "1061",
@@ -436,7 +457,7 @@
     "origin": "",
     "birth_year": "",
     "household": "",
-    "note": "Strasse aus Vorzeile; Hausnummer aus Vorzeile",
+    "note": "Strasse aus Vorzeile; gleiche Hausnummer wie Vorzeile",
     "text": "David Eberbach, Fabrikarbeiter."
    },
    {
@@ -449,7 +470,7 @@
     "forename": "",
     "title": "",
     "occupation": "",
-    "address": "Tiefe, 1062",
+    "address": "Tiefe 1062",
     "quarter": "Neſchen Quartier",
     "street": "Tiefe",
     "house_no": "1062",
@@ -470,7 +491,7 @@
     "forename": "Wolfgang",
     "title": "",
     "occupation": "Schneider",
-    "address": "Tiefe, 1063",
+    "address": "Tiefe 1063",
     "quarter": "Neſchen Quartier",
     "street": "Tiefe",
     "house_no": "1063",
@@ -491,7 +512,7 @@
     "forename": "Andreas",
     "title": "",
     "occupation": "Secretair",
-    "address": "Tiefe, 1063",
+    "address": "Tiefe 1063",
     "quarter": "Neſchen Quartier",
     "street": "Tiefe",
     "house_no": "1063",
@@ -499,7 +520,7 @@
     "origin": "",
     "birth_year": "",
     "household": "",
-    "note": "Strasse aus Vorzeile; Hausnummer aus Vorzeile",
+    "note": "Strasse aus Vorzeile; gleiche Hausnummer wie Vorzeile",
     "text": "Andreas Schaltenbrand, Secretair."
    },
    {
@@ -512,7 +533,7 @@
     "forename": "Leonhard",
     "title": "",
     "occupation": "Wundarzt",
-    "address": "Tiefe, 1064",
+    "address": "Tiefe 1064",
     "quarter": "Neſchen Quartier",
     "street": "Tiefe",
     "house_no": "1064",
@@ -533,7 +554,7 @@
     "forename": "Heinr.",
     "title": "",
     "occupation": "Buchbinder",
-    "address": "Tiefe, 1065",
+    "address": "Tiefe 1065",
     "quarter": "Neſchen Quartier",
     "street": "Tiefe",
     "house_no": "1065",
@@ -554,7 +575,7 @@
     "forename": "Heinrich",
     "title": "",
     "occupation": "idem",
-    "address": "Tiefe, 1065",
+    "address": "Tiefe 1065",
     "quarter": "Neſchen Quartier",
     "street": "Tiefe",
     "house_no": "1065",
@@ -562,7 +583,7 @@
     "origin": "",
     "birth_year": "",
     "household": "",
-    "note": "Strasse aus Vorzeile; Hausnummer aus Vorzeile",
+    "note": "Strasse aus Vorzeile; gleiche Hausnummer wie Vorzeile",
     "text": "Heinrich Korn, idem."
    },
    {
@@ -571,20 +592,20 @@
     "kind": "person",
     "heading": "Neſchen Quartier",
     "place": "Basel",
-    "surname": "Etebelins",
+    "surname": "Etebelin",
     "forename": "Balth.",
     "title": "Rathsherr",
     "occupation": "",
-    "address": "Tiefe, 1066",
+    "address": "Tiefe 1066-1067",
     "quarter": "Neſchen Quartier",
     "street": "Tiefe",
-    "house_no": "1066",
+    "house_no": "1066-1067",
     "house_name": "Rettenhof",
     "origin": "",
     "birth_year": "",
     "household": "",
     "note": "Strasse aus Vorzeile",
-    "text": "Rettenhof. Rathsherr Balth. Etebelins"
+    "text": "Rettenhof. Rathsherr Balth. Etebelins Wittib"
    },
    {
     "line_from": 32,
@@ -592,20 +613,20 @@
     "kind": "person",
     "heading": "Neſchen Quartier",
     "place": "Basel",
-    "surname": "",
-    "forename": "",
-    "title": "Wittib",
-    "occupation": "",
-    "address": "Tiefe, 1067",
+    "surname": "Geymüller",
+    "forename": "Nikolaus",
+    "title": "",
+    "occupation": "Weinhandlung",
+    "address": "Tiefe 1068",
     "quarter": "Neſchen Quartier",
     "street": "Tiefe",
-    "house_no": "1067",
+    "house_no": "1068",
     "house_name": "",
     "origin": "",
     "birth_year": "",
     "household": "",
     "note": "Strasse aus Vorzeile",
-    "text": "Wittib"
+    "text": "Nikolaus Geymüller, Weinhandlung."
    },
    {
     "line_from": 33,
@@ -613,11 +634,11 @@
     "kind": "person",
     "heading": "Neſchen Quartier",
     "place": "Basel",
-    "surname": "Geymüller",
-    "forename": "Niklaus",
+    "surname": "Beck",
+    "forename": "Joh. Jakob",
     "title": "",
-    "occupation": "Weinhandlung",
-    "address": "Tiefe, 1068",
+    "occupation": "",
+    "address": "Tiefe 1068",
     "quarter": "Neſchen Quartier",
     "street": "Tiefe",
     "house_no": "1068",
@@ -625,8 +646,8 @@
     "origin": "",
     "birth_year": "",
     "household": "",
-    "note": "Strasse aus Vorzeile",
-    "text": "Niklaus Geymüller, Weinhandlung."
+    "note": "Strasse aus Vorzeile; gleiche Hausnummer wie Vorzeile",
+    "text": "Joh. Jakob Beck."
    },
    {
     "line_from": 34,
@@ -634,32 +655,11 @@
     "kind": "person",
     "heading": "Neſchen Quartier",
     "place": "Basel",
-    "surname": "Beck",
-    "forename": "Joh. Jakob",
-    "title": "",
-    "occupation": "",
-    "address": "Tiefe, 1068",
-    "quarter": "Neſchen Quartier",
-    "street": "Tiefe",
-    "house_no": "1068",
-    "house_name": "",
-    "origin": "",
-    "birth_year": "",
-    "household": "",
-    "note": "Strasse aus Vorzeile; Hausnummer aus Vorzeile",
-    "text": "Joh. Jakob Beck."
-   },
-   {
-    "line_from": 35,
-    "line_to": 35,
-    "kind": "person",
-    "heading": "Neſchen Quartier",
-    "place": "Basel",
     "surname": "Schaffner",
     "forename": "Jakob",
     "title": "",
     "occupation": "Schneider",
-    "address": "Tiefe, 1069",
+    "address": "Tiefe 1069",
     "quarter": "Neſchen Quartier",
     "street": "Tiefe",
     "house_no": "1069",
@@ -671,8 +671,8 @@
     "text": "Jakob Schaffner, Schneider."
    },
    {
-    "line_from": 36,
-    "line_to": 36,
+    "line_from": 35,
+    "line_to": 35,
     "kind": "person",
     "heading": "Neſchen Quartier",
     "place": "Basel",
@@ -680,7 +680,7 @@
     "forename": "Ulrich",
     "title": "",
     "occupation": "Weißbeck",
-    "address": "Tiefe, 1070",
+    "address": "Tiefe 1070",
     "quarter": "Neſchen Quartier",
     "street": "Tiefe",
     "house_no": "1070",
@@ -692,8 +692,8 @@
     "text": "Ulrich Hug, Weißbeck."
    },
    {
-    "line_from": 37,
-    "line_to": 37,
+    "line_from": 36,
+    "line_to": 36,
     "kind": "person",
     "heading": "Neſchen Quartier",
     "place": "Basel",
@@ -701,7 +701,7 @@
     "forename": "Rudolf",
     "title": "",
     "occupation": "Schneider",
-    "address": "Tiefe, 1071",
+    "address": "Tiefe 1071",
     "quarter": "Neſchen Quartier",
     "street": "Tiefe",
     "house_no": "1071",
@@ -713,8 +713,8 @@
     "text": "Rudolf Goller, Schneider."
    },
    {
-    "line_from": 38,
-    "line_to": 39,
+    "line_from": 37,
+    "line_to": 38,
     "kind": "person",
     "heading": "Neſchen Quartier",
     "place": "Basel",
@@ -722,7 +722,7 @@
     "forename": "",
     "title": "Wittib",
     "occupation": "",
-    "address": "Tiefe, 1072",
+    "address": "Tiefe 1072",
     "quarter": "Neſchen Quartier",
     "street": "Tiefe",
     "house_no": "1072",
@@ -730,20 +730,20 @@
     "origin": "",
     "birth_year": "",
     "household": "",
-    "note": "Strasse aus Vorzeile; Haus gehört Wittib von Chriſtof Schölln",
-    "text": "Wittib von Chriſtof Schölln gehörend, bewohnt von Wittib Bieler."
+    "note": "Strasse aus Vorzeile; Haus gehört Wittib von Christof Schölln",
+    "text": "Wittib von Christof Schölln gehörend, bewohnt von Wittib Bieler."
    },
    {
-    "line_from": 40,
-    "line_to": 40,
+    "line_from": 39,
+    "line_to": 39,
     "kind": "person",
     "heading": "Neſchen Quartier",
     "place": "Basel",
-    "surname": "Knellwolf",
+    "surname": "Anellwolf",
     "forename": "Peter",
     "title": "",
     "occupation": "",
-    "address": "Tiefe, 1073",
+    "address": "Tiefe 1073",
     "quarter": "Neſchen Quartier",
     "street": "Tiefe",
     "house_no": "1073",
@@ -752,11 +752,11 @@
     "birth_year": "",
     "household": "",
     "note": "Strasse aus Vorzeile",
-    "text": "Peter Knellwolf"
+    "text": "Peter Anellwolf"
    },
    {
-    "line_from": 41,
-    "line_to": 41,
+    "line_from": 40,
+    "line_to": 40,
     "kind": "person",
     "heading": "Neſchen Quartier",
     "place": "Basel",
@@ -764,7 +764,7 @@
     "forename": "Benedikt",
     "title": "",
     "occupation": "Nagler",
-    "address": "Tiefe, 1074",
+    "address": "Tiefe 1074",
     "quarter": "Neſchen Quartier",
     "street": "Tiefe",
     "house_no": "1074",
@@ -776,8 +776,8 @@
     "text": "Benedikt Scherb, Nagler."
    },
    {
-    "line_from": 42,
-    "line_to": 42,
+    "line_from": 41,
+    "line_to": 41,
     "kind": "person",
     "heading": "Neſchen Quartier",
     "place": "Basel",
@@ -785,7 +785,7 @@
     "forename": "Mathias",
     "title": "",
     "occupation": "Schlosser",
-    "address": "Tiefe, 1075",
+    "address": "Tiefe 1075",
     "quarter": "Neſchen Quartier",
     "street": "Tiefe",
     "house_no": "1075",
@@ -797,8 +797,8 @@
     "text": "Mathias Böbli, Schlosser."
    },
    {
-    "line_from": 43,
-    "line_to": 43,
+    "line_from": 42,
+    "line_to": 42,
     "kind": "person",
     "heading": "Neſchen Quartier",
     "place": "Basel",
@@ -806,7 +806,7 @@
     "forename": "Jak.",
     "title": "",
     "occupation": "Zeugschmied",
-    "address": "Tiefe, 1075",
+    "address": "Tiefe 1075",
     "quarter": "Neſchen Quartier",
     "street": "Tiefe",
     "house_no": "1075",
@@ -814,7 +814,7 @@
     "origin": "",
     "birth_year": "",
     "household": "",
-    "note": "Strasse aus Vorzeile; Hausnummer aus Vorzeile",
+    "note": "Strasse aus Vorzeile; gleiche Hausnummer wie Vorzeile",
     "text": "Jak. Galathe, Zeugschmied."
    }
   ],
@@ -823,10 +823,9 @@
   "complete": true
  },
  "problems": [
-  "Eintrag 28: line_from=42 nicht in lines",
-  "Eintrag 29: line_from=43 nicht in lines"
+  "Eintrag 29: line_from=42 nicht in lines"
  ],
  "ok": false,
- "finished": "2026-12-06T05:29:22+01:00",
+ "finished": "2026-12-13T05:38:31+01:00",
  "last_error": null
 }
